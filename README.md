@@ -4,6 +4,10 @@
 
 **Adapting CIFAR-10 Speedrun Recipes to New Datasets under Short Budgets**
 
+**Ozal OMARLI** [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--4351--6481-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-4351-6481) &nbsp;·&nbsp; **Ilker YONCACI** [![ORCID](https://img.shields.io/badge/ORCID-0009--0005--4263--9632-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0005-4263-9632)
+
+Ostim Technical University, Ankara, Türkiye
+
 [![Python 3.11](https://img.shields.io/badge/python-3.11-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![PyTorch 2.11](https://img.shields.io/badge/PyTorch-2.11-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![CUDA 12.8](https://img.shields.io/badge/CUDA-12.8-76B900?logo=nvidia&logoColor=white)](https://developer.nvidia.com/cuda-toolkit)
@@ -230,6 +234,7 @@ The paper is under review. Until it is published, please cite this repository:
   title  = {A Preregistered Rule Scaled by the Number of Classes: Adapting {CIFAR-10} Speedrun Recipes to New Datasets under Short Budgets},
   author = {Omarli, Ozal and Yoncaci, Ilker},
   year   = {2026},
+  url    = {https://github.com/OzalOmarl1/speedrun-class-count-transfer},
   note   = {Code, preregistration and results. Manuscript under review}
 }
 ```

@@ -1,0 +1,28 @@
+# Datasets and environments (not redistributed)
+data/
+env/.venv/
+rakip/cifar10-airbench/
+rakip/Cutout/
+
+# Full run directories (only summaries are published, in archive/kosum_ozetleri.zip)
+runs/
+
+# Contents of the archives after extraction (the ZIPs in archive/ are the published copies)
+kosum_ozetleri/
+sonuclar/b2/*/hyp/
+sonuclar/mekanizma/olcum_adim.csv
+sonuclar/mekanizma/olcum_sinif.csv
+sonuclar/mekanizma/olcum_egri.csv
+
+# Model weights / prediction tensors
+*.pt
+*.pth
+*.ckpt
+
+# Python / editor noise
+__pycache__/
+*.pyc
+.pytest_cache/
+*.bak
+.vscode/
+.idea/

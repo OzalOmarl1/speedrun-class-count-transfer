@@ -6,9 +6,13 @@ authors:
   - family-names: "Omarli"
     given-names: "Ozal"
     affiliation: "Ostim Technical University, Ankara, Türkiye"
+    orcid: "https://orcid.org/0009-0009-4351-6481"
   - family-names: "Yoncaci"
     given-names: "Ilker"
     affiliation: "Ostim Technical University, Ankara, Türkiye"
+    orcid: "https://orcid.org/0009-0005-4263-9632"
+repository-code: "https://github.com/OzalOmarl1/speedrun-class-count-transfer"
+url: "https://github.com/OzalOmarl1/speedrun-class-count-transfer"
 version: "1.0.0"
 date-released: "2026-12-05"
 license: MIT
