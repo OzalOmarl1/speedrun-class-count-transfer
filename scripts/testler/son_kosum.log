@@ -1,0 +1,94 @@
+W1013 21:59:07.513000 29068 Lib\site-packages\torch\utils\flop_counter.py:29] triton not found; flop counting will not work for triton kernels
+test_airbench94 (test_port.A_IleriEsdegerlik.test_airbench94) ... ok
+test_airbench94_muon (test_port.A_IleriEsdegerlik.test_airbench94_muon) ... ok
+test_airbench95 (test_port.A_IleriEsdegerlik.test_airbench95) ... ok
+test_airbench96 (test_port.A_IleriEsdegerlik.test_airbench96) ... ok
+test_airbench96_faster (test_port.A_IleriEsdegerlik.test_airbench96_faster) ... ok
+test_muon_optimizator_adimi (test_port.A_IleriEsdegerlik.test_muon_optimizator_adimi)
+Muon.step + Newton–Schulz (derle_gec, derleme kapalı) rakiple aynı güncellemeyi üretir. ... ok
+test_k100_hepsi (test_port.B_CikisSekli.test_k100_hepsi) ... ok
+test_k200_airbench94_ve_muon (test_port.B_CikisSekli.test_k200_airbench94_ve_muon) ... ok
+test_bozuk_pt_reddi (test_port.C_VeriSozlesmesi.test_bozuk_pt_reddi) ... ok
+test_bozuk_split_reddi (test_port.C_VeriSozlesmesi.test_bozuk_split_reddi) ... ok
+test_cuda_istenir_ama_yoksa_hata (test_port.C_VeriSozlesmesi.test_cuda_istenir_ama_yoksa_hata)
+Sessiz CPU düşüşü yok. torch.cuda.is_available sahte (gerçek CUDA çağrısı YAPILMAZ — hafif mod). ... ok
+test_isinma_rastgele_etiket (test_port.C_VeriSozlesmesi.test_isinma_rastgele_etiket) ... ok
+test_norm_egitimden (test_port.C_VeriSozlesmesi.test_norm_egitimden) ... ok
+test_port_yukleyici_ve_whitening_sizintisiz (test_port.C_VeriSozlesmesi.test_port_yukleyici_ve_whitening_sizintisiz)
+Port CifarLoader eğitim görüntüleri = train_idx (artan) sırası; whitening'in 'ilk N' dilimi val içermez. ... ok
+test_sinif_sayisi_uyumsuz (test_port.C_VeriSozlesmesi.test_sinif_sayisi_uyumsuz) ... ok
+test_test_tam_ve_split (test_port.C_VeriSozlesmesi.test_test_tam_ve_split) ... ok
+test_val_alt_kumeleri (test_port.C_VeriSozlesmesi.test_val_alt_kumeleri) ... ok
+test_cikti_ve_cihaz_zorunlu (test_port.D_TestKilidi.test_cikti_ve_cihaz_zorunlu) ... ok
+test_kilitli_veriler_reddedilir (test_port.D_TestKilidi.test_kilitli_veriler_reddedilir) ... ok
+test_legacy_ve_faster_hyp_esit (test_port.E_HypEsitligi.test_legacy_ve_faster_hyp_esit) ... ok
+test_muon_hyp_rakip_sabitleriyle_esit (test_port.E_HypEsitligi.test_muon_hyp_rakip_sabitleriyle_esit) ... ok
+test_override_bos_esit_ve_kopya (test_port.E_HypEsitligi.test_override_bos_esit_ve_kopya) ... ok
+test_override_derin_ve_bilinmeyen_anahtar (test_port.E_HypEsitligi.test_override_derin_ve_bilinmeyen_anahtar) ... ok
+test_f10_varyant_kopru_esdegerlik_ve_cutout (test_port.F_KopruMiniKosum.test_f10_varyant_kopru_esdegerlik_ve_cutout)
+Köprü üzerinden A-tipi: H05 (m=1 varsayılan) ve H06 (cutout=0 varsayılan) ebeveynle aynı seed'de aynı logit; ... ok
+test_f11_varyant_gecersiz_yol_reddi (test_port.F_KopruMiniKosum.test_f11_varyant_gecersiz_yol_reddi)
+rakip/, ortak/, varyantlar/ kökü ve olmayan dosya → rc=2, veri okunmadan, metrics.json yok. ... ok
+test_f1_airbench94_val_isinma_progress (test_port.F_KopruMiniKosum.test_f1_airbench94_val_isinma_progress) ... ok
+test_f2_seed_bagli_ve_tekrar_uretilebilir (test_port.F_KopruMiniKosum.test_f2_seed_bagli_ve_tekrar_uretilebilir) ... ok
+test_f3_legacy95_96 (test_port.F_KopruMiniKosum.test_f3_legacy95_96) ... ok
+test_f4_muon_isinma (test_port.F_KopruMiniKosum.test_f4_muon_isinma) ... ok
+test_f5_faster_isinma (test_port.F_KopruMiniKosum.test_f5_faster_isinma) ... ok
+test_f6_cifar10_test_muaf_ve_test_anahtari (test_port.F_KopruMiniKosum.test_f6_cifar10_test_muaf_ve_test_anahtari) ... ok
+test_f7_tinyimagenet_k200 (test_port.F_KopruMiniKosum.test_f7_tinyimagenet_k200) ... ok
+test_f8_bilinmeyen_hyp_reddi (test_port.F_KopruMiniKosum.test_f8_bilinmeyen_hyp_reddi) ... ok
+test_f9_varyant_h05_kopru_sema_ve_iz (test_port.F_KopruMiniKosum.test_f9_varyant_h05_kopru_sema_ve_iz)
+--varyant ile köprü: standart şema + varyant yolu/sha256 metrics.json'da, meta.port = varyant dosyası. ... ok
+test_degismeyen_tanimlar_ayni (test_port.G_Yapisal.test_degismeyen_tanimlar_ayni) ... ok
+test_portlar_uretici_ciktisiyla_ayni (test_port.G_Yapisal.test_portlar_uretici_ciktisiyla_ayni) ... ok
+test_rakip_pin_ve_temiz (test_port.G_Yapisal.test_rakip_pin_ve_temiz) ... ok
+test_aski_icinde_gecersiz (test_port.H_Termal.test_aski_icinde_gecersiz) ... ok
+test_askidan_once_biten_gecerli (test_port.H_Termal.test_askidan_once_biten_gecerli) ... ok
+test_bitis_sonrasi_gorunen_aski_gecersiz (test_port.H_Termal.test_bitis_sonrasi_gorunen_aski_gecersiz) ... ok
+test_bosluk_dogrulanamadi (test_port.H_Termal.test_bosluk_dogrulanamadi) ... ok
+test_bozuk_baslik (test_port.H_Termal.test_bozuk_baslik) ... ok
+test_log_sonu_ve_dosya_yok (test_port.H_Termal.test_log_sonu_ve_dosya_yok) ... ok
+test_normal_gecerli (test_port.H_Termal.test_normal_gecerli) ... ok
+test_p25_gercek_log_salt_okunur_ayristirma (test_port.H_Termal.test_p25_gercek_log_salt_okunur_ayristirma) ... ok
+test_pil_gecersiz (test_port.H_Termal.test_pil_gecersiz) ... ok
+test_yeniden_cli (test_port.H_Termal.test_yeniden_cli) ... ok
+test_varyant_dosyalari_uretici_ciktisi_ve_yapisal (test_port.I_Varyantlar.test_varyant_dosyalari_uretici_ciktisi_ve_yapisal)
+Varyant dosyaları _varyant_uret.py çıktısıyla bayt-bayt aynı; ebeveyn porttan yalnız beklenen tanımlar ... ok
+test_varyant_h05_carpan1_ebeveynle_bit_bit_ayni (test_port.I_Varyantlar.test_varyant_h05_carpan1_ebeveynle_bit_bit_ayni)
+A-tipi: head_lr_mult=1.0 (varsayılan) → ebeveyn airbench94 ile aynı seed'de her epoch kaybı/val_acc'ı, ... ok
+test_varyant_h05_head_grubu_lr_dogru (test_port.I_Varyantlar.test_varyant_h05_head_grubu_lr_dogru)
+m=4: head (model[7].weight) yalnız 3. grupta, initial_lr = m·lr, weight_decay = wd/(m·lr) (adım başına lr·wd ... ok
+test_varyant_h06_cutout0_ve_anahtarsiz_ebeveynle_ayni_batchler (test_port.I_Varyantlar.test_varyant_h06_cutout0_ve_anahtarsiz_ebeveynle_ayni_batchler)
+cutout=0 ve cutout anahtarı yok → 3 epoch boyunca (çevirme dönüşümlü) her batch ebeveyn yükleyicisiyle bit-bit ... ok
+test_varyant_h06_kare_maske_sxs (test_port.I_Varyantlar.test_varyant_h06_kare_maske_sxs)
+cutout=s → her eğitim görüntüsünde tam s×s bitişik kare, bütün kanallar 0; karenin dışı değişmez; konum rastgele. ... ok
+test_varyant_h06_yalniz_egitim_batchleri (test_port.I_Varyantlar.test_varyant_h06_yalniz_egitim_batchleri)
+Gerçek main(): batch_cutout yalnız eğitim yükleyicisinde, epoch başına bir kez, eğitim kümesi boyutunda ... ok
+test_varyant_h07_notta_final_modelden (test_port.I_Varyantlar.test_varyant_h07_notta_final_modelden)
+Köprünün val_acc_notta'sı (= SON['val_acc']) son epoch'un TTA'sız değerlendirmesidir; bu değerlendirme ... ok
+
+----------------------------------------------------------------------
+Ran 54 tests in 867.761s
+
+OK
+
+| airbench94/cifar100/val/s1 | 36.1 |
+| airbench95/cifar100/val/s0 | 35.8 |
+| airbench96/cifar100/val/s0 | 40.0 |
+| airbench94_muon/cifar100/val/s0 | 31.5 |
+| airbench96_faster/cifar100/val/s0 | 60.6 |
+| airbench94/cifar10/test/s0 | 31.7 |
+| airbench94/tinyimagenet32/val/s0 | 47.7 |
+| airbench94/airbench94_headlr/cifar100/val/s0 | 36.2 |
+
+## Bilgi: ölçek ve 6 GB bellek KABA tahmini (varsayılan hyp, K=100, 45k eğitim)
+
+Aktivasyon: autograd'ın sakladığı tensörler (CPU fp16; batch 6 ile 2 arasındaki eğim → örnek başına, ağırlıklar hariç) × geri-yayılım batch'i. Veri: airbench yükleyicisinin GPU'da tuttuğu fp16 kopyalar (ham, norm, flip, pad, epoch kırpması [+cutout]). Opt: ağırlık+grad+momentum+lookahead (fp16). cuDNN çalışma alanı, TTA değerlendirme tepe değeri ve ayırıcı parçalanması DAHİL DEĞİL (+0.5–1.5 GB pay bırakın). FLOP: FlopCounterMode (matmul/conv).
+
+| Betik | Param (M) | GFLOP/örnek ileri | Eğitim PFLOP (≈3×ileri) | Akt. MB/örnek | B (geri) | Akt. GB | Veri GB | Opt GB | Toplam GB |
+|---|---|---|---|---|---|---|---|---|---|
+| airbench94 | 2.00 | 0.236 | 0.309 | 0.91 | 1024 | 0.91 | 1.36 | 0.015 | **2.28** |
+| airbench95 | 4.64 | 0.603 | 1.195 | 1.51 | 1024 | 1.51 | 1.36 | 0.035 | **2.90** |
+| airbench96 | 9.96 | 0.904 | 4.418 | 1.84 | 1024 | 1.84 | 1.69 | 0.074 | **3.60** |
+| airbench94_muon | 2.00 | 0.236 | 0.250 | 0.91 | 2000 | 1.77 | 1.36 | 0.015 | **3.14** |
+| airbench96_faster | 9.96 | 0.904 | 2.687 | 1.84 | 512 | 0.92 | 1.69 | 0.074 | **2.68** |
