@@ -1,0 +1,158 @@
+{
+  "sema": "r_hyp/1",
+  "kural": "R = Ψ_K ∘ Φ_T (H11 §1; Ş1–Ş6)",
+  "aday": "B",
+  "bilesenler": [
+    "H05",
+    "H09",
+    "H08"
+  ],
+  "girdi": {
+    "veri": "imagenet32_100",
+    "K": 100,
+    "n_c": 1216.89,
+    "N": 121689,
+    "n_deger": 5000,
+    "T": null,
+    "uygunluk_veri": "imagenet32_100"
+  },
+  "sabitler": {
+    "a_m": 1.0,
+    "m_kararli": 40.0,
+    "koruma": "Ş1 etkin: m·lr/11.5 ≤ m_kararli",
+    "a_lr": 0.3010299956639812,
+    "a_w": 0.3010299956639812,
+    "K_b": 31.622776601683793,
+    "izgara_w": [
+      0.75,
+      1.0,
+      1.5,
+      2.0
+    ],
+    "lr_src": 11.5,
+    "B_src": 1024
+  },
+  "psi": {
+    "m_literal": 10.0,
+    "m": 10.0,
+    "koruma_bagladi": false,
+    "m_tavan": 20.0,
+    "m_etkin_carpan": 20.0,
+    "m_etkin_literal": 20.0,
+    "head_lr_mutlak": 230.0,
+    "lr": 23.0,
+    "batch_size": 512,
+    "genislik_ham": 1.0,
+    "genislik_izgara": 1.0,
+    "genislik_kirpildi": false,
+    "label_smoothing": 0.2,
+    "tta_level": 2,
+    "cutout": 0,
+    "norm": "kaynak"
+  },
+  "uygunluk": {
+    "istenen": {
+      "genislik_carpani": 1.0,
+      "batch_size": 512
+    },
+    "etkin": {
+      "genislik_carpani": 0.75,
+      "batch_size": 512
+    },
+    "geri_cekilme": "geri çekilme (1): (imagenet32_100, w=1, B=512) uygun değil → aynı B'de w=0.75"
+  },
+  "phi": {
+    "formul": "E(T) = (T − t_sabit_sn) / t_epoch_sn; adim = ceil(adim_per_epoch · E)",
+    "t_sabit_sn": 0.7267306703050157,
+    "t_adim_sn": 0.041770442001266186,
+    "adim_per_epoch": 237,
+    "t_epoch_sn": 9.899594754300086,
+    "tta_level": 2,
+    "n_egitim": 121689,
+    "n_deger": 5000,
+    "T": null,
+    "epoch": null,
+    "adim_toplam": null,
+    "beklenen_sure_sn": null
+  },
+  "min_adim": {
+    "kural_tanimi": "3·⌊N/B⌋ = 711",
+    "kural": 711,
+    "muaf": false,
+    "neden": null,
+    "whiten_bias_tamam": null
+  },
+  "hyp": {
+    "opt": {
+      "head_lr_mult": 10.0,
+      "lr": 23.0,
+      "batch_size": 512
+    },
+    "net": {
+      "widths": {
+        "block1": 48,
+        "block2": 192,
+        "block3": 192
+      }
+    }
+  },
+  "hyp_etkin": {
+    "opt": {
+      "train_epochs": 9.9,
+      "batch_size": 512,
+      "lr": 23.0,
+      "momentum": 0.85,
+      "weight_decay": 0.0153,
+      "bias_scaler": 64.0,
+      "label_smoothing": 0.2,
+      "whiten_bias_epochs": 3,
+      "head_lr_mult": 10.0
+    },
+    "aug": {
+      "flip": true,
+      "translate": 2
+    },
+    "net": {
+      "widths": {
+        "block1": 48,
+        "block2": 192,
+        "block3": 192
+      },
+      "batchnorm_momentum": 0.6,
+      "scaling_factor": 0.1111111111111111,
+      "tta_level": 2
+    }
+  },
+  "params": {
+    "lr": 23.0,
+    "momentum": 0.85,
+    "weight_decay": 0.0153,
+    "bias_scaler": 64.0,
+    "label_smoothing": 0.2,
+    "whiten_bias_epochs": 3,
+    "batch_size": 512,
+    "translate": 2,
+    "cutout": 0,
+    "genislik_carpani": 0.75,
+    "scaling_factor": 0.1111111111111111,
+    "batchnorm_momentum": 0.6,
+    "tta_level": 2,
+    "head_lr_mult": 10.0,
+    "norm": "kaynak"
+  },
+  "varyant": "varyantlar/H05_headlr/airbench94_headlr.py",
+  "norm": "kaynak",
+  "atama_degistirme": {
+    "not": "n_c ataması öngörüsü (ON-KAYIT §3.2; KOŞULMAZ)",
+    "m": 3.862470745781995,
+    "m_literal": 3.862470745781995,
+    "lr": 17.27276521947248,
+    "batch_size": 512
+  },
+  "kaynak_sha256": {
+    "kalibrasyon": "8671756ecceed6895b87e6494a7d11ddc6a945f058c23647c1012d095384b56d",
+    "hucre_uygunluk": "0b82e28a7f1915b802b1bf2992a81151184caaa90ee652e7218ebfae46d52e0c",
+    "varyant": "ceb3ce53917a0ee15212ef53dc9c798c425460b4dcfdacab6aa15c8347d97fda"
+  },
+  "uyarilar": []
+}

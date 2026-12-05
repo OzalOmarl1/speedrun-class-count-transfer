@@ -1,0 +1,9 @@
+ongoru,aralik,olculen_pp,durum,kaynak
+C − B0 vekili @T,"[+2.2, +2.6]",2.066333,altında,H11 §2 beklenen etki (H05 doğrulama GA)
+B − B0 vekili @T (nominal),"[+2.4, +3.6]",2.687666,içinde,H11 §2 (risk-düzeltilmiş alt +2.0)
+C − B0 vekili @½T,"[+1.0, +4.0]",4.418666,üstünde,H11 §2 bütçe etkileşimi
+C − B0 vekili @2T,"[+0.8, +2.4]",1.336,içinde,H11 §2 bütçe etkileşimi (küçülme)
+B − C @T,"[-0.4, +1.2]",0.621334,içinde,H11 §2
+A − B @½T,"[-18.0, -8.0]",-16.058667,içinde,H11 §2
+A − B @T,"[-8.0, -3.0]",-3.533332,içinde,H11 §2
+A − B @2T,"[-1.0, +2.0]",0.117333,içinde,H11 §2

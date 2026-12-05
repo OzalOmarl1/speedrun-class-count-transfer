@@ -1,0 +1,10 @@
+aday,G,vekil,vekil_n,vekil_ort_pct,vekil_std_pp,vekil_sure_medyan,aday_ort_pct,delta_pp,welch_ga_pp,welch_p,err_vekil_pct,r_goreli,r_goreli_kart_err,gorulmemis_esik_r,gorulmemis,etiket
+C,½T_94,H03_ep0p5x,15,61.465332,0.425035,26.781954,65.883998,4.418666,"[+4.07, +4.77]",0.0,38.534668,0.114667,0.114681,0.119,False,"EŞLEŞMEMİŞ (vekil, farklı seed bloğu; betimsel)"
+B,½T_94,H03_ep0p5x,15,61.465332,0.425035,26.781954,67.535999,6.070667,"[+5.78, +6.36]",0.0,38.534668,0.157538,0.157557,0.178,False,"EŞLEŞMEMİŞ (vekil, farklı seed bloğu; betimsel)"
+A,½T_94,H03_ep0p5x,15,61.465332,0.425035,26.781954,51.477332,-9.988,"[-12.68, -7.30]",1e-06,38.534668,-0.259195,-0.259227,0.27,False,"EŞLEŞMEMİŞ (vekil, farklı seed bloğu; betimsel)"
+C,T_94,B0_ab94,20,69.554999,0.287264,52.903265,71.621331,2.066333,"[+1.87, +2.26]",0.0,30.445001,0.067871,0.067793,0.119,False,"EŞLEŞMEMİŞ (vekil, farklı seed bloğu; betimsel)"
+B,T_94,B0_ab94,20,69.554999,0.287264,52.903265,72.242665,2.687666,"[+2.46, +2.92]",0.0,30.445001,0.088279,0.088178,0.178,False,"EŞLEŞMEMİŞ (vekil, farklı seed bloğu; betimsel)"
+A,T_94,B0_ab94,20,69.554999,0.287264,52.903265,68.709333,-0.845666,"[-1.50, -0.19]",0.014708,30.445001,-0.027777,-0.027745,0.27,False,"EŞLEŞMEMİŞ (vekil, farklı seed bloğu; betimsel)"
+C,2T_94,H03_ep2x,15,72.519999,0.30057,104.831145,73.855998,1.336,"[+1.06, +1.61]",0.0,27.480001,0.048617,0.048617,0.119,False,"EŞLEŞMEMİŞ (vekil, farklı seed bloğu; betimsel)"
+B,2T_94,H03_ep2x,15,72.519999,0.30057,104.831145,74.197332,1.677333,"[+1.47, +1.88]",0.0,27.480001,0.061038,0.061038,0.178,False,"EŞLEŞMEMİŞ (vekil, farklı seed bloğu; betimsel)"
+A,2T_94,H03_ep2x,15,72.519999,0.30057,104.831145,74.314665,1.794666,"[+1.50, +2.08]",0.0,27.480001,0.065308,0.065308,0.27,False,"EŞLEŞMEMİŞ (vekil, farklı seed bloğu; betimsel)"

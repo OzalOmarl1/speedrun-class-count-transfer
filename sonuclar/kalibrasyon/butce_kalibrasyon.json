@@ -1,0 +1,1870 @@
+{
+  "sema_surumu": 1,
+  "durum": "OLCULMUS",
+  "aciklama": "K3 KAL2: --isinma-birak; maks-sure 157.3 (1.5*2*T94); uygunluk ^KAL2_; derle=evet",
+  "makine": "DESKTOP-NMGM83L",
+  "cutout_ayri": false,
+  "adim": [
+    {
+      "genislik_carpani": 1.0,
+      "batch_size": 1024,
+      "t_adim_sn": 0.12171081330213446,
+      "n_olcum": 15,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    },
+    {
+      "genislik_carpani": 0.75,
+      "batch_size": 1024,
+      "t_adim_sn": 0.09066904122572027,
+      "n_olcum": 15,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    },
+    {
+      "genislik_carpani": 1.5,
+      "batch_size": 1024,
+      "t_adim_sn": 0.23509628764984605,
+      "n_olcum": 14,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    },
+    {
+      "genislik_carpani": 2.0,
+      "batch_size": 1024,
+      "t_adim_sn": 0.3222446575996972,
+      "n_olcum": 14,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    },
+    {
+      "genislik_carpani": 0.75,
+      "batch_size": 512,
+      "t_adim_sn": 0.041770442001266186,
+      "n_olcum": 4,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    },
+    {
+      "genislik_carpani": 1.0,
+      "batch_size": 512,
+      "t_adim_sn": 0.05574164911500653,
+      "n_olcum": 3,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    },
+    {
+      "genislik_carpani": 1.5,
+      "batch_size": 512,
+      "t_adim_sn": 0.10234881031200825,
+      "n_olcum": 3,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    },
+    {
+      "genislik_carpani": 2.0,
+      "batch_size": 512,
+      "t_adim_sn": 0.14169094468485396,
+      "n_olcum": 3,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    },
+    {
+      "genislik_carpani": 0.75,
+      "batch_size": 2048,
+      "t_adim_sn": 0.22100114253708433,
+      "n_olcum": 3,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    },
+    {
+      "genislik_carpani": 1.0,
+      "batch_size": 2048,
+      "t_adim_sn": 0.2795777095923182,
+      "n_olcum": 2,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    },
+    {
+      "genislik_carpani": 1.5,
+      "batch_size": 2048,
+      "t_adim_sn": 0.5349496573463962,
+      "n_olcum": 2,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    }
+  ],
+  "sabit": [
+    {
+      "genislik_carpani": 1.0,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "t_sabit_sn": 0.9529656414519361,
+      "n_olcum": 9,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    },
+    {
+      "genislik_carpani": 0.75,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "t_sabit_sn": 0.7267306703050157,
+      "n_olcum": 10,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    },
+    {
+      "genislik_carpani": 1.5,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "t_sabit_sn": 1.4463351923902454,
+      "n_olcum": 8,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    },
+    {
+      "genislik_carpani": 2.0,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "t_sabit_sn": 2.3659785535181967,
+      "n_olcum": 6,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    },
+    {
+      "genislik_carpani": 0.75,
+      "tta_level": 0,
+      "n_deger": 5000,
+      "t_sabit_sn": 0.5016836439831194,
+      "n_olcum": 2,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    },
+    {
+      "genislik_carpani": 1.0,
+      "tta_level": 0,
+      "n_deger": 5000,
+      "t_sabit_sn": 0.4339873903143282,
+      "n_olcum": 2,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    },
+    {
+      "genislik_carpani": 1.5,
+      "tta_level": 0,
+      "n_deger": 5000,
+      "t_sabit_sn": 0.6499513797612158,
+      "n_olcum": 2,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    },
+    {
+      "genislik_carpani": 2.0,
+      "tta_level": 0,
+      "n_deger": 5000,
+      "t_sabit_sn": 0.9865979142125876,
+      "n_olcum": 2,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    },
+    {
+      "genislik_carpani": 0.75,
+      "tta_level": 1,
+      "n_deger": 5000,
+      "t_sabit_sn": 0.48450209038097947,
+      "n_olcum": 2,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    },
+    {
+      "genislik_carpani": 1.0,
+      "tta_level": 1,
+      "n_deger": 5000,
+      "t_sabit_sn": 0.5306502733576586,
+      "n_olcum": 2,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    },
+    {
+      "genislik_carpani": 1.5,
+      "tta_level": 1,
+      "n_deger": 5000,
+      "t_sabit_sn": 0.8109766719193047,
+      "n_olcum": 2,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    },
+    {
+      "genislik_carpani": 2.0,
+      "tta_level": 1,
+      "n_deger": 5000,
+      "t_sabit_sn": 1.256568049662928,
+      "n_olcum": 2,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    },
+    {
+      "genislik_carpani": 1.0,
+      "tta_level": 2,
+      "n_deger": 10000,
+      "t_sabit_sn": 1.8617660451766842,
+      "n_olcum": 3,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    },
+    {
+      "genislik_carpani": 0.75,
+      "tta_level": 0,
+      "n_deger": 10000,
+      "t_sabit_sn": 0.830130007629056,
+      "n_olcum": 2,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    },
+    {
+      "genislik_carpani": 1.0,
+      "tta_level": 0,
+      "n_deger": 10000,
+      "t_sabit_sn": 0.9689192071106105,
+      "n_olcum": 2,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    },
+    {
+      "genislik_carpani": 1.5,
+      "tta_level": 0,
+      "n_deger": 10000,
+      "t_sabit_sn": 1.3299713284613652,
+      "n_olcum": 2,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    },
+    {
+      "genislik_carpani": 2.0,
+      "tta_level": 0,
+      "n_deger": 10000,
+      "t_sabit_sn": 2.099530810332291,
+      "n_olcum": 2,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    },
+    {
+      "genislik_carpani": 0.75,
+      "tta_level": 1,
+      "n_deger": 10000,
+      "t_sabit_sn": 0.7675757066055495,
+      "n_olcum": 2,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    },
+    {
+      "genislik_carpani": 1.0,
+      "tta_level": 1,
+      "n_deger": 10000,
+      "t_sabit_sn": 1.112097315325943,
+      "n_olcum": 2,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    },
+    {
+      "genislik_carpani": 1.5,
+      "tta_level": 1,
+      "n_deger": 10000,
+      "t_sabit_sn": 1.650980653727281,
+      "n_olcum": 2,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    },
+    {
+      "genislik_carpani": 2.0,
+      "tta_level": 1,
+      "n_deger": 10000,
+      "t_sabit_sn": 2.7214333114385605,
+      "n_olcum": 2,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    },
+    {
+      "genislik_carpani": 0.75,
+      "tta_level": 2,
+      "n_deger": 10000,
+      "t_sabit_sn": 1.260754014905199,
+      "n_olcum": 4,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    },
+    {
+      "genislik_carpani": 1.5,
+      "tta_level": 2,
+      "n_deger": 10000,
+      "t_sabit_sn": 2.964893793430408,
+      "n_olcum": 3,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    },
+    {
+      "genislik_carpani": 2.0,
+      "tta_level": 2,
+      "n_deger": 10000,
+      "t_sabit_sn": 4.599430271997722,
+      "n_olcum": 3,
+      "kaynak": "kalibrasyon_uydur (en küçük kareler)"
+    }
+  ],
+  "olcumler": [
+    {
+      "genislik_carpani": 1.0,
+      "batch_size": 1024,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "adim": 129,
+      "sure": 16.598532299041747,
+      "cutout": 0.0,
+      "kaynak": "20261019-045423_KAL2_w1_b1024_t2_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 0.75,
+      "batch_size": 1024,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "adim": 129,
+      "sure": 12.488600892543793,
+      "cutout": 0.0,
+      "kaynak": "20261019-045512_KAL2_w0.75_b1024_t2_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 1.5,
+      "batch_size": 1024,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "adim": 129,
+      "sure": 31.84883589744568,
+      "cutout": 0.0,
+      "kaynak": "20261019-045602_KAL2_w1.5_b1024_t2_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 2.0,
+      "batch_size": 1024,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "adim": 129,
+      "sure": 43.89374039411545,
+      "cutout": 0.0,
+      "kaynak": "20261019-045721_KAL2_w2_b1024_t2_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 0.75,
+      "batch_size": 1024,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "adim": 426,
+      "sure": 38.62313188505173,
+      "cutout": 0.0,
+      "kaynak": "20261019-045852_KAL2_w0.75_b1024_t2_e9.9_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 1.0,
+      "batch_size": 1024,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "adim": 426,
+      "sure": 52.61934361314773,
+      "cutout": 0.0,
+      "kaynak": "20261019-050012_KAL2_w1_b1024_t2_e9.9_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 1.5,
+      "batch_size": 1024,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "adim": 426,
+      "sure": 101.59469211626053,
+      "cutout": 0.0,
+      "kaynak": "20261019-050312_KAL2_w1.5_b1024_t2_e9.9_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 2.0,
+      "batch_size": 1024,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "adim": 426,
+      "sure": 139.78807822179795,
+      "cutout": 0.0,
+      "kaynak": "20261019-050542_KAL2_w2_b1024_t2_e9.9_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 0.75,
+      "batch_size": 512,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "adim": 261,
+      "sure": 11.459837744712832,
+      "cutout": 0.0,
+      "kaynak": "20261019-050852_KAL2_w0.75_b512_t2_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 1.0,
+      "batch_size": 512,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "adim": 261,
+      "sure": 15.448819976806641,
+      "cutout": 0.0,
+      "kaynak": "20261019-050942_KAL2_w1_b512_t2_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 1.5,
+      "batch_size": 512,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "adim": 261,
+      "sure": 28.139771389007567,
+      "cutout": 0.0,
+      "kaynak": "20261019-051032_KAL2_w1.5_b512_t2_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 2.0,
+      "batch_size": 512,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "adim": 261,
+      "sure": 39.69510604524613,
+      "cutout": 0.0,
+      "kaynak": "20261019-051142_KAL2_w2_b512_t2_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 0.75,
+      "batch_size": 2048,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "adim": 63,
+      "sure": 14.527910203933715,
+      "cutout": 0.0,
+      "kaynak": "20261019-051312_KAL2_w0.75_b2048_t2_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 1.0,
+      "batch_size": 2048,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "adim": 63,
+      "sure": 18.57614372444153,
+      "cutout": 0.0,
+      "kaynak": "20261019-051402_KAL2_w1_b2048_t2_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 1.5,
+      "batch_size": 2048,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "adim": 63,
+      "sure": 35.161084319591524,
+      "cutout": 0.0,
+      "kaynak": "20261019-051452_KAL2_w1.5_b2048_t2_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 0.75,
+      "batch_size": 1024,
+      "tta_level": 0,
+      "n_deger": 5000,
+      "adim": 129,
+      "sure": 12.194568405151369,
+      "cutout": 0.0,
+      "kaynak": "20261019-051612_KAL2_w0.75_b1024_t0_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 1.0,
+      "batch_size": 1024,
+      "tta_level": 0,
+      "n_deger": 5000,
+      "adim": 129,
+      "sure": 16.144148998260498,
+      "cutout": 0.0,
+      "kaynak": "20261019-051703_KAL2_w1_b1024_t0_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 1.5,
+      "batch_size": 1024,
+      "tta_level": 0,
+      "n_deger": 5000,
+      "adim": 129,
+      "sure": 30.993480110168456,
+      "cutout": 0.0,
+      "kaynak": "20261019-051752_KAL2_w1.5_b1024_t0_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 2.0,
+      "batch_size": 1024,
+      "tta_level": 0,
+      "n_deger": 5000,
+      "adim": 129,
+      "sure": 42.45696752119065,
+      "cutout": 0.0,
+      "kaynak": "20261019-051912_KAL2_w2_b1024_t0_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 0.75,
+      "batch_size": 1024,
+      "tta_level": 1,
+      "n_deger": 5000,
+      "adim": 129,
+      "sure": 12.051313673973086,
+      "cutout": 0.0,
+      "kaynak": "20261019-052043_KAL2_w0.75_b1024_t1_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 1.0,
+      "batch_size": 1024,
+      "tta_level": 1,
+      "n_deger": 5000,
+      "adim": 129,
+      "sure": 16.234694518566133,
+      "cutout": 0.0,
+      "kaynak": "20261019-052133_KAL2_w1_b1024_t1_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 1.5,
+      "batch_size": 1024,
+      "tta_level": 1,
+      "n_deger": 5000,
+      "adim": 129,
+      "sure": 31.157247740745547,
+      "cutout": 0.0,
+      "kaynak": "20261019-052222_KAL2_w1.5_b1024_t1_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 2.0,
+      "batch_size": 1024,
+      "tta_level": 1,
+      "n_deger": 5000,
+      "adim": 129,
+      "sure": 42.76985303401948,
+      "cutout": 0.0,
+      "kaynak": "20261019-052342_KAL2_w2_b1024_t1_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 2.0,
+      "batch_size": 1024,
+      "tta_level": 1,
+      "n_deger": 5000,
+      "adim": 129,
+      "sure": 42.88240472602845,
+      "cutout": 0.0,
+      "kaynak": "20261019-052514_KAL2_w2_b1024_t1_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 1.5,
+      "batch_size": 1024,
+      "tta_level": 1,
+      "n_deger": 5000,
+      "adim": 129,
+      "sure": 31.11954781675339,
+      "cutout": 0.0,
+      "kaynak": "20261019-052643_KAL2_w1.5_b1024_t1_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 1.0,
+      "batch_size": 1024,
+      "tta_level": 1,
+      "n_deger": 5000,
+      "adim": 129,
+      "sure": 16.227995860099792,
+      "cutout": 0.0,
+      "kaynak": "20261019-052802_KAL2_w1_b1024_t1_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 0.75,
+      "batch_size": 1024,
+      "tta_level": 1,
+      "n_deger": 5000,
+      "adim": 129,
+      "sure": 12.310303143024447,
+      "cutout": 0.0,
+      "kaynak": "20261019-052853_KAL2_w0.75_b1024_t1_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 2.0,
+      "batch_size": 1024,
+      "tta_level": 0,
+      "n_deger": 5000,
+      "adim": 129,
+      "sure": 42.655349967956546,
+      "cutout": 0.0,
+      "kaynak": "20261019-052942_KAL2_w2_b1024_t0_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 1.5,
+      "batch_size": 1024,
+      "tta_level": 0,
+      "n_deger": 5000,
+      "adim": 129,
+      "sure": 30.96126486301422,
+      "cutout": 0.0,
+      "kaynak": "20261019-053112_KAL2_w1.5_b1024_t0_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 1.0,
+      "batch_size": 1024,
+      "tta_level": 0,
+      "n_deger": 5000,
+      "adim": 129,
+      "sure": 16.125215614318847,
+      "cutout": 0.0,
+      "kaynak": "20261019-053223_KAL2_w1_b1024_t0_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 0.75,
+      "batch_size": 1024,
+      "tta_level": 0,
+      "n_deger": 5000,
+      "adim": 129,
+      "sure": 12.2014115190506,
+      "cutout": 0.0,
+      "kaynak": "20261019-053312_KAL2_w0.75_b1024_t0_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 1.5,
+      "batch_size": 2048,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "adim": 63,
+      "sure": 35.13524289083481,
+      "cutout": 0.0,
+      "kaynak": "20261019-053403_KAL2_w1.5_b2048_t2_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 1.0,
+      "batch_size": 2048,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "adim": 63,
+      "sure": 18.556578967094424,
+      "cutout": 0.0,
+      "kaynak": "20261019-053523_KAL2_w1_b2048_t2_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 0.75,
+      "batch_size": 2048,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "adim": 63,
+      "sure": 14.709908523559571,
+      "cutout": 0.0,
+      "kaynak": "20261019-053612_KAL2_w0.75_b2048_t2_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 2.0,
+      "batch_size": 512,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "adim": 261,
+      "sure": 39.22951358938218,
+      "cutout": 0.0,
+      "kaynak": "20261019-053703_KAL2_w2_b512_t2_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 1.5,
+      "batch_size": 512,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "adim": 261,
+      "sure": 28.072873760700222,
+      "cutout": 0.0,
+      "kaynak": "20261019-053832_KAL2_w1.5_b512_t2_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 1.0,
+      "batch_size": 512,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "adim": 261,
+      "sure": 15.452737471580507,
+      "cutout": 0.0,
+      "kaynak": "20261019-053943_KAL2_w1_b512_t2_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 0.75,
+      "batch_size": 512,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "adim": 261,
+      "sure": 11.439139745235444,
+      "cutout": 0.0,
+      "kaynak": "20261019-054033_KAL2_w0.75_b512_t2_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 2.0,
+      "batch_size": 1024,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "adim": 426,
+      "sure": 139.495743060112,
+      "cutout": 0.0,
+      "kaynak": "20261019-054122_KAL2_w2_b1024_t2_e9.9_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 1.5,
+      "batch_size": 1024,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "adim": 426,
+      "sure": 101.60028481721879,
+      "cutout": 0.0,
+      "kaynak": "20261019-054433_KAL2_w1.5_b1024_t2_e9.9_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 1.0,
+      "batch_size": 1024,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "adim": 426,
+      "sure": 52.50896805095673,
+      "cutout": 0.0,
+      "kaynak": "20261019-054703_KAL2_w1_b1024_t2_e9.9_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 0.75,
+      "batch_size": 1024,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "adim": 426,
+      "sure": 39.28166349601745,
+      "cutout": 0.0,
+      "kaynak": "20261019-054833_KAL2_w0.75_b1024_t2_e9.9_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 2.0,
+      "batch_size": 1024,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "adim": 129,
+      "sure": 43.74793307161331,
+      "cutout": 0.0,
+      "kaynak": "20261019-054953_KAL2_w2_b1024_t2_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 1.5,
+      "batch_size": 1024,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "adim": 129,
+      "sure": 31.804511447906492,
+      "cutout": 0.0,
+      "kaynak": "20261019-055132_KAL2_w1.5_b1024_t2_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 1.0,
+      "batch_size": 1024,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "adim": 129,
+      "sure": 16.65788875579834,
+      "cutout": 0.0,
+      "kaynak": "20261019-055253_KAL2_w1_b1024_t2_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 0.75,
+      "batch_size": 1024,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "adim": 129,
+      "sure": 12.52113608264923,
+      "cutout": 0.0,
+      "kaynak": "20261019-055343_KAL2_w0.75_b1024_t2_e3_s0",
+      "veri": "cifar100"
+    },
+    {
+      "genislik_carpani": 1.0,
+      "batch_size": 1024,
+      "tta_level": 2,
+      "n_deger": 10000,
+      "adim": 261,
+      "sure": 33.611851803779594,
+      "cutout": 0.0,
+      "kaynak": "20261019-055451_KAL2_tiny_w1_b1024_t2_e3_s0",
+      "veri": "tinyimagenet32"
+    },
+    {
+      "genislik_carpani": 0.75,
+      "batch_size": 1024,
+      "tta_level": 0,
+      "n_deger": 10000,
+      "adim": 261,
+      "sure": 24.67754435014725,
+      "cutout": 0.0,
+      "kaynak": "20261019-055604_KAL2_tiny_w0.75_b1024_t0_e3_s0",
+      "veri": "tinyimagenet32"
+    },
+    {
+      "genislik_carpani": 1.0,
+      "batch_size": 1024,
+      "tta_level": 0,
+      "n_deger": 10000,
+      "adim": 261,
+      "sure": 32.75049806785584,
+      "cutout": 0.0,
+      "kaynak": "20261019-055703_KAL2_tiny_w1_b1024_t0_e3_s0",
+      "veri": "tinyimagenet32"
+    },
+    {
+      "genislik_carpani": 1.5,
+      "batch_size": 1024,
+      "tta_level": 0,
+      "n_deger": 10000,
+      "adim": 261,
+      "sure": 62.693000814437866,
+      "cutout": 0.0,
+      "kaynak": "20261019-055813_KAL2_tiny_w1.5_b1024_t0_e3_s0",
+      "veri": "tinyimagenet32"
+    },
+    {
+      "genislik_carpani": 2.0,
+      "batch_size": 1024,
+      "tta_level": 0,
+      "n_deger": 10000,
+      "adim": 261,
+      "sure": 86.19490375089646,
+      "cutout": 0.0,
+      "kaynak": "20261019-060004_KAL2_tiny_w2_b1024_t0_e3_s0",
+      "veri": "tinyimagenet32"
+    },
+    {
+      "genislik_carpani": 0.75,
+      "batch_size": 1024,
+      "tta_level": 1,
+      "n_deger": 10000,
+      "adim": 261,
+      "sure": 24.42025083398819,
+      "cutout": 0.0,
+      "kaynak": "20261019-060233_KAL2_tiny_w0.75_b1024_t1_e3_s0",
+      "veri": "tinyimagenet32"
+    },
+    {
+      "genislik_carpani": 1.0,
+      "batch_size": 1024,
+      "tta_level": 1,
+      "n_deger": 10000,
+      "adim": 261,
+      "sure": 32.86372823953629,
+      "cutout": 0.0,
+      "kaynak": "20261019-060334_KAL2_tiny_w1_b1024_t1_e3_s0",
+      "veri": "tinyimagenet32"
+    },
+    {
+      "genislik_carpani": 1.5,
+      "batch_size": 1024,
+      "tta_level": 1,
+      "n_deger": 10000,
+      "adim": 261,
+      "sure": 63.02112324810028,
+      "cutout": 0.0,
+      "kaynak": "20261019-060443_KAL2_tiny_w1.5_b1024_t1_e3_s0",
+      "veri": "tinyimagenet32"
+    },
+    {
+      "genislik_carpani": 2.0,
+      "batch_size": 1024,
+      "tta_level": 1,
+      "n_deger": 10000,
+      "adim": 261,
+      "sure": 86.94239550971984,
+      "cutout": 0.0,
+      "kaynak": "20261019-060643_KAL2_tiny_w2_b1024_t1_e3_s0",
+      "veri": "tinyimagenet32"
+    },
+    {
+      "genislik_carpani": 0.75,
+      "batch_size": 1024,
+      "tta_level": 2,
+      "n_deger": 10000,
+      "adim": 261,
+      "sure": 24.929806605815884,
+      "cutout": 0.0,
+      "kaynak": "20261019-060913_KAL2_tiny_w0.75_b1024_t2_e3_s0",
+      "veri": "tinyimagenet32"
+    },
+    {
+      "genislik_carpani": 1.5,
+      "batch_size": 1024,
+      "tta_level": 2,
+      "n_deger": 10000,
+      "adim": 261,
+      "sure": 64.30251225996018,
+      "cutout": 0.0,
+      "kaynak": "20261019-061014_KAL2_tiny_w1.5_b1024_t2_e3_s0",
+      "veri": "tinyimagenet32"
+    },
+    {
+      "genislik_carpani": 2.0,
+      "batch_size": 1024,
+      "tta_level": 2,
+      "n_deger": 10000,
+      "adim": 261,
+      "sure": 88.64769765901565,
+      "cutout": 0.0,
+      "kaynak": "20261019-061214_KAL2_tiny_w2_b1024_t2_e3_s0",
+      "veri": "tinyimagenet32"
+    },
+    {
+      "genislik_carpani": 0.75,
+      "batch_size": 512,
+      "tta_level": 2,
+      "n_deger": 10000,
+      "adim": 525,
+      "sure": 23.129558932304384,
+      "cutout": 0.0,
+      "kaynak": "20261019-061443_KAL2_tiny_w0.75_b512_t2_e3_s0",
+      "veri": "tinyimagenet32"
+    },
+    {
+      "genislik_carpani": 1.0,
+      "batch_size": 512,
+      "tta_level": 2,
+      "n_deger": 10000,
+      "adim": 525,
+      "sure": 31.176599124908453,
+      "cutout": 0.0,
+      "kaynak": "20261019-061543_KAL2_tiny_w1_b512_t2_e3_s0",
+      "veri": "tinyimagenet32"
+    },
+    {
+      "genislik_carpani": 1.5,
+      "batch_size": 512,
+      "tta_level": 2,
+      "n_deger": 10000,
+      "adim": 525,
+      "sure": 56.75076816129685,
+      "cutout": 0.0,
+      "kaynak": "20261019-061654_KAL2_tiny_w1.5_b512_t2_e3_s0",
+      "veri": "tinyimagenet32"
+    },
+    {
+      "genislik_carpani": 2.0,
+      "batch_size": 512,
+      "tta_level": 2,
+      "n_deger": 10000,
+      "adim": 525,
+      "sure": 78.87283864307403,
+      "cutout": 0.0,
+      "kaynak": "20261019-061844_KAL2_tiny_w2_b512_t2_e3_s0",
+      "veri": "tinyimagenet32"
+    },
+    {
+      "genislik_carpani": 0.75,
+      "batch_size": 2048,
+      "tta_level": 2,
+      "n_deger": 10000,
+      "adim": 129,
+      "sure": 29.800076240062715,
+      "cutout": 0.0,
+      "kaynak": "20261019-062104_KAL2_tiny_w0.75_b2048_t2_e3_s0",
+      "veri": "tinyimagenet32"
+    },
+    {
+      "genislik_carpani": 2.0,
+      "batch_size": 1024,
+      "tta_level": 2,
+      "n_deger": 10000,
+      "adim": 261,
+      "sure": 88.87721174049378,
+      "cutout": 0.0,
+      "kaynak": "20261019-062948_KAL2_tiny_w2_b1024_t2_e3_s0",
+      "veri": "tinyimagenet32"
+    },
+    {
+      "genislik_carpani": 1.5,
+      "batch_size": 1024,
+      "tta_level": 2,
+      "n_deger": 10000,
+      "adim": 261,
+      "sure": 64.2947885260582,
+      "cutout": 0.0,
+      "kaynak": "20261019-063234_KAL2_tiny_w1.5_b1024_t2_e3_s0",
+      "veri": "tinyimagenet32"
+    },
+    {
+      "genislik_carpani": 1.0,
+      "batch_size": 1024,
+      "tta_level": 2,
+      "n_deger": 10000,
+      "adim": 261,
+      "sure": 33.594257535934446,
+      "cutout": 0.0,
+      "kaynak": "20261019-063433_KAL2_tiny_w1_b1024_t2_e3_s0",
+      "veri": "tinyimagenet32"
+    },
+    {
+      "genislik_carpani": 0.75,
+      "batch_size": 1024,
+      "tta_level": 2,
+      "n_deger": 10000,
+      "adim": 261,
+      "sure": 24.951443239212033,
+      "cutout": 0.0,
+      "kaynak": "20261019-063544_KAL2_tiny_w0.75_b1024_t2_e3_s0",
+      "veri": "tinyimagenet32"
+    },
+    {
+      "genislik_carpani": 2.0,
+      "batch_size": 1024,
+      "tta_level": 1,
+      "n_deger": 10000,
+      "adim": 261,
+      "sure": 86.71218238019944,
+      "cutout": 0.0,
+      "kaynak": "20261019-063644_KAL2_tiny_w2_b1024_t1_e3_s0",
+      "veri": "tinyimagenet32"
+    },
+    {
+      "genislik_carpani": 1.5,
+      "batch_size": 1024,
+      "tta_level": 1,
+      "n_deger": 10000,
+      "adim": 261,
+      "sure": 63.00110021257401,
+      "cutout": 0.0,
+      "kaynak": "20261019-063914_KAL2_tiny_w1.5_b1024_t1_e3_s0",
+      "veri": "tinyimagenet32"
+    },
+    {
+      "genislik_carpani": 1.0,
+      "batch_size": 1024,
+      "tta_level": 1,
+      "n_deger": 10000,
+      "adim": 261,
+      "sure": 32.893510934829706,
+      "cutout": 0.0,
+      "kaynak": "20261019-064114_KAL2_tiny_w1_b1024_t1_e3_s0",
+      "veri": "tinyimagenet32"
+    },
+    {
+      "genislik_carpani": 0.75,
+      "batch_size": 1024,
+      "tta_level": 1,
+      "n_deger": 10000,
+      "adim": 261,
+      "sure": 24.44414009904861,
+      "cutout": 0.0,
+      "kaynak": "20261019-064224_KAL2_tiny_w0.75_b1024_t1_e3_s0",
+      "veri": "tinyimagenet32"
+    },
+    {
+      "genislik_carpani": 2.0,
+      "batch_size": 1024,
+      "tta_level": 0,
+      "n_deger": 10000,
+      "adim": 261,
+      "sure": 86.21586913681031,
+      "cutout": 0.0,
+      "kaynak": "20261019-064324_KAL2_tiny_w2_b1024_t0_e3_s0",
+      "veri": "tinyimagenet32"
+    },
+    {
+      "genislik_carpani": 1.5,
+      "batch_size": 1024,
+      "tta_level": 0,
+      "n_deger": 10000,
+      "adim": 261,
+      "sure": 62.68720399570466,
+      "cutout": 0.0,
+      "kaynak": "20261019-064554_KAL2_tiny_w1.5_b1024_t0_e3_s0",
+      "veri": "tinyimagenet32"
+    },
+    {
+      "genislik_carpani": 1.0,
+      "batch_size": 1024,
+      "tta_level": 0,
+      "n_deger": 10000,
+      "adim": 261,
+      "sure": 32.7203848900795,
+      "cutout": 0.0,
+      "kaynak": "20261019-064744_KAL2_tiny_w1_b1024_t0_e3_s0",
+      "veri": "tinyimagenet32"
+    },
+    {
+      "genislik_carpani": 0.75,
+      "batch_size": 1024,
+      "tta_level": 0,
+      "n_deger": 10000,
+      "adim": 261,
+      "sure": 24.31195518493652,
+      "cutout": 0.0,
+      "kaynak": "20261019-064854_KAL2_tiny_w0.75_b1024_t0_e3_s0",
+      "veri": "tinyimagenet32"
+    },
+    {
+      "genislik_carpani": 0.75,
+      "batch_size": 512,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "adim": 711,
+      "sure": 30.60197673225403,
+      "cutout": 0.0,
+      "kaynak": "20261019-064955_KAL2_in32_w0.75_b512_t2_e3_s0",
+      "veri": "imagenet32_100"
+    },
+    {
+      "genislik_carpani": 0.75,
+      "batch_size": 1024,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "adim": 354,
+      "sure": 33.702576698780064,
+      "cutout": 0.0,
+      "kaynak": "20261019-065755_KAL2_in32_w0.75_b1024_t2_e3_s0",
+      "veri": "imagenet32_100"
+    },
+    {
+      "genislik_carpani": 1.0,
+      "batch_size": 1024,
+      "tta_level": 2,
+      "n_deger": 5000,
+      "adim": 354,
+      "sure": 44.66624083518982,
+      "cutout": 0.0,
+      "kaynak": "20261019-065914_KAL2_in32_w1_b1024_t2_e3_s0",
+      "veri": "imagenet32_100"
+    }
+  ],
+  "artik": {
+    "bagil_rms": 0.005681874864315392,
+    "bagil_maks": 0.026081253146495852,
+    "serbestlik": 43
+  },
+  "uygunluk": {
+    "esik": {
+      "tek_cift_oran": 1.1,
+      "ornek_basi_kat": 1.5,
+      "ayrilan_oran": 0.92
+    },
+    "dislanan": [
+      {
+        "veri": "cifar100",
+        "genislik_carpani": 2.0,
+        "batch_size": 2048,
+        "neden": "K3-KAL-TESHIS T10: --isinma-birak ile bile 1254 ms/adım > 822 eşik, ayrılan tepe 6196/6141 MB (sonuclar/k3-kal-teshis.md) — şef kararı 2026-10-19"
+      }
+    ],
+    "kural": "ON-KAYIT §3.1-Φ bellek-uygunluk: (a) tek/çift > 1.10 VEYA (b) örnek-başı > 1.5× aynı w'nin en hızlı hücresi VEYA (c) ayrılan tepe ≥ 0.92·kart → uygun değil; ölçülmemiş = uygun sayılmaz; geri çekilme: aynı B'de alt genişlik, yoksa B=1024'te w ve altı",
+    "hucreler": [
+      {
+        "veri": "cifar100",
+        "genislik_carpani": 0.75,
+        "batch_size": 512,
+        "uygun": true,
+        "neden": [],
+        "olcum": {
+          "n": 2,
+          "tek_cift_maks": 1.002532265969613,
+          "ornek_basi_kat": 1.0,
+          "ms_adim_medyan": 42.22586206896552,
+          "ayrilan_oran_maks": 0.41657845452324727,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261019-050852_KAL2_w0.75_b512_t2_e3_s0",
+            "20261019-054033_KAL2_w0.75_b512_t2_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "cifar100",
+        "genislik_carpani": 0.75,
+        "batch_size": 1024,
+        "uygun": true,
+        "neden": [],
+        "olcum": {
+          "n": 8,
+          "tek_cift_maks": 1.0048865186655096,
+          "ornek_basi_kat": 1.1069,
+          "ms_adim_medyan": 93.48081395348837,
+          "ayrilan_oran_maks": 0.4103900333849035,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261019-045512_KAL2_w0.75_b1024_t2_e3_s0",
+            "20261019-045852_KAL2_w0.75_b1024_t2_e9.9_s0",
+            "20261019-051612_KAL2_w0.75_b1024_t0_e3_s0",
+            "20261019-052043_KAL2_w0.75_b1024_t1_e3_s0",
+            "20261019-052853_KAL2_w0.75_b1024_t1_e3_s0",
+            "20261019-053312_KAL2_w0.75_b1024_t0_e3_s0",
+            "20261019-054833_KAL2_w0.75_b1024_t2_e9.9_s0",
+            "20261019-055343_KAL2_w0.75_b1024_t2_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "cifar100",
+        "genislik_carpani": 0.75,
+        "batch_size": 2048,
+        "uygun": true,
+        "neden": [],
+        "olcum": {
+          "n": 2,
+          "tek_cift_maks": 1.0042859884427573,
+          "ornek_basi_kat": 1.3331,
+          "ms_adim_medyan": 225.1642857142857,
+          "ayrilan_oran_maks": 0.5957169611595147,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261019-051312_KAL2_w0.75_b2048_t2_e3_s0",
+            "20261019-053612_KAL2_w0.75_b2048_t2_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "cifar100",
+        "genislik_carpani": 1.0,
+        "batch_size": 512,
+        "uygun": true,
+        "neden": [],
+        "olcum": {
+          "n": 2,
+          "tek_cift_maks": 1.0000402617010573,
+          "ornek_basi_kat": 1.0,
+          "ms_adim_medyan": 57.0882183908046,
+          "ayrilan_oran_maks": 0.42765247129712564,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261019-050942_KAL2_w1_b512_t2_e3_s0",
+            "20261019-053943_KAL2_w1_b512_t2_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "cifar100",
+        "genislik_carpani": 1.0,
+        "batch_size": 1024,
+        "uygun": true,
+        "neden": [],
+        "olcum": {
+          "n": 9,
+          "tek_cift_maks": 1.0095277392250273,
+          "ornek_basi_kat": 1.0868,
+          "ms_adim_medyan": 124.08953488372093,
+          "ayrilan_oran_maks": 0.44947479846918004,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261019-045423_KAL2_w1_b1024_t2_e3_s0",
+            "20261019-050012_KAL2_w1_b1024_t2_e9.9_s0",
+            "20261019-050142_KAL2_w1_b1024_t2_e9.9_c12_s0",
+            "20261019-051703_KAL2_w1_b1024_t0_e3_s0",
+            "20261019-052133_KAL2_w1_b1024_t1_e3_s0",
+            "20261019-052802_KAL2_w1_b1024_t1_e3_s0",
+            "20261019-053223_KAL2_w1_b1024_t0_e3_s0",
+            "20261019-054703_KAL2_w1_b1024_t2_e9.9_s0",
+            "20261019-055253_KAL2_w1_b1024_t2_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "cifar100",
+        "genislik_carpani": 1.0,
+        "batch_size": 2048,
+        "uygun": true,
+        "neden": [],
+        "olcum": {
+          "n": 2,
+          "tek_cift_maks": 1.0032699366032696,
+          "ornek_basi_kat": 1.2512,
+          "ms_adim_medyan": 285.70714285714286,
+          "ayrilan_oran_maks": 0.6784463805879,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261019-051402_KAL2_w1_b2048_t2_e3_s0",
+            "20261019-053523_KAL2_w1_b2048_t2_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "cifar100",
+        "genislik_carpani": 1.5,
+        "batch_size": 512,
+        "uygun": true,
+        "neden": [],
+        "olcum": {
+          "n": 2,
+          "tek_cift_maks": 1.0003643912457763,
+          "ornek_basi_kat": 1.0,
+          "ms_adim_medyan": 103.98965517241379,
+          "ayrilan_oran_maks": 0.4475205602149662,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261019-051032_KAL2_w1.5_b512_t2_e3_s0",
+            "20261019-053832_KAL2_w1.5_b512_t2_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "cifar100",
+        "genislik_carpani": 1.5,
+        "batch_size": 1024,
+        "uygun": true,
+        "neden": [],
+        "olcum": {
+          "n": 8,
+          "tek_cift_maks": 1.0038553887598336,
+          "ornek_basi_kat": 1.1472,
+          "ms_adim_medyan": 238.5994186046512,
+          "ayrilan_oran_maks": 0.5550036641967266,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261019-045602_KAL2_w1.5_b1024_t2_e3_s0",
+            "20261019-050312_KAL2_w1.5_b1024_t2_e9.9_s0",
+            "20261019-051752_KAL2_w1.5_b1024_t0_e3_s0",
+            "20261019-052222_KAL2_w1.5_b1024_t1_e3_s0",
+            "20261019-052643_KAL2_w1.5_b1024_t1_e3_s0",
+            "20261019-053112_KAL2_w1.5_b1024_t0_e3_s0",
+            "20261019-054433_KAL2_w1.5_b1024_t2_e9.9_s0",
+            "20261019-055132_KAL2_w1.5_b1024_t2_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "cifar100",
+        "genislik_carpani": 1.5,
+        "batch_size": 2048,
+        "uygun": true,
+        "neden": [],
+        "olcum": {
+          "n": 2,
+          "tek_cift_maks": 1.0013979742561723,
+          "ornek_basi_kat": 1.303,
+          "ms_adim_medyan": 541.9988095238095,
+          "ayrilan_oran_maks": 0.8162201775099748,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261019-051452_KAL2_w1.5_b2048_t2_e3_s0",
+            "20261019-053403_KAL2_w1.5_b2048_t2_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "cifar100",
+        "genislik_carpani": 2.0,
+        "batch_size": 512,
+        "uygun": true,
+        "neden": [],
+        "olcum": {
+          "n": 2,
+          "tek_cift_maks": 1.0002434159900746,
+          "ornek_basi_kat": 1.0067,
+          "ms_adim_medyan": 145.4994252873563,
+          "ayrilan_oran_maks": 0.5504437749368943,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261019-051142_KAL2_w2_b512_t2_e3_s0",
+            "20261019-053703_KAL2_w2_b512_t2_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "cifar100",
+        "genislik_carpani": 2.0,
+        "batch_size": 1024,
+        "uygun": true,
+        "neden": [],
+        "olcum": {
+          "n": 8,
+          "tek_cift_maks": 1.0030706535291143,
+          "ornek_basi_kat": 1.1327,
+          "ms_adim_medyan": 327.40581395348835,
+          "ayrilan_oran_maks": 0.6269847732269359,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261019-045721_KAL2_w2_b1024_t2_e3_s0",
+            "20261019-050542_KAL2_w2_b1024_t2_e9.9_s0",
+            "20261019-051912_KAL2_w2_b1024_t0_e3_s0",
+            "20261019-052342_KAL2_w2_b1024_t1_e3_s0",
+            "20261019-052514_KAL2_w2_b1024_t1_e3_s0",
+            "20261019-052942_KAL2_w2_b1024_t0_e3_s0",
+            "20261019-054122_KAL2_w2_b1024_t2_e9.9_s0",
+            "20261019-054953_KAL2_w2_b1024_t2_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "cifar100",
+        "genislik_carpani": 2.0,
+        "batch_size": 2048,
+        "uygun": false,
+        "neden": [
+          "dışlandı: K3-KAL-TESHIS T10: --isinma-birak ile bile 1254 ms/adım > 822 eşik, ayrılan tepe 6196/6141 MB (sonuclar/k3-kal-teshis.md) — şef kararı 2026-10-19"
+        ],
+        "olcum": null
+      },
+      {
+        "veri": "imagenet32_100",
+        "genislik_carpani": 0.75,
+        "batch_size": 512,
+        "uygun": true,
+        "neden": [],
+        "olcum": {
+          "n": 1,
+          "tek_cift_maks": 1.0019821309401677,
+          "ornek_basi_kat": 1.0042,
+          "ms_adim_medyan": 42.4035864978903,
+          "ayrilan_oran_maks": 0.8865727546616725,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261019-064955_KAL2_in32_w0.75_b512_t2_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "imagenet32_100",
+        "genislik_carpani": 0.75,
+        "batch_size": 1024,
+        "uygun": true,
+        "neden": [],
+        "olcum": {
+          "n": 1,
+          "tek_cift_maks": 1.0048870547350128,
+          "ornek_basi_kat": 1.1115,
+          "ms_adim_medyan": 93.86949152542374,
+          "ayrilan_oran_maks": 0.885921341910268,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261019-065755_KAL2_in32_w0.75_b1024_t2_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "imagenet32_100",
+        "genislik_carpani": 0.75,
+        "batch_size": 2048,
+        "uygun": false,
+        "neden": [
+          "(b) örnek-başı 1.58× en hızlı w=0.75 hücresi > 1.5",
+          "(c) ayrılan tepe 1.052·kart ≥ 0.92"
+        ],
+        "olcum": {
+          "n": 1,
+          "tek_cift_maks": 1.0128162471366602,
+          "ornek_basi_kat": 1.5784,
+          "ms_adim_medyan": 266.58898305084745,
+          "ayrilan_oran_maks": 1.0523572998941455,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261019-070844_KAL2_in32_w0.75_b2048_t2_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "imagenet32_100",
+        "genislik_carpani": 1.0,
+        "batch_size": 512,
+        "uygun": false,
+        "neden": [
+          "(c) ayrılan tepe 0.925·kart ≥ 0.92"
+        ],
+        "olcum": {
+          "n": 1,
+          "tek_cift_maks": 1.0021746502130422,
+          "ornek_basi_kat": 1.0037,
+          "ms_adim_medyan": 57.300210970464136,
+          "ayrilan_oran_maks": 0.9246804006188422,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261019-065114_KAL2_in32_w1_b512_t2_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "imagenet32_100",
+        "genislik_carpani": 1.0,
+        "batch_size": 1024,
+        "uygun": true,
+        "neden": [],
+        "olcum": {
+          "n": 1,
+          "tek_cift_maks": 1.002930612634348,
+          "ornek_basi_kat": 1.0907,
+          "ms_adim_medyan": 124.52711864406778,
+          "ayrilan_oran_maks": 0.904160898949597,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261019-065914_KAL2_in32_w1_b1024_t2_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "imagenet32_100",
+        "genislik_carpani": 1.0,
+        "batch_size": 2048,
+        "uygun": false,
+        "neden": [
+          "(b) örnek-başı 10.39× en hızlı w=1 hücresi > 1.5",
+          "(c) ayrılan tepe 1.143·kart ≥ 0.92"
+        ],
+        "olcum": {
+          "n": 1,
+          "tek_cift_maks": 1.0034967262026169,
+          "ornek_basi_kat": 10.3894,
+          "ms_adim_medyan": 2372.4576271186443,
+          "ayrilan_oran_maks": 1.142903672339386,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261019-071025_KAL2_in32_w1_b2048_t2_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "imagenet32_100",
+        "genislik_carpani": 1.5,
+        "batch_size": 512,
+        "uygun": false,
+        "neden": [
+          "(c) ayrılan tepe 0.989·kart ≥ 0.92"
+        ],
+        "olcum": {
+          "n": 1,
+          "tek_cift_maks": 1.0062789334303675,
+          "ornek_basi_kat": 1.0067,
+          "ms_adim_medyan": 104.68839662447259,
+          "ayrilan_oran_maks": 0.9885188502564938,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261019-065234_KAL2_in32_w1.5_b512_t2_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "imagenet32_100",
+        "genislik_carpani": 1.5,
+        "batch_size": 1024,
+        "uygun": false,
+        "neden": [
+          "(c) ayrılan tepe 0.980·kart ≥ 0.92"
+        ],
+        "olcum": {
+          "n": 1,
+          "tek_cift_maks": 1.0055015835735384,
+          "ornek_basi_kat": 1.1482,
+          "ms_adim_medyan": 238.79915254237287,
+          "ayrilan_oran_maks": 0.9797247781125316,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261019-070045_KAL2_in32_w1.5_b1024_t2_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "imagenet32_100",
+        "genislik_carpani": 1.5,
+        "batch_size": 2048,
+        "uygun": false,
+        "neden": [
+          "kalıtım: tinyimagenet32 (n=90000) hücresi uygun değil; imagenet32_100 daha büyük"
+        ],
+        "olcum": null
+      },
+      {
+        "veri": "imagenet32_100",
+        "genislik_carpani": 2.0,
+        "batch_size": 512,
+        "uygun": false,
+        "neden": [
+          "(c) ayrılan tepe 1.044·kart ≥ 0.92"
+        ],
+        "olcum": {
+          "n": 1,
+          "tek_cift_maks": 1.0048243051983337,
+          "ornek_basi_kat": 1.007,
+          "ms_adim_medyan": 145.5362869198312,
+          "ayrilan_oran_maks": 1.0442146405015877,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261019-065454_KAL2_in32_w2_b512_t2_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "imagenet32_100",
+        "genislik_carpani": 2.0,
+        "batch_size": 1024,
+        "uygun": false,
+        "neden": [
+          "(c) ayrılan tepe 1.053·kart ≥ 0.92"
+        ],
+        "olcum": {
+          "n": 1,
+          "tek_cift_maks": 1.00554885033958,
+          "ornek_basi_kat": 1.1498,
+          "ms_adim_medyan": 332.33644067796604,
+          "ayrilan_oran_maks": 1.0526830062698478,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261019-070315_KAL2_in32_w2_b1024_t2_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "imagenet32_100",
+        "genislik_carpani": 2.0,
+        "batch_size": 2048,
+        "uygun": false,
+        "neden": [
+          "kalıtım: cifar100 (n=45000) hücresi uygun değil; imagenet32_100 daha büyük"
+        ],
+        "olcum": null
+      },
+      {
+        "veri": "tinyimagenet32",
+        "genislik_carpani": 0.75,
+        "batch_size": 512,
+        "uygun": true,
+        "neden": [],
+        "olcum": {
+          "n": 1,
+          "tek_cift_maks": 1.000955662637629,
+          "ornek_basi_kat": 1.0059,
+          "ms_adim_medyan": 42.474000000000004,
+          "ayrilan_oran_maks": 0.6308932497353635,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261019-061443_KAL2_tiny_w0.75_b512_t2_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "tinyimagenet32",
+        "genislik_carpani": 0.75,
+        "batch_size": 1024,
+        "uygun": true,
+        "neden": [],
+        "olcum": {
+          "n": 6,
+          "tek_cift_maks": 1.003503784336463,
+          "ornek_basi_kat": 1.0939,
+          "ms_adim_medyan": 92.38591954022989,
+          "ayrilan_oran_maks": 0.700920120511359,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261019-055604_KAL2_tiny_w0.75_b1024_t0_e3_s0",
+            "20261019-060233_KAL2_tiny_w0.75_b1024_t1_e3_s0",
+            "20261019-060913_KAL2_tiny_w0.75_b1024_t2_e3_s0",
+            "20261019-063544_KAL2_tiny_w0.75_b1024_t2_e3_s0",
+            "20261019-064224_KAL2_tiny_w0.75_b1024_t1_e3_s0",
+            "20261019-064854_KAL2_tiny_w0.75_b1024_t0_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "tinyimagenet32",
+        "genislik_carpani": 0.75,
+        "batch_size": 2048,
+        "uygun": true,
+        "neden": [],
+        "olcum": {
+          "n": 1,
+          "tek_cift_maks": 0.9999689151383276,
+          "ornek_basi_kat": 1.3288,
+          "ms_adim_medyan": 224.43837209302328,
+          "ayrilan_oran_maks": 0.8693103167494504,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261019-062104_KAL2_tiny_w0.75_b2048_t2_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "tinyimagenet32",
+        "genislik_carpani": 1.0,
+        "batch_size": 512,
+        "uygun": true,
+        "neden": [],
+        "olcum": {
+          "n": 1,
+          "tek_cift_maks": 1.001999220304081,
+          "ornek_basi_kat": 1.0023,
+          "ms_adim_medyan": 57.22228571428572,
+          "ayrilan_oran_maks": 0.7181825584235811,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261019-061543_KAL2_tiny_w1_b512_t2_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "tinyimagenet32",
+        "genislik_carpani": 1.0,
+        "batch_size": 1024,
+        "uygun": true,
+        "neden": [],
+        "olcum": {
+          "n": 6,
+          "tek_cift_maks": 1.0030364747269025,
+          "ornek_basi_kat": 1.0907,
+          "ms_adim_medyan": 124.53649425287357,
+          "ayrilan_oran_maks": 0.7403305919713379,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261019-055451_KAL2_tiny_w1_b1024_t2_e3_s0",
+            "20261019-055703_KAL2_tiny_w1_b1024_t0_e3_s0",
+            "20261019-060334_KAL2_tiny_w1_b1024_t1_e3_s0",
+            "20261019-063433_KAL2_tiny_w1_b1024_t2_e3_s0",
+            "20261019-064114_KAL2_tiny_w1_b1024_t1_e3_s0",
+            "20261019-064744_KAL2_tiny_w1_b1024_t0_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "tinyimagenet32",
+        "genislik_carpani": 1.0,
+        "batch_size": 2048,
+        "uygun": false,
+        "neden": [
+          "(c) ayrılan tepe 0.951·kart ≥ 0.92"
+        ],
+        "olcum": {
+          "n": 1,
+          "tek_cift_maks": 1.0081418729604115,
+          "ornek_basi_kat": 1.2409,
+          "ms_adim_medyan": 283.353488372093,
+          "ayrilan_oran_maks": 0.9510626170507288,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261019-062213_KAL2_tiny_w1_b2048_t2_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "tinyimagenet32",
+        "genislik_carpani": 1.5,
+        "batch_size": 512,
+        "uygun": true,
+        "neden": [],
+        "olcum": {
+          "n": 1,
+          "tek_cift_maks": 1.0005585796742713,
+          "ornek_basi_kat": 1.0037,
+          "ms_adim_medyan": 104.37542857142859,
+          "ayrilan_oran_maks": 0.7729012295415683,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261019-061654_KAL2_tiny_w1.5_b512_t2_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "tinyimagenet32",
+        "genislik_carpani": 1.5,
+        "batch_size": 1024,
+        "uygun": true,
+        "neden": [],
+        "olcum": {
+          "n": 6,
+          "tek_cift_maks": 1.002517749652724,
+          "ornek_basi_kat": 1.1476,
+          "ms_adim_medyan": 238.68045977011494,
+          "ayrilan_oran_maks": 0.8028662161061803,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261019-055813_KAL2_tiny_w1.5_b1024_t0_e3_s0",
+            "20261019-060443_KAL2_tiny_w1.5_b1024_t1_e3_s0",
+            "20261019-061014_KAL2_tiny_w1.5_b1024_t2_e3_s0",
+            "20261019-063234_KAL2_tiny_w1.5_b1024_t2_e3_s0",
+            "20261019-063914_KAL2_tiny_w1.5_b1024_t1_e3_s0",
+            "20261019-064554_KAL2_tiny_w1.5_b1024_t0_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "tinyimagenet32",
+        "genislik_carpani": 1.5,
+        "batch_size": 2048,
+        "uygun": false,
+        "neden": [
+          "(b) örnek-başı 4.97× en hızlı w=1.5 hücresi > 1.5",
+          "(c) ayrılan tepe 1.141·kart ≥ 0.92"
+        ],
+        "olcum": {
+          "n": 1,
+          "tek_cift_maks": 1.0029699199834152,
+          "ornek_basi_kat": 4.9697,
+          "ms_adim_medyan": 2067.1720930232555,
+          "ayrilan_oran_maks": 1.14062372770947,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261019-062334_KAL2_tiny_w1.5_b2048_t2_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "tinyimagenet32",
+        "genislik_carpani": 2.0,
+        "batch_size": 512,
+        "uygun": true,
+        "neden": [],
+        "olcum": {
+          "n": 1,
+          "tek_cift_maks": 1.001729316464913,
+          "ornek_basi_kat": 1.0,
+          "ms_adim_medyan": 144.52542857142856,
+          "ayrilan_oran_maks": 0.8768015633906033,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261019-061844_KAL2_tiny_w2_b512_t2_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "tinyimagenet32",
+        "genislik_carpani": 2.0,
+        "batch_size": 1024,
+        "uygun": true,
+        "neden": [],
+        "olcum": {
+          "n": 6,
+          "tek_cift_maks": 1.001483643097903,
+          "ornek_basi_kat": 1.1352,
+          "ms_adim_medyan": 328.1333333333333,
+          "ayrilan_oran_maks": 0.8996010096897646,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261019-060004_KAL2_tiny_w2_b1024_t0_e3_s0",
+            "20261019-060643_KAL2_tiny_w2_b1024_t1_e3_s0",
+            "20261019-061214_KAL2_tiny_w2_b1024_t2_e3_s0",
+            "20261019-062948_KAL2_tiny_w2_b1024_t2_e3_s0",
+            "20261019-063644_KAL2_tiny_w2_b1024_t1_e3_s0",
+            "20261019-064324_KAL2_tiny_w2_b1024_t0_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "tinyimagenet32",
+        "genislik_carpani": 2.0,
+        "batch_size": 2048,
+        "uygun": false,
+        "neden": [
+          "kalıtım: cifar100 (n=45000) hücresi uygun değil; tinyimagenet32 daha büyük"
+        ],
+        "olcum": null
+      }
+    ],
+    "desen": "^KAL2_",
+    "uydurmadan_atilan": [
+      "20261019-062213_KAL2_tiny_w1_b2048_t2_e3_s0",
+      "20261019-065114_KAL2_in32_w1_b512_t2_e3_s0",
+      "20261019-065234_KAL2_in32_w1.5_b512_t2_e3_s0",
+      "20261019-065454_KAL2_in32_w2_b512_t2_e3_s0",
+      "20261019-070045_KAL2_in32_w1.5_b1024_t2_e3_s0",
+      "20261019-070315_KAL2_in32_w2_b1024_t2_e3_s0",
+      "20261019-070844_KAL2_in32_w0.75_b2048_t2_e3_s0"
+    ]
+  },
+  "filtre": {
+    "desen": "^KAL2_(?!.*_c12)",
+    "maks_sure_sn": 157.3
+  }
+}

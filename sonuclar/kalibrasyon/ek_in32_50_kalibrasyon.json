@@ -1,0 +1,231 @@
+{
+  "sema": "ek_kalibrasyon/1",
+  "veri": "imagenet32_50",
+  "durum": "OLCULMUS",
+  "sorunlar": [],
+  "zaman": "2026-10-27T21:11:20",
+  "temel_kalibrasyon": "sonuclar/kalibrasyon/butce_kalibrasyon.json",
+  "temel_kalibrasyon_sha256": "8671756ecceed6895b87e6494a7d11ddc6a945f058c23647c1012d095384b56d",
+  "uygunluk_desen": "^(KAL2_|EKKAL_)",
+  "esik": {
+    "tek_cift_oran": 1.1,
+    "ornek_basi_kat": 1.5,
+    "ayrilan_oran": 0.92
+  },
+  "uygunluk": {
+    "kural": "ON-KAYIT §3.1-Φ bellek-uygunluk: (a) tek/çift > 1.10 VEYA (b) örnek-başı > 1.5× aynı w'nin en hızlı hücresi VEYA (c) ayrılan tepe ≥ 0.92·kart → uygun değil; ölçülmemiş = uygun sayılmaz; geri çekilme: aynı B'de alt genişlik, yoksa B=1024'te w ve altı",
+    "hucreler": [
+      {
+        "veri": "imagenet32_50",
+        "genislik_carpani": 0.75,
+        "batch_size": 512,
+        "uygun": true,
+        "neden": [],
+        "olcum": {
+          "n": 2,
+          "tek_cift_maks": 1.0005355143371792,
+          "ornek_basi_kat": 1.0139,
+          "ms_adim_medyan": 42.81197916666666,
+          "ayrilan_oran_maks": 0.24558260727953748,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261027-204630_EKKAL_in32_50_w0.75_b512_t2_e3_s0",
+            "20261027-204849_EKKAL_in32_50_w0.75_b512_t2_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "imagenet32_50",
+        "genislik_carpani": 0.75,
+        "batch_size": 1024,
+        "uygun": true,
+        "neden": [],
+        "olcum": {
+          "n": 2,
+          "tek_cift_maks": 0.9999551388452741,
+          "ornek_basi_kat": 1.1048,
+          "ms_adim_medyan": 93.30520833333334,
+          "ayrilan_oran_maks": 0.3198436609396629,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261027-204710_EKKAL_in32_50_w0.75_b1024_t2_e3_s0",
+            "20261027-204801_EKKAL_in32_50_w0.75_b1024_t2_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "imagenet32_50",
+        "genislik_carpani": 1.0,
+        "batch_size": 512,
+        "uygun": true,
+        "neden": [],
+        "olcum": {
+          "n": 2,
+          "tek_cift_maks": 1.00094059764127,
+          "ornek_basi_kat": 1.0123,
+          "ms_adim_medyan": 57.78958333333333,
+          "ayrilan_oran_maks": 0.30225551665173844,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261027-204551_EKKAL_in32_50_w1_b512_t2_e3_s0",
+            "20261027-204929_EKKAL_in32_50_w1_b512_t2_e3_s0"
+          ]
+        }
+      },
+      {
+        "veri": "imagenet32_50",
+        "genislik_carpani": 1.0,
+        "batch_size": 1024,
+        "uygun": true,
+        "neden": [],
+        "olcum": {
+          "n": 2,
+          "tek_cift_maks": 1.0016949715843002,
+          "ornek_basi_kat": 1.0964,
+          "ms_adim_medyan": 125.18749999999999,
+          "ayrilan_oran_maks": 0.3771679830632685,
+          "isinma_birak": true,
+          "kaynak": [
+            "20261027-204440_EKKAL_in32_50_w1_b1024_t2_e3_s0",
+            "20261027-205010_EKKAL_in32_50_w1_b1024_t2_e3_s0"
+          ]
+        }
+      }
+    ]
+  },
+  "sabit": [
+    {
+      "genislik_carpani": 0.75,
+      "tta_level": 2,
+      "n_deger": 2500,
+      "t_sabit_sn": 0.3825084156789318,
+      "n_olcum": 4,
+      "kaynak": "ek_kalibrasyon: medyan(egitim_sure_sn − t_adim_mühürlü·adim), EKKAL sure_gecerli=1"
+    },
+    {
+      "genislik_carpani": 1.0,
+      "tta_level": 2,
+      "n_deger": 2500,
+      "t_sabit_sn": 0.5549758839782797,
+      "n_olcum": 4,
+      "kaynak": "ek_kalibrasyon: medyan(egitim_sure_sn − t_adim_mühürlü·adim), EKKAL sure_gecerli=1"
+    }
+  ],
+  "t_dogrulama": {
+    "tol": 0.05,
+    "n": 8,
+    "maks_bagil": 0.006530934733126825,
+    "kosumlar": [
+      {
+        "run": "20261027-204440_EKKAL_in32_50_w1_b1024_t2_e3_s0",
+        "w": 1.0,
+        "B": 1024,
+        "tta": 2,
+        "n_deger": 2500,
+        "adim": 72,
+        "sure": 9.31940818977356,
+        "gecerli": 1,
+        "ayrilan_oran": 0.3771679830632685,
+        "ongoru": 9.318154441731961,
+        "bagil": -0.00013453086462877906
+      },
+      {
+        "run": "20261027-204551_EKKAL_in32_50_w1_b512_t2_e3_s0",
+        "w": 1.0,
+        "B": 512,
+        "tta": 2,
+        "n_deger": 2500,
+        "adim": 144,
+        "sure": 8.63418865776062,
+        "gecerli": 1,
+        "ayrilan_oran": 0.30225551665173844,
+        "ongoru": 8.58177335653922,
+        "bagil": -0.006070668976440263
+      },
+      {
+        "run": "20261027-204630_EKKAL_in32_50_w0.75_b512_t2_e3_s0",
+        "w": 0.75,
+        "B": 512,
+        "tta": 2,
+        "n_deger": 2500,
+        "adim": 144,
+        "sure": 6.374526669025422,
+        "gecerli": 1,
+        "ayrilan_oran": 0.24558260727953748,
+        "ongoru": 6.397452063861262,
+        "bagil": 0.0035964073924481532
+      },
+      {
+        "run": "20261027-204710_EKKAL_in32_50_w0.75_b1024_t2_e3_s0",
+        "w": 0.75,
+        "B": 1024,
+        "tta": 2,
+        "n_deger": 2500,
+        "adim": 72,
+        "sure": 6.956109279632569,
+        "gecerli": 1,
+        "ayrilan_oran": 0.3198436609396629,
+        "ongoru": 6.910679383930791,
+        "bagil": -0.006530934733126825
+      },
+      {
+        "run": "20261027-204801_EKKAL_in32_50_w0.75_b1024_t2_e3_s0",
+        "w": 0.75,
+        "B": 1024,
+        "tta": 2,
+        "n_deger": 2500,
+        "adim": 72,
+        "sure": 6.897384586334229,
+        "gecerli": 1,
+        "ayrilan_oran": 0.3198436609396629,
+        "ongoru": 6.910679383930791,
+        "bagil": 0.001927512875373516
+      },
+      {
+        "run": "20261027-204849_EKKAL_in32_50_w0.75_b512_t2_e3_s0",
+        "w": 0.75,
+        "B": 512,
+        "tta": 2,
+        "n_deger": 2500,
+        "adim": 144,
+        "sure": 6.410746861457825,
+        "gecerli": 1,
+        "ayrilan_oran": 0.24558260727953748,
+        "ongoru": 6.397452063861262,
+        "bagil": -0.0020738297555457086
+      },
+      {
+        "run": "20261027-204929_EKKAL_in32_50_w1_b512_t2_e3_s0",
+        "w": 1.0,
+        "B": 512,
+        "tta": 2,
+        "n_deger": 2500,
+        "adim": 144,
+        "sure": 8.580519608497621,
+        "gecerli": 1,
+        "ayrilan_oran": 0.30225551665173844,
+        "ongoru": 8.58177335653922,
+        "bagil": 0.00014611563154720564
+      },
+      {
+        "run": "20261027-205010_EKKAL_in32_50_w1_b1024_t2_e3_s0",
+        "w": 1.0,
+        "B": 1024,
+        "tta": 2,
+        "n_deger": 2500,
+        "adim": 72,
+        "sure": 9.291672732353211,
+        "gecerli": 1,
+        "ayrilan_oran": 0.3771679830632685,
+        "ongoru": 9.318154441731961,
+        "bagil": 0.00285004757932783
+      }
+    ]
+  },
+  "kosum_sayisi": {
+    "rc0": 8,
+    "sure_gecerli": 8
+  },
+  "muhurlu_hucre_farki_yeniden_hesapta": [],
+  "not": "mühürlü hucre_uygunluk.json KULLANILMAYA DEVAM EDER (ana veriler); 'muhurlu_hucre_farki' yalnız yöntem tutarlılığı bilgisidir"
+}

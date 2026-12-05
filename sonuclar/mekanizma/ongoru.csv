@@ -1,0 +1,33 @@
+id,rejim,aciklama,deger,esik,durum
+P1a-1,recete,B0 head rel_dw: c10 > c100,0.6683308228070127,oran < 1,DESTEK
+P1b,recete,B0 head rel_dw oranı c100/c10 ≤ 0.8,0.6683308228070127,≤ 0.8,DESTEK
+P1c-100,recete,B0 (head oranı)/(gövde oranı) c100/c10 ≤ 0.6,0.6171317737889578,≤ 0.6,YANLIŞLANDI
+P1d-1,recete,B0 sınıf-başı ort. gradyan normu: c10 > c100,0.4782437979239229,oran < 1,DESTEK
+P1e,recete,(ikincil) B0 head ||g||/||w|| oranı c100/c10 ≤ 0.8,0.5293470694597384,≤ 0.8,DESTEK
+P1e-govde,recete,"(ikincil, betimsel) B0 gövde ||g||/||w|| oranı c100/c10",1.0972014441243936,—,BETİMSEL
+P1a-2,recete,B0 head rel_dw: c100 > tiny,0.9532856228276481,oran < 1,DESTEK
+P1c-200,recete,B0 (head oranı)/(gövde oranı) tiny/c10 ≤ 0.6,0.5536026215089003,≤ 0.6,DESTEK
+P1d-2,recete,B0 sınıf-başı ort. gradyan normu: c100 > tiny,0.8379532937352863,oran < 1,DESTEK
+P2-c100,recete,RC head rel_dw log-açığı kapama (c100 vs B0_c10) ≥ 0.5,-0.2893551775033443,≥ 0.5,YANLIŞLANDI
+P2t-c100,recete,(ikincil) RC head toplam hareket log-açığı kapama (c100) ≥ 0.5,-4.936023561272278,≥ 0.5,YANLIŞLANDI
+P2-tiny,recete,RC head rel_dw log-açığı kapama (tiny vs B0_c10) ≥ 0.5,-0.35470853713907613,≥ 0.5,YANLIŞLANDI
+P2t-tiny,recete,(ikincil) RC head toplam hareket log-açığı kapama (tiny) ≥ 0.5,-333.07014719918993,≥ 0.5,YANLIŞLANDI
+P3a,recete,B0 val ort. p(doğru): c10 > c100 > tiny,0.7153 / 0.3821 / 0.1769,azalan,DESTEK
+P3b,recete,B0 val marj/LS-opt: c10 > c100 > tiny,0.6988 / 0.1729 / -0.0239,azalan,DESTEK
+P3c-c100-p,recete,"RC − B0 val p(doğru) (c100; seed-eşli ort, n=3, pozitif 3/3) > 0",0.05417532722155253,> 0,DESTEK
+P3c-c100-marj,recete,"RC − B0 val marj (c100; seed-eşli ort, n=3, pozitif 3/3) > 0",0.18320147196451822,> 0,DESTEK
+P3c-c100-egitim_p,recete,"RC − B0 (ikincil) eğitim-alt p(doğru) (c100; seed-eşli ort, n=3, pozitif 3/3) > 0",0.08463863531748454,> 0,DESTEK
+P3d-c100,recete,'kısmen' toparlanma: RC_c100 val p(doğru) < B0_c10,0.43631576498349506,< 0.7153,DESTEK
+P3c-tiny-p,recete,"RC − B0 val p(doğru) (tiny; seed-eşli ort, n=3, pozitif 3/3) > 0",0.0822977473338445,> 0,DESTEK
+P3c-tiny-marj,recete,"RC − B0 val marj (tiny; seed-eşli ort, n=3, pozitif 3/3) > 0",0.17917029187083244,> 0,DESTEK
+P3c-tiny-egitim_p,recete,"RC − B0 (ikincil) eğitim-alt p(doğru) (tiny; seed-eşli ort, n=3, pozitif 3/3) > 0",0.11815655728181203,> 0,DESTEK
+P3d-tiny,recete,'kısmen' toparlanma: RC_tiny val p(doğru) < B0_c10,0.25920791427294415,< 0.7153,DESTEK
+P1a-2,esit_adim_426,B0 head rel_dw: c100 > tinyES,1.1214493855126215,oran < 1,YANLIŞLANDI
+P1c-200,esit_adim_426,B0 (head oranı)/(gövde oranı) tinyES/c10 ≤ 0.6,0.7035919994726839,≤ 0.6,YANLIŞLANDI
+P1d-2,esit_adim_426,B0 sınıf-başı ort. gradyan normu: c100 > tinyES,0.8397461548322217,oran < 1,DESTEK
+P2-tinyES,esit_adim_426,RC head rel_dw log-açığı kapama (tinyES vs B0_c10) ≥ 0.5,-1.6192361390092431,≥ 0.5,YANLIŞLANDI
+P2t-tinyES,esit_adim_426,(ikincil) RC head toplam hareket log-açığı kapama (tinyES) ≥ 0.5,-13.941842706097683,≥ 0.5,YANLIŞLANDI
+P3c-tinyES-p,esit_adim_426,"RC − B0 val p(doğru) (tinyES; seed-eşli ort, n=3, pozitif 3/3) > 0",0.08417246739069621,> 0,DESTEK
+P3c-tinyES-marj,esit_adim_426,"RC − B0 val marj (tinyES; seed-eşli ort, n=3, pozitif 3/3) > 0",0.18108637630939484,> 0,DESTEK
+P3c-tinyES-egitim_p,esit_adim_426,"RC − B0 (ikincil) eğitim-alt p(doğru) (tinyES; seed-eşli ort, n=3, pozitif 3/3) > 0",0.10649293661117554,> 0,DESTEK
+P3d-tinyES,esit_adim_426,'kısmen' toparlanma: RC_tinyES val p(doğru) < B0_c10,0.2164013683795929,< 0.7153,DESTEK

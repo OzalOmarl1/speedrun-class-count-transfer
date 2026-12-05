@@ -1,0 +1,310 @@
+bolum,varyant,olcut,deger,aciklama
+adim1,RC/B0_c100_s100,head_dw_orani,9.97155998161024,m=10
+adim1,RC/B0_c100_s100,head_g_orani,1.0,1 beklenir (aynı init+batch)
+adim1,RC/B0_c100_s100,govde_dw_orani,1.0,1 beklenir
+adim1,RC/B0_c100_s101,head_dw_orani,9.974664042577587,m=10
+adim1,RC/B0_c100_s101,head_g_orani,1.0,1 beklenir (aynı init+batch)
+adim1,RC/B0_c100_s101,govde_dw_orani,1.0,1 beklenir
+adim1,RC/B0_c100_s102,head_dw_orani,9.978825971646263,m=10
+adim1,RC/B0_c100_s102,head_g_orani,1.0,1 beklenir (aynı init+batch)
+adim1,RC/B0_c100_s102,govde_dw_orani,1.0000035022410128,1 beklenir
+adim1,RC/B0_tiny_s100,head_dw_orani,19.890647962893546,m=20
+adim1,RC/B0_tiny_s100,head_g_orani,1.0,1 beklenir (aynı init+batch)
+adim1,RC/B0_tiny_s100,govde_dw_orani,1.0,1 beklenir
+adim1,RC/B0_tiny_s101,head_dw_orani,19.872977584628554,m=20
+adim1,RC/B0_tiny_s101,head_g_orani,1.0,1 beklenir (aynı init+batch)
+adim1,RC/B0_tiny_s101,govde_dw_orani,1.0,1 beklenir
+adim1,RC/B0_tiny_s102,head_dw_orani,19.848479865564077,m=20
+adim1,RC/B0_tiny_s102,head_g_orani,1.0,1 beklenir (aynı init+batch)
+adim1,RC/B0_tiny_s102,govde_dw_orani,0.9999992691363038,1 beklenir
+kosum_ort,MEK_B0_c10,head_satir_norm,1.6939521618471451,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_B0_c10,head_g_norm,68.55055723264236,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_B0_c10,head_dw_norm,0.10109784047014636,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_B0_c10,head_rel_dw,0.01988882074502298,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_B0_c10,head_lr_g_bolu_w,0.011251369658870993,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_B0_c10,bozunum_tabani_tahmini,0.007246422268609678,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_B0_c100,head_satir_norm,1.5728952254435813,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_B0_c100,head_g_norm,102.45036502217137,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_B0_c100,head_dw_norm,0.1817984500134638,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_B0_c100,head_rel_dw,0.013292311933182387,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_B0_c100,head_lr_g_bolu_w,0.005872536474638443,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_B0_c100,bozunum_tabani_tahmini,0.007246422268609678,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_RC_c100,head_satir_norm,3.5663139773893726,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_RC_c100,head_g_norm,68.29233305583628,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_RC_c100,head_dw_norm,1.045290818567886,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_RC_c100,head_rel_dw,0.0334392987177104,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_RC_c100,head_lr_g_bolu_w,0.017608444872182643,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_RC_c100,bozunum_tabani_tahmini,0.007246422268609678,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_B0_tiny,head_satir_norm,1.2195755052419743,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_B0_tiny,head_g_norm,119.71720746578738,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_B0_tiny,head_dw_norm,0.2054702860369618,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_B0_tiny,head_rel_dw,0.012671369860043153,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_B0_tiny,head_lr_g_bolu_w,0.0058544589039483,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_B0_tiny,bozunum_tabani_tahmini,0.007289408879297454,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_RC_tiny,head_satir_norm,4.152696299522669,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_RC_tiny,head_g_norm,65.27048378505229,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_RC_tiny,head_dw_norm,1.9990807911219626,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_RC_tiny,head_rel_dw,0.036630367495026246,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_RC_tiny,head_lr_g_bolu_w,0.01858567211662672,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_RC_tiny,bozunum_tabani_tahmini,0.007289408879297454,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_B0_tinyES,head_satir_norm,1.1172153447977833,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_B0_tinyES,head_g_norm,120.35478361262831,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_B0_tinyES,head_dw_norm,0.21395162451117075,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_B0_tinyES,head_rel_dw,0.014906655049509478,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_B0_tinyES,head_lr_g_bolu_w,0.00654087147291326,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_B0_tinyES,bozunum_tabani_tahmini,0.007246422268609678,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_RC_tinyES,head_satir_norm,3.9369506591920476,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_RC_tinyES,head_g_norm,66.58945698701135,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_RC_tinyES,head_dw_norm,2.055092760527781,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_RC_tinyES,head_rel_dw,0.04232655434729411,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_RC_tinyES,head_lr_g_bolu_w,0.02116060831155929,"adım>1 ölçüm ort., 3 seed ort."
+kosum_ort,MEK_RC_tinyES,bozunum_tabani_tahmini,0.007246422268609678,"adım>1 ölçüm ort., 3 seed ort."
+yorunge,MEK_B0_c10,head_rel_dw_t0.1,0.03421661728537834,
+yorunge,MEK_B0_c10,head_satir_norm_t0.1,1.7239732569719854,
+yorunge,MEK_B0_c10,bozunum_tabani_t0.1,0.007288468809073723,türetilmiş yaklaşık
+yorunge,MEK_B0_c10,head_rel_dw_t0.25,0.03327260897562793,
+yorunge,MEK_B0_c10,head_satir_norm_t0.25,1.8095350429999046,
+yorunge,MEK_B0_c10,bozunum_tabani_t0.25,0.012982970073404853,türetilmiş yaklaşık
+yorunge,MEK_B0_c10,head_rel_dw_t0.5,0.016614276539618736,
+yorunge,MEK_B0_c10,head_satir_norm_t0.5,1.7216791123196462,
+yorunge,MEK_B0_c10,bozunum_tabani_t0.5,0.008965748164878596,türetilmiş yaklaşık
+yorunge,MEK_B0_c10,head_rel_dw_t0.75,0.007098324850127716,
+yorunge,MEK_B0_c10,head_satir_norm_t0.75,1.7111388100475686,
+yorunge,MEK_B0_c10,bozunum_tabani_t0.75,0.004948526256352342,türetilmiş yaklaşık
+yorunge,MEK_B0_c10,head_rel_dw_t0.99,0.0014163829144741148,
+yorunge,MEK_B0_c10,head_satir_norm_t0.99,1.7023295772619778,
+yorunge,MEK_B0_c10,bozunum_tabani_t0.99,0.0010919932241671355,türetilmiş yaklaşık
+yorunge,MEK_B0_c100,head_rel_dw_t0.1,0.03494906312906166,
+yorunge,MEK_B0_c100,head_satir_norm_t0.1,0.903511831495497,
+yorunge,MEK_B0_c100,bozunum_tabani_t0.1,0.007288468809073723,türetilmiş yaklaşık
+yorunge,MEK_B0_c100,head_rel_dw_t0.25,0.02044521465702305,
+yorunge,MEK_B0_c100,head_satir_norm_t0.25,1.623856595357259,
+yorunge,MEK_B0_c100,bozunum_tabani_t0.25,0.012982970073404853,türetilmiş yaklaşık
+yorunge,MEK_B0_c100,head_rel_dw_t0.5,0.01082719482247148,
+yorunge,MEK_B0_c100,head_satir_norm_t0.5,1.7399773406982422,
+yorunge,MEK_B0_c100,bozunum_tabani_t0.5,0.008965748164878596,türetilmiş yaklaşık
+yorunge,MEK_B0_c100,head_rel_dw_t0.75,0.005518182726604184,
+yorunge,MEK_B0_c100,head_satir_norm_t0.75,1.7337084197998047,
+yorunge,MEK_B0_c100,bozunum_tabani_t0.75,0.004948526256352342,türetilmiş yaklaşık
+yorunge,MEK_B0_c100,head_rel_dw_t0.99,0.0012908592083356765,
+yorunge,MEK_B0_c100,head_satir_norm_t0.99,1.7292060852050781,
+yorunge,MEK_B0_c100,bozunum_tabani_t0.99,0.0010919932241671355,türetilmiş yaklaşık
+yorunge,MEK_RC_c100,head_rel_dw_t0.1,0.06179447668110881,
+yorunge,MEK_RC_c100,head_satir_norm_t0.1,2.693530061509874,
+yorunge,MEK_RC_c100,bozunum_tabani_t0.1,0.007288468809073723,türetilmiş yaklaşık
+yorunge,MEK_RC_c100,head_rel_dw_t0.25,0.047582761466163886,
+yorunge,MEK_RC_c100,head_satir_norm_t0.25,3.9054701232910154,
+yorunge,MEK_RC_c100,bozunum_tabani_t0.25,0.012982970073404853,türetilmiş yaklaşık
+yorunge,MEK_RC_c100,head_rel_dw_t0.5,0.02887036881051553,
+yorunge,MEK_RC_c100,head_satir_norm_t0.5,3.852965850830078,
+yorunge,MEK_RC_c100,bozunum_tabani_t0.5,0.008965748164878596,türetilmiş yaklaşık
+yorunge,MEK_RC_c100,head_rel_dw_t0.75,0.015310928426641114,
+yorunge,MEK_RC_c100,head_satir_norm_t0.75,3.7626746114095053,
+yorunge,MEK_RC_c100,bozunum_tabani_t0.75,0.004948526256352342,türetilmiş yaklaşık
+yorunge,MEK_RC_c100,head_rel_dw_t0.99,0.003248227681773785,
+yorunge,MEK_RC_c100,head_satir_norm_t0.99,3.7325670369466146,
+yorunge,MEK_RC_c100,bozunum_tabani_t0.99,0.0010919932241671355,türetilmiş yaklaşık
+yorunge,MEK_B0_tiny,head_rel_dw_t0.1,0.02144730446109099,
+yorunge,MEK_B0_tiny,head_satir_norm_t0.1,0.8320957532912037,
+yorunge,MEK_B0_tiny,bozunum_tabani_t0.1,0.007288468809073723,türetilmiş yaklaşık
+yorunge,MEK_B0_tiny,head_rel_dw_t0.25,0.02065530344897512,
+yorunge,MEK_B0_tiny,head_satir_norm_t0.25,1.2110794520644,
+yorunge,MEK_B0_tiny,bozunum_tabani_t0.25,0.012982970073404853,türetilmiş yaklaşık
+yorunge,MEK_B0_tiny,head_rel_dw_t0.5,0.01312072457137474,
+yorunge,MEK_B0_tiny,head_satir_norm_t0.5,1.3030386997799994,
+yorunge,MEK_B0_tiny,bozunum_tabani_t0.5,0.008965748164878596,türetilmiş yaklaşık
+yorunge,MEK_B0_tiny,head_rel_dw_t0.75,0.0069402613927191685,
+yorunge,MEK_B0_tiny,head_satir_norm_t0.75,1.35327619220096,
+yorunge,MEK_B0_tiny,bozunum_tabani_t0.75,0.004948526256352342,türetilmiş yaklaşık
+yorunge,MEK_B0_tiny,head_rel_dw_t0.99,0.0016983150854314752,
+yorunge,MEK_B0_tiny,head_satir_norm_t0.99,1.3802171557209346,
+yorunge,MEK_B0_tiny,bozunum_tabani_t0.99,0.0010919932241671355,türetilmiş yaklaşık
+yorunge,MEK_RC_tiny,head_rel_dw_t0.1,0.05118291409186318,
+yorunge,MEK_RC_tiny,head_satir_norm_t0.1,3.4400021012933832,
+yorunge,MEK_RC_tiny,bozunum_tabani_t0.1,0.007288468809073723,türetilmiş yaklaşık
+yorunge,MEK_RC_tiny,head_rel_dw_t0.25,0.0517400829890316,
+yorunge,MEK_RC_tiny,head_satir_norm_t0.25,4.5014317615223725,
+yorunge,MEK_RC_tiny,bozunum_tabani_t0.25,0.012982970073404853,türetilmiş yaklaşık
+yorunge,MEK_RC_tiny,head_rel_dw_t0.5,0.036717500602935195,
+yorunge,MEK_RC_tiny,head_satir_norm_t0.5,4.449335602686454,
+yorunge,MEK_RC_tiny,bozunum_tabani_t0.5,0.008965748164878596,türetilmiş yaklaşık
+yorunge,MEK_RC_tiny,head_rel_dw_t0.75,0.022164370323008487,
+yorunge,MEK_RC_tiny,head_satir_norm_t0.75,4.345217188006412,
+yorunge,MEK_RC_tiny,bozunum_tabani_t0.75,0.004948526256352342,türetilmiş yaklaşık
+yorunge,MEK_RC_tiny,head_rel_dw_t0.99,0.005584289273583259,
+yorunge,MEK_RC_tiny,head_satir_norm_t0.99,4.323543900581144,
+yorunge,MEK_RC_tiny,bozunum_tabani_t0.99,0.0010919932241671355,türetilmiş yaklaşık
+yorunge,MEK_B0_tinyES,head_rel_dw_t0.1,0.028522392640530296,
+yorunge,MEK_B0_tinyES,head_satir_norm_t0.1,0.6372155239698348,
+yorunge,MEK_B0_tinyES,bozunum_tabani_t0.1,0.007288468809073723,türetilmiş yaklaşık
+yorunge,MEK_B0_tinyES,head_rel_dw_t0.25,0.026028246052616864,
+yorunge,MEK_B0_tinyES,head_satir_norm_t0.25,1.0291628945417193,
+yorunge,MEK_B0_tinyES,bozunum_tabani_t0.25,0.012982970073404853,türetilmiş yaklaşık
+yorunge,MEK_B0_tinyES,head_rel_dw_t0.5,0.014579143009274625,
+yorunge,MEK_B0_tinyES,head_satir_norm_t0.5,1.2246522780715152,
+yorunge,MEK_B0_tinyES,bozunum_tabani_t0.5,0.008965748164878596,türetilmiş yaklaşık
+yorunge,MEK_B0_tinyES,head_rel_dw_t0.75,0.007703459502973062,
+yorunge,MEK_B0_tinyES,head_satir_norm_t0.75,1.2778881849609856,
+yorunge,MEK_B0_tinyES,bozunum_tabani_t0.75,0.004948526256352342,türetilmiş yaklaşık
+yorunge,MEK_B0_tinyES,head_rel_dw_t0.99,0.0019450747247725002,
+yorunge,MEK_B0_tinyES,head_satir_norm_t0.99,1.300660484616697,
+yorunge,MEK_B0_tinyES,bozunum_tabani_t0.99,0.0010919932241671355,türetilmiş yaklaşık
+yorunge,MEK_RC_tinyES,head_rel_dw_t0.1,0.07103072289157057,
+yorunge,MEK_RC_tinyES,head_satir_norm_t0.1,2.592747799729037,
+yorunge,MEK_RC_tinyES,bozunum_tabani_t0.1,0.007288468809073723,türetilmiş yaklaşık
+yorunge,MEK_RC_tinyES,head_rel_dw_t0.25,0.057451047221439,
+yorunge,MEK_RC_tinyES,head_satir_norm_t0.25,4.189827210786985,
+yorunge,MEK_RC_tinyES,bozunum_tabani_t0.25,0.012982970073404853,türetilmiş yaklaşık
+yorunge,MEK_RC_tinyES,head_rel_dw_t0.5,0.038193846117949036,
+yorunge,MEK_RC_tinyES,head_satir_norm_t0.5,4.362806185062473,
+yorunge,MEK_RC_tinyES,bozunum_tabani_t0.5,0.008965748164878596,türetilmiş yaklaşık
+yorunge,MEK_RC_tinyES,head_rel_dw_t0.75,0.02306953256958792,
+yorunge,MEK_RC_tinyES,head_satir_norm_t0.75,4.266038513441855,
+yorunge,MEK_RC_tinyES,bozunum_tabani_t0.75,0.004948526256352342,türetilmiş yaklaşık
+yorunge,MEK_RC_tinyES,head_rel_dw_t0.99,0.005962796268661256,
+yorunge,MEK_RC_tinyES,head_satir_norm_t0.99,4.2267490369377825,
+yorunge,MEK_RC_tinyES,bozunum_tabani_t0.99,0.0010919932241671355,türetilmiş yaklaşık
+son,MEK_B0_c10,head_satir_norm_bas,0.5793508872074007,
+son,MEK_B0_c10,head_satir_norm_son,1.7024365774725423,
+son,MEK_B0_c10,head_norm_buyume,2.9385241570590543,
+son,MEK_B0_c10,head_toplam_rel_hareket,2.46240242563338,
+son,MEK_B0_c10,val_notta_acc,0.9276666442553202,
+son,MEK_B0_c10,val_notta_p_dogru_ort,0.7152995069821676,
+son,MEK_B0_c10,val_notta_marj_ort,2.5951856772104898,
+son,MEK_B0_c10,val_notta_marj_ls_orani,0.6988381080520258,
+son,MEK_B0_c10,val_notta_dogru_logit_ort,3.023015260696411,
+son,MEK_B0_c10,val_notta_maxdiger_logit_ort,0.42782946427663165,
+son,MEK_B0_c10,val_notta_logit_norm_ort,3.507601022720337,
+son,MEK_B0_c10,egitim_alt_notta_acc,0.9876666267712911,
+son,MEK_B0_c10,egitim_alt_notta_p_dogru_ort,0.7766654888788859,
+son,MEK_B0_c10,egitim_alt_notta_marj_ort,2.9869332313537598,
+son,MEK_B0_c10,egitim_alt_notta_marj_ls_orani,0.8043288719598163,
+son,MEK_B0_c10,egitim_alt_notta_dogru_logit_ort,3.2585906187693277,
+son,MEK_B0_c10,egitim_alt_notta_maxdiger_logit_ort,0.2716572781403859,
+son,MEK_B0_c10,egitim_alt_notta_logit_norm_ort,3.6159490744272866,
+son,MEK_B0_c100,head_satir_norm_bas,0.5792911666347076,
+son,MEK_B0_c100,head_satir_norm_son,1.7291967874037417,
+son,MEK_B0_c100,head_norm_buyume,2.9850218456621964,
+son,MEK_B0_c100,head_toplam_rel_hareket,2.8921107806199258,
+son,MEK_B0_c100,val_notta_acc,0.6723999778429667,
+son,MEK_B0_c100,val_notta_p_dogru_ort,0.38214043776194256,
+son,MEK_B0_c100,val_notta_marj_ort,1.0364197889963787,
+son,MEK_B0_c100,val_notta_marj_ls_orani,0.17291065375809425,
+son,MEK_B0_c100,val_notta_dogru_logit_ort,4.312891483306885,
+son,MEK_B0_c100,val_notta_maxdiger_logit_ort,3.2764716943105063,
+son,MEK_B0_c100,val_notta_logit_norm_ort,8.75600560506185,
+son,MEK_B0_c100,egitim_alt_notta_acc,0.8305666446685791,
+son,MEK_B0_c100,egitim_alt_notta_p_dogru_ort,0.49362295866012573,
+son,MEK_B0_c100,egitim_alt_notta_marj_ort,1.758177916208903,
+son,MEK_B0_c100,egitim_alt_notta_marj_ls_orani,0.2933248632864415,
+son,MEK_B0_c100,egitim_alt_notta_dogru_logit_ort,5.009312629699707,
+son,MEK_B0_c100,egitim_alt_notta_maxdiger_logit_ort,3.2511346340179443,
+son,MEK_B0_c100,egitim_alt_notta_logit_norm_ort,9.134795824686686,
+son,MEK_RC_c100,head_satir_norm_bas,0.5792911666347076,
+son,MEK_RC_c100,head_satir_norm_son,3.7325744144916344,
+son,MEK_RC_c100,head_norm_buyume,6.4433477143720035,
+son,MEK_RC_c100,head_toplam_rel_hareket,6.397720503970675,
+son,MEK_RC_c100,val_notta_acc,0.699399987856547,
+son,MEK_RC_c100,val_notta_p_dogru_ort,0.43631576498349506,
+son,MEK_RC_c100,val_notta_marj_ort,1.2196212609608967,
+son,MEK_RC_c100,val_notta_marj_ls_orani,0.20347499324982185,
+son,MEK_RC_c100,val_notta_dogru_logit_ort,4.780271689097087,
+son,MEK_RC_c100,val_notta_maxdiger_logit_ort,3.5606505076090493,
+son,MEK_RC_c100,val_notta_logit_norm_ort,10.03866958618164,
+son,MEK_RC_c100,egitim_alt_notta_acc,0.8881666461626688,
+son,MEK_RC_c100,egitim_alt_notta_p_dogru_ort,0.5782615939776102,
+son,MEK_RC_c100,egitim_alt_notta_marj_ort,2.164068063100179,
+son,MEK_RC_c100,egitim_alt_notta_marj_ls_orani,0.36104137294600824,
+son,MEK_RC_c100,egitim_alt_notta_dogru_logit_ort,5.601653258005778,
+son,MEK_RC_c100,egitim_alt_notta_maxdiger_logit_ort,3.4375852743784585,
+son,MEK_RC_c100,egitim_alt_notta_logit_norm_ort,10.327385584513346,
+son,MEK_B0_tiny,head_satir_norm_bas,0.5788711390664637,
+son,MEK_B0_tiny,head_satir_norm_son,1.3803323336591895,
+son,MEK_B0_tiny,head_norm_buyume,2.384524362166733,
+son,MEK_B0_tiny,head_toplam_rel_hareket,2.470613796870872,
+son,MEK_B0_tiny,val_notta_acc,0.426533321539561,
+son,MEK_B0_tiny,val_notta_p_dogru_ort,0.17691016693909964,
+son,MEK_B0_tiny,val_notta_marj_ort,-0.16012308498223624,
+son,MEK_B0_tiny,val_notta_marj_ls_orani,-0.02394950870948753,
+son,MEK_B0_tiny,val_notta_dogru_logit_ort,3.445403258005778,
+son,MEK_B0_tiny,val_notta_maxdiger_logit_ort,3.6055262088775635,
+son,MEK_B0_tiny,val_notta_logit_norm_ort,12.462742487589518,
+son,MEK_B0_tiny,egitim_alt_notta_acc,0.5202999909718832,
+son,MEK_B0_tiny,egitim_alt_notta_p_dogru_ort,0.21267877519130707,
+son,MEK_B0_tiny,egitim_alt_notta_marj_ort,0.211075559258461,
+son,MEK_B0_tiny,egitim_alt_notta_marj_ls_orani,0.03157043811253869,
+son,MEK_B0_tiny,egitim_alt_notta_dogru_logit_ort,3.835249741872152,
+son,MEK_B0_tiny,egitim_alt_notta_maxdiger_logit_ort,3.624174118041992,
+son,MEK_B0_tiny,egitim_alt_notta_logit_norm_ort,12.635166803995768,
+son,MEK_RC_tiny,head_satir_norm_bas,0.5788711390664637,
+son,MEK_RC_tiny,head_satir_norm_son,4.3230982373208215,
+son,MEK_RC_tiny,head_norm_buyume,7.4681530060258545,
+son,MEK_RC_tiny,head_toplam_rel_hareket,7.488043530298335,
+son,MEK_RC_tiny,val_notta_acc,0.4834333260854085,
+son,MEK_RC_tiny,val_notta_p_dogru_ort,0.25920791427294415,
+son,MEK_RC_tiny,val_notta_marj_ort,0.019047206888596218,
+son,MEK_RC_tiny,val_notta_marj_ls_orani,0.00284887870678018,
+son,MEK_RC_tiny,val_notta_dogru_logit_ort,4.421896457672119,
+son,MEK_RC_tiny,val_notta_maxdiger_logit_ort,4.402849515279134,
+son,MEK_RC_tiny,val_notta_logit_norm_ort,16.023664792378742,
+son,MEK_RC_tiny,egitim_alt_notta_acc,0.6352000037829081,
+son,MEK_RC_tiny,egitim_alt_notta_p_dogru_ort,0.3308353324731191,
+son,MEK_RC_tiny,egitim_alt_notta_marj_ort,0.706100861231486,
+son,MEK_RC_tiny,egitim_alt_notta_marj_ls_orani,0.10561105994002158,
+son,MEK_RC_tiny,egitim_alt_notta_dogru_logit_ort,5.050535837809245,
+son,MEK_RC_tiny,egitim_alt_notta_maxdiger_logit_ort,4.344435056050618,
+son,MEK_RC_tiny,egitim_alt_notta_logit_norm_ort,16.183194478352863,
+son,MEK_B0_tinyES,head_satir_norm_bas,0.5788711390664637,
+son,MEK_B0_tinyES,head_satir_norm_son,1.3004835009128657,
+son,MEK_B0_tinyES,head_norm_buyume,2.246585488801765,
+son,MEK_B0_tinyES,head_toplam_rel_hareket,2.2894463861402343,
+son,MEK_B0_tinyES,val_notta_acc,0.36496666073799133,
+son,MEK_B0_tinyES,val_notta_p_dogru_ort,0.1322289009888967,
+son,MEK_B0_tinyES,val_notta_marj_ort,-0.3764661153157552,
+son,MEK_B0_tinyES,val_notta_marj_ls_orani,-0.056307799144525945,
+son,MEK_B0_tinyES,val_notta_dogru_logit_ort,3.0849153995513916,
+son,MEK_B0_tinyES,val_notta_maxdiger_logit_ort,3.461381514867147,
+son,MEK_B0_tinyES,val_notta_logit_norm_ort,13.100043296813965,
+son,MEK_B0_tinyES,egitim_alt_notta_acc,0.4067666530609131,
+son,MEK_B0_tinyES,egitim_alt_notta_p_dogru_ort,0.14560383558273315,
+son,MEK_B0_tinyES,egitim_alt_notta_marj_ort,-0.19428616762161255,
+son,MEK_B0_tinyES,egitim_alt_notta_marj_ls_orani,-0.02905925940724266,
+son,MEK_B0_tinyES,egitim_alt_notta_dogru_logit_ort,3.26908548672994,
+son,MEK_B0_tinyES,egitim_alt_notta_maxdiger_logit_ort,3.463371753692627,
+son,MEK_B0_tinyES,egitim_alt_notta_logit_norm_ort,13.180134137471518,
+son,MEK_RC_tinyES,head_satir_norm_bas,0.5788711390664637,
+son,MEK_RC_tinyES,head_satir_norm_son,4.226769716073661,
+son,MEK_RC_tinyES,head_norm_buyume,7.301745467722066,
+son,MEK_RC_tinyES,head_toplam_rel_hareket,7.310513568051329,
+son,MEK_RC_tinyES,val_notta_acc,0.44093331694602966,
+son,MEK_RC_tinyES,val_notta_p_dogru_ort,0.2164013683795929,
+son,MEK_RC_tinyES,val_notta_marj_ort,-0.19537973900636038,
+son,MEK_RC_tinyES,val_notta_marj_ls_orani,-0.029222824188712925,
+son,MEK_RC_tinyES,val_notta_dogru_logit_ort,4.144423325856526,
+son,MEK_RC_tinyES,val_notta_maxdiger_logit_ort,4.339803218841553,
+son,MEK_RC_tinyES,val_notta_logit_norm_ort,16.72480646769206,
+son,MEK_RC_tinyES,egitim_alt_notta_acc,0.5298666556676229,
+son,MEK_RC_tinyES,egitim_alt_notta_p_dogru_ort,0.2520967721939087,
+son,MEK_RC_tinyES,egitim_alt_notta_marj_ort,0.2055742690960566,
+son,MEK_RC_tinyES,egitim_alt_notta_marj_ls_orani,0.03074761361679195,
+son,MEK_RC_tinyES,egitim_alt_notta_dogru_logit_ort,4.515626589457194,
+son,MEK_RC_tinyES,egitim_alt_notta_maxdiger_logit_ort,4.310052235921224,
+son,MEK_RC_tinyES,egitim_alt_notta_logit_norm_ort,16.819034576416016,
+p2_formul,c100,head_rel_dw_B0_log_acik,-0.4029719843151175,payda (işaretli)
+p2_formul,c100,head_rel_dw_RC_log_sapma,0.5195740143654927,pay (işaretli; + = aşırı atış)
+p2_formul,c100,head_rel_dw_f,-0.28935517750334294,ongoru.csv ile aynı olmalı
+p2_formul,c100,head_toplam_rel_hareket_B0_log_acik,0.16084914027726227,payda (işaretli)
+p2_formul,c100,head_toplam_rel_hareket_RC_log_sapma,0.9548042864962186,pay (işaretli; + = aşırı atış)
+p2_formul,c100,head_toplam_rel_hareket_f,-4.936023561272278,ongoru.csv ile aynı olmalı
+p2_formul,tiny,head_rel_dw_B0_log_acik,-0.4508126953887924,payda (işaretli)
+p2_formul,tiny,head_rel_dw_RC_log_sapma,0.6107198070938745,pay (işaretli; + = aşırı atış)
+p2_formul,tiny,head_rel_dw_f,-0.35470853713907546,ongoru.csv ile aynı olmalı
+p2_formul,tiny,head_toplam_rel_hareket_B0_log_acik,0.003329151355345752,payda (işaretli)
+p2_formul,tiny,head_toplam_rel_hareket_RC_log_sapma,1.1121700833287382,pay (işaretli; + = aşırı atış)
+p2_formul,tiny,head_toplam_rel_hareket_f,-333.07014719919,ongoru.csv ile aynı olmalı
+p2_formul,tinyES,head_rel_dw_B0_log_acik,-0.28835004141862813,payda (işaretli)
+p2_formul,tinyES,head_rel_dw_RC_log_sapma,0.7552568491684825,pay (işaretli; + = aşırı atış)
+p2_formul,tinyES,head_rel_dw_f,-1.6192361390092418,ongoru.csv ile aynı olmalı
+p2_formul,tinyES,head_toplam_rel_hareket_B0_log_acik,-0.07282743360873432,payda (işaretli)
+p2_formul,tinyES,head_toplam_rel_hareket_RC_log_sapma,1.08817605767048,pay (işaretli; + = aşırı atış)
+p2_formul,tinyES,head_toplam_rel_hareket_f,-13.94184270609768,ongoru.csv ile aynı olmalı

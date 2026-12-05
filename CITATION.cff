@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, preregistration or results, please cite it as below."
+title: "A Preregistered Rule Scaled by the Number of Classes: Adapting CIFAR-10 Speedrun Recipes to New Datasets under Short Budgets"
+type: software
+authors:
+  - family-names: "Omarli"
+    given-names: "Ozal"
+    affiliation: "Ostim Technical University, Ankara, Türkiye"
+  - family-names: "Yoncaci"
+    given-names: "Ilker"
+    affiliation: "Ostim Technical University, Ankara, Türkiye"
+version: "1.0.0"
+date-released: "2026-12-05"
+license: MIT
+keywords:
+  - hyperparameter transfer
+  - speedrun training
+  - airbench
+  - CIFAR-100
+  - ImageNet32
+  - preregistration
+  - Tree-structured Parzen Estimator
