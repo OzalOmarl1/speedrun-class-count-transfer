@@ -1,0 +1,6 @@
+# kaynak: sonuclar/ek_in32/aile.json birincil (H_E1–H_E6; Holm-6; n_c = 500)
+# üretici: figures/scripts (deney WS salt-okunur)
+K y ep em n karar esdeger
+50 0.658 0.227025 0.228999 40 DOGRULANDI False
+100 -0.0394996 0.149 0.157 40 DESTEKLENMEDI True
+200 0.5175 0.134499 0.13125 40 DOGRULANDI False

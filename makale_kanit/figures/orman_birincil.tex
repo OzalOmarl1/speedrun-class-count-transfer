@@ -1,0 +1,43 @@
+% F2 — birincil aile orman grafiği. Veri: figures/data/orman_*.dat (üretici figures/scripts/orman_birincil.py).
+\providecommand{\figveri}{../figures/data/}
+\begin{figure}[!htbp]
+\centering
+\definecolor{figR}{RGB}{0,84,159}\definecolor{figN}{RGB}{110,110,110}
+\begin{tikzpicture}
+\pgfplotsset{table/comment chars={\#},
+  orman/.style 2 args={scale only axis, width=6.6cm, ytick={1,...,#2}, yticklabels from table={#1}{lab},
+    tick label style={font=\footnotesize}, label style={font=\footnotesize}, title style={font=\footnotesize, align=center},
+    xmajorgrids, grid style={gray!25},
+    scatter/classes={D={mark=*, mark size=2pt, figR}, M={mark=diamond, mark size=2.6pt, figR, line width=0.9pt},
+                     N={mark=square, mark size=1.9pt, figN, line width=0.9pt}}},
+  nokta/.style={scatter, only marks, scatter src=explicit symbolic,
+    error bars/.cd, x dir=both, x explicit, error bar style={line width=1.2pt, black!70}}}
+\begin{axis}[name=pa, orman={\figveri orman_kucuk.dat}{5}, height=3.6cm, xmin=-0.45, xmax=1.15, ymin=0.4, ymax=5.6,
+  title={(a) Küçük etkiler [pp]; gölgeli: $\pm\delta$ bandı},
+  legend columns=4, legend style={font=\footnotesize, at={(0.5,1.28)}, anchor=south, draw=gray!50, /tikz/every even column/.append style={column sep=4pt}}]
+\addplot[fill=gray!18, draw=none, forget plot] table[x=x,y=y] {\figveri orman_band_kucuk.dat} -- cycle;
+\addplot[black, thin, forget plot] coordinates {(0,0.4) (0,5.6)};
+\addplot[black, dashed, thin, forget plot] table[x=x,y=y] {\figveri orman_dline_kucuk.dat};
+\addplot[forget plot, nokta] table[x=x,y=y,x error plus=ep,x error minus=em,meta=cls] {\figveri orman_kucuk.dat};
+\addlegendimage{only marks, mark=*, mark size=2pt, figR}\addlegendentry{doğrulandı}
+\addlegendimage{only marks, mark=diamond, mark size=2.6pt, figR, line width=0.9pt}\addlegendentry{anlamlı, marj altı}
+\addlegendimage{only marks, mark=square, mark size=1.9pt, figN, line width=0.9pt}\addlegendentry{desteklenmedi}
+\addlegendimage{black, dashed}\addlegendentry{$\delta = 0.3$ pp}
+\end{axis}
+\begin{axis}[name=pb, at={(pa.south west)}, anchor=north west, yshift=-1.4cm, orman={\figveri orman_buyuk.dat}{3}, height=2.2cm,
+  xmin=-1, xmax=28.5, ymin=0.4, ymax=3.6, title={(b) Büyük etkiler [pp]}]
+\addplot[black, thin, forget plot] coordinates {(0,0.4) (0,3.6)};
+\addplot[black, dashed, thin, forget plot] table[x=x,y=y] {\figveri orman_dline_buyuk.dat};
+\addplot[forget plot, nokta] table[x=x,y=y,x error plus=ep,x error minus=em,meta=cls] {\figveri orman_buyuk.dat};
+\end{axis}
+\begin{axis}[name=pc, at={(pb.south west)}, anchor=north west, yshift=-1.4cm, orman={\figveri orman_goreli.dat}{1}, height=0.8cm,
+  xmin=-0.3, xmax=9, ymin=0.4, ymax=1.6, title={(c) Göreli hata ölçeği [\% puan]; kesikli: $\delta_{rel}$},
+  xlabel={Ortalama eşli fark ve bootstrap \%95 GA}]
+\addplot[black, thin, forget plot] coordinates {(0,0.4) (0,1.6)};
+\addplot[black, dashed, thin, forget plot] table[x=x,y=y] {\figveri orman_dline_goreli.dat};
+\addplot[forget plot, nokta] table[x=x,y=y,x error plus=ep,x error minus=em,meta=cls] {\figveri orman_goreli.dat};
+\end{axis}
+\end{tikzpicture}
+\caption{Ön-kayıtlı birincil aile (H\textsubscript{P1}--H\textsubscript{P9}): ortalama eşli fark ve bootstrap \%95 GA. Paneller ölçeğe göre ayrılmıştır; H\textsubscript{P5} göreli hata ölçeğindedir. İşaretçi biçimi ön-kayıtlı kararı kodlar.}
+\label{fig:orman}
+\end{figure}

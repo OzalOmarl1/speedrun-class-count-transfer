@@ -1,0 +1,4 @@
+# kaynak: sonuclar/k6/flop_ozet.csv (flop_tahmini_PFLOP, test_acc_ort×100, derle)
+# üretici: figures/scripts (deney WS salt-okunur)
+x y derle G
+0.664403 46.2518 True T_94

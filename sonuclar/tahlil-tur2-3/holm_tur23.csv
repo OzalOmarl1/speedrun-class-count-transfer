@@ -1,0 +1,12 @@
+test,p,p_holm_tur23,red_tur23,p_holm_K4,red_K4
+"H08 doğrulama lr×2 (n=15, iki y.)",1e-06,6e-06,True,1e-05,True
+"H02 doğrulama ε=0.1 (n=15, iki y.)",0.096225,0.096225,False,0.288676,False
+"H04 e H04_w0p75x (n=15, iki y.)",2.7e-05,8.2e-05,True,0.000164,True
+"H04 e H04_w1p5x (n=15, iki y.)",0.000552,0.001103,True,0.002758,True
+"H04 e H04_w2x (n=15, iki y.)",0.0,0.0,True,0.0,True
+"[tur1] H03 (mutlak, H0 Δ≤0.64)",0.0,,,0.0,True
+"[tur1] H03b (göreli, H0 r≤0.1068)",0.995451,,,1.0,False
+"[tur1] H07b (TUT yönü, H0 ē≥−0.3)",1.0,,,1.0,False
+"[tur1] H09 (n=20, iki yönlü)",1e-06,,,7e-06,True
+"[tur1] H05 doğrulama (n=15, iki yönlü)",0.0,,,0.0,True
+"[tur1] H09 ablasyon (n=15, iki yönlü)",0.002729,,,0.010915,True

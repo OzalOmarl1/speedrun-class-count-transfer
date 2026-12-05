@@ -1,0 +1,6 @@
+# kaynak: sonuclar/ablasyon.csv (ortalama_fark_R_eksi_ablasyon, ga_alt, ga_ust; ×100 → pp)
+# üretici: figures/scripts (deney WS salt-okunur)
+y x ep em n cls lab
+1 -0.047 0.127 0.13 10 N {global lr geri alındı (11.5)}
+2 1.267 0.163 0.157 10 K {batch geri alındı (1024)}
+3 1.368 0.208 0.181 10 K {son-katman lr geri alındı ($m{=}1$)}

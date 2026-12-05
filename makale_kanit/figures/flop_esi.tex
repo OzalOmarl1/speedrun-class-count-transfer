@@ -1,0 +1,28 @@
+% F8 — FLOP eş-paneli (ON-KAYIT §4). Veri: figures/data/flop_*.dat (üretici figures/scripts/flop_esi.py).
+\providecommand{\figveri}{../figures/data/}
+\begin{figure}[!htbp]
+\centering
+\definecolor{figR}{RGB}{0,84,159}\definecolor{figB0}{RGB}{178,24,43}\definecolor{figB2}{RGB}{90,90,90}\definecolor{figB1}{RGB}{230,120,20}
+\begin{tikzpicture}
+\pgfplotsset{table/comment chars={\#}}
+\begin{axis}[width=0.78\textwidth, height=6.4cm, xmode=log, xmin=0.12, xmax=6.5, ymin=43, ymax=81,
+  log ticks with fixed point, xtick={0.2,0.5,1,2,5},
+  xlabel={Eğitim + TTA FLOP [PFLOP] (log)}, ylabel={CIFAR-100 test doğruluğu [\%]},
+  tick label style={font=\footnotesize}, label style={font=\footnotesize}, ymajorgrids, xmajorgrids, grid style={gray!25},
+  legend columns=2, legend style={font=\footnotesize, at={(0.5,-0.24)}, anchor=north, fill=white, draw=gray!50,
+    /tikz/every even column/.append style={column sep=6pt}}, legend cell align=left]
+\addplot[figB0, line width=1.4pt, mark=triangle*, mark size=2.2pt] table[x=x,y=y] {\figveri flop_B0.dat};
+\addlegendentry{B0, $\{\tfrac12, 1, 2\}T_{94}$}
+\addplot[figB2, line width=1.4pt, dashed, mark=square, mark size=2.6pt, mark options={solid, line width=0.9pt}] table[x=x,y=y] {\figveri flop_B2.dat};
+\addlegendentry{B2, $\{\tfrac12, 1, 2\}T_{94}$}
+\addplot[figR, line width=1.6pt, mark=*, mark size=1.6pt] table[x=x,y=y] {\figveri flop_R.dat};
+\addlegendentry{R, $\{\tfrac12, 1, 2\}T_{94}$}
+\addplot[only marks, figB0, mark=o, mark size=2.2pt, line width=0.9pt] table[x=x,y=y] {\figveri flop_betimsel.dat};
+\addlegendentry{B0 airbench95/96, $T_{95}$ ve $T_{96}$ ($n=5$)}
+\addplot[only marks, figB1, mark=pentagon*, mark size=2.8pt] table[x=x,y=y] {\figveri flop_B1.dat};
+\addlegendentry{B1 ResNet-18, $T_{94}$ (derlemeli)}
+\end{axis}
+\end{tikzpicture}
+\caption{FLOP eş-paneli (ön-kayıt §4): CIFAR-100 kol ortalamaları, eğitim + TTA FLOP'una (log) karşı test doğruluğu. B1 derlemeli, airbench kolları derlemesizdir; $T_{95}$/$T_{96}$ noktaları betimseldir.}
+\label{fig:flop}
+\end{figure}

@@ -1,0 +1,6 @@
+# kaynak: sonuclar/k5/aile_girdi.json H_P5 (r_s) + sonuclar/k6/k5_uzun.csv (B0/B2 test_acc); ortalama ± %95 t-GA
+# üretici: figures/scripts (deney WS salt-okunur)
+x y ci n
+26.21 13.4508 0.224792 69
+52.42 8.36671 0.342638 40
+104.84 6.06445 0.27774 69

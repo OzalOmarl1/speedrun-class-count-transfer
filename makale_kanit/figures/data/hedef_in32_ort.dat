@@ -1,0 +1,6 @@
+# kaynak: sonuclar/k6/k5_uzun.csv; ortalama ± %95 t-GA
+# üretici: figures/scripts (deney WS salt-okunur)
+x y ci n kol
+1 60.736 0.122362 40 B0
+2 61.6695 0.122565 40 B2akt
+3 61.574 0.0989239 40 R

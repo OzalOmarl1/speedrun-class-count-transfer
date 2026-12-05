@@ -1,0 +1,6 @@
+# kaynak: sonuclar/k5/aile.json satirlar[*] (ortalama_fark, ga_alt, ga_ust, karar)
+# üretici: figures/scripts (deney WS salt-okunur)
+y x ep em cls lab
+1 26.6205 0.651775 0.64 D {H$_{P3}$: R$-$B1, C100, $T_{94}$}
+2 6.33075 0.12 0.12625 D {H$_{P6}$: R$-$B0, Tiny}
+3 2.63125 0.0975 0.0992495 D {H$_{P2}$: R$-$B0, C100, $T_{94}$}

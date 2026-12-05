@@ -1,0 +1,4 @@
+# kaynak: sonuclar/k5/aile.json satirlar[*] (ortalama_fark, ga_alt, ga_ust, karar)
+# üretici: figures/scripts (deney WS salt-okunur)
+y x ep em cls lab
+1 7.38631 0.31723 0.322898 D {H$_{P5}$: $\Lambda_{rel}(\frac12T)-\Lambda_{rel}(2T)$}

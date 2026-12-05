@@ -1,0 +1,10 @@
+# kaynak: sonuclar/k6/kart_kararlari.csv (karar_olcusu=True, olcek=mutlak_pp; d_ort, ga_alt, ga_ust, kart_karari)
+# üretici: figures/scripts (deney WS salt-okunur)
+y x ep em n cls lab
+1 -2.116 0.653829 0.653828 5 O {H06: cutout 8 px}
+2 -0.724001 0.94471 0.94471 5 O {H06: cutout 4 px}
+3 -0.217333 0.26139 0.26139 15 O {H02: etiket yumuşatma 0.10}
+4 3.00133 0.188865 0.188864 15 A {H03: epoch $\times 2$ (mutlak)}
+5 0.544 0.146947 0.146947 15 K {H08: global lr $\times 2$}
+6 0.673 0.197146 0.197146 20 K {H09: batch 512}
+7 2.41333 0.20201 0.20201 15 K {H05: son-katman lr $m{=}10$}

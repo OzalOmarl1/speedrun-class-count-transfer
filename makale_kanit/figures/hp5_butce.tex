@@ -1,0 +1,35 @@
+% F4 — H_P5 bütçe bağımlılığı. Veri: figures/data/hp5_{rel,pp}_*.dat (üretici figures/scripts/hp5_butce.py).
+\providecommand{\figveri}{../figures/data/}
+\begin{figure}[!htbp]
+\centering
+\definecolor{figB0}{RGB}{178,24,43}
+\begin{tikzpicture}
+\pgfplotsset{table/comment chars={\#}}
+\begin{axis}[name=pa, width=0.5\textwidth, height=6cm, xmode=log, xmin=21, xmax=130, xtick={26.21,52.42,104.84},
+  xticklabels={26.2,52.4,104.8}, log ticks with fixed point, unbounded coords=jump,
+  xlabel={Eğitim süresi bütçesi [s] (log)}, tick label style={font=\footnotesize}, label style={font=\footnotesize},
+  title style={font=\footnotesize}, ymin=0, ymax=19, ylabel={$\Lambda_{rel}$ = (err$_{B0}$ $-$ err$_{B2}$) / err$_{B0}$ [\%]},
+  title={(a) Aramanın giderdiği göreli hata (H$_{P5}$)},
+  legend style={font=\footnotesize, at={(0.97,0.97)}, anchor=north east, fill=white, draw=gray!50}, legend cell align=left]
+\addplot[gray!55, very thin, opacity=0.5, forget plot] table[x=x,y=y] {\figveri hp5_rel_seedcizgi.dat};
+\addplot[only marks, mark=o, mark size=0.8pt, gray!70!black, forget plot] table[x=x,y=y] {\figveri hp5_rel_seedT.dat};
+\addplot[figB0, line width=1.6pt, mark=*, mark size=2pt, error bars/.cd, y dir=both, y explicit]
+  table[x=x,y=y,y error=ci] {\figveri hp5_rel_ort.dat};
+\addlegendentry{ortalama $\pm$ \%95 GA}
+\addlegendimage{gray!55, line width=0.4pt}\addlegendentry{eşli seed}
+\addlegendimage{only marks, mark=o, mark size=0.8pt, gray!70!black}\addlegendentry{$T_{94}$'te seed'ler (betimsel)}
+\end{axis}
+\begin{axis}[at={(pa.east)}, anchor=west, xshift=1.2cm, width=0.5\textwidth, height=6cm, xmode=log, xmin=21, xmax=130,
+  xtick={26.21,52.42,104.84}, xticklabels={26.2,52.4,104.8}, log ticks with fixed point, unbounded coords=jump,
+  xlabel={Eğitim süresi bütçesi [s] (log)}, tick label style={font=\footnotesize}, label style={font=\footnotesize},
+  title style={font=\footnotesize}, ymin=0, ymax=7, ylabel={$\Lambda$ = acc$_{B2}$ $-$ acc$_{B0}$ [pp]},
+  title={(b) Naif portun mutlak açığı}]
+\addplot[gray!55, very thin, opacity=0.5, forget plot] table[x=x,y=y] {\figveri hp5_pp_seedcizgi.dat};
+\addplot[only marks, mark=o, mark size=0.8pt, gray!70!black, forget plot] table[x=x,y=y] {\figveri hp5_pp_seedT.dat};
+\addplot[figB0, line width=1.6pt, mark=*, mark size=2pt, error bars/.cd, y dir=both, y explicit]
+  table[x=x,y=y,y error=ci] {\figveri hp5_pp_ort.dat};
+\end{axis}
+\end{tikzpicture}
+\caption{Naif port açığının bütçeye bağımlılığı (CIFAR-100 test). (a) B2'nin B0'a göre giderdiği göreli hata payı $\Lambda_{\mathrm{rel}}$; (b) mutlak açık $\Lambda$. İnce çizgiler seed-eşli $\tfrac12T_{94}\to2T_{94}$ değerleri ($n=69$); $T_{94}$ noktası betimseldir ($n=40$).}
+\label{fig:hp5}
+\end{figure}

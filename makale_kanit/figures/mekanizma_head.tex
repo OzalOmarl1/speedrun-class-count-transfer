@@ -1,0 +1,51 @@
+% F7 — mekanizma (head eksik uyumu). Veri: figures/data/mekanizma_K<K>_<kol>.dat, mek_uyum_{seed,ort}_<kol>.dat
+% (üretici figures/scripts/mekanizma_head.py; kaynak sonuclar/mekanizma/olcum_egri.csv, olcum_son.csv; n = 3 seed, betimsel).
+\providecommand{\figveri}{../figures/data/}
+\begin{figure}[!htbp]
+\centering
+\definecolor{figK10}{RGB}{60,60,60}\definecolor{figK100}{RGB}{230,120,20}\definecolor{figK200}{RGB}{118,42,131}
+\definecolor{figB0}{RGB}{178,24,43}\definecolor{figR}{RGB}{0,84,159}
+\begin{tikzpicture}
+\pgfplotsset{table/comment chars={\#}}
+\begin{axis}[name=pa, width=0.92\textwidth, height=5.6cm, ymode=log, xmin=0, xmax=1, ymin=0.001, ymax=0.2,
+  xlabel={Eğitim ilerlemesi $t/T$}, ylabel={Son katman $\|\Delta w\|/\|w\|$},
+  title={(a) Son katmanın adım başına göreli güncellemesi (seed ortalaması)},
+  tick label style={font=\footnotesize}, label style={font=\footnotesize}, title style={font=\footnotesize},
+  ymajorgrids, grid style={gray!25}, legend columns=3,
+  legend style={font=\footnotesize, at={(0.5,-0.3)}, anchor=north, draw=gray!50, /tikz/every even column/.append style={column sep=5pt}},
+  legend cell align=left]
+\addplot[figK10, line width=1.5pt] table[x=t,y=deger] {\figveri mekanizma_K10_B0.dat};\addlegendentry{$K=10$, $m=1$ (B0)}
+\addplot[figK100, line width=1.5pt] table[x=t,y=deger] {\figveri mekanizma_K100_B0.dat};\addlegendentry{$K=100$, $m=1$ (B0)}
+\addplot[figK200, line width=1.5pt] table[x=t,y=deger] {\figveri mekanizma_K200_B0.dat};\addlegendentry{$K=200$, $m=1$ (B0)}
+\addlegendimage{empty legend}\addlegendentry{}
+\addplot[figK100, line width=1.5pt, dashed] table[x=t,y=deger] {\figveri mekanizma_K100_RC.dat};\addlegendentry{$K=100$, $m=10$ (RC)}
+\addplot[figK200, line width=1.5pt, dashed] table[x=t,y=deger] {\figveri mekanizma_K200_RC.dat};\addlegendentry{$K=200$, $m=20$ (RC)}
+\end{axis}
+\begin{axis}[name=pb, at={(pa.south west)}, anchor=north west, yshift=-3.4cm, width=0.5\textwidth, height=5cm,
+  xmode=log, log basis x=2, xmin=7, xmax=280, xtick={10,100,200}, xticklabels={10,100,200}, ymin=0, ymax=0.9,
+  xlabel={Sınıf sayısı $K$}, ylabel={Eğitim alt kümesinde $p$(doğru)},
+  title={(b) Eğitim verisine uyum}, tick label style={font=\footnotesize}, label style={font=\footnotesize},
+  title style={font=\footnotesize}, ymajorgrids, grid style={gray!25},
+  legend style={font=\footnotesize, at={(0.97,0.97)}, anchor=north east, fill=white, draw=gray!50}, legend cell align=left]
+\addplot[only marks, mark=*, mark size=0.9pt, figB0, opacity=0.5, forget plot] table[x=K,y=p_egitim] {\figveri mek_uyum_seed_B0.dat};
+\addplot[only marks, mark=*, mark size=0.9pt, figR, opacity=0.5, forget plot] table[x=K,y=p_egitim] {\figveri mek_uyum_seed_RC.dat};
+\addplot[figB0, line width=1.4pt, mark=triangle*, mark size=2.2pt] table[x=K,y=p_egitim] {\figveri mek_uyum_ort_B0.dat};
+\addlegendentry{B0, $m=1$}
+\addplot[figR, line width=1.4pt, dashed, mark=*, mark size=2pt, mark options={solid}] table[x=K,y=p_egitim] {\figveri mek_uyum_ort_RC.dat};
+\addlegendentry{RC, $m=K/10$}
+\end{axis}
+\begin{axis}[at={(pb.east)}, anchor=west, xshift=1.3cm, width=0.5\textwidth, height=5cm,
+  xmode=log, log basis x=2, xmin=7, xmax=280, xtick={10,100,200}, xticklabels={10,100,200}, ymin=-0.1, ymax=0.8,
+  xlabel={Sınıf sayısı $K$}, ylabel={Doğr. marjı / optimum marj},
+  title={(c) Doğrulamada logit marjı}, tick label style={font=\footnotesize}, label style={font=\footnotesize},
+  title style={font=\footnotesize}, ymajorgrids, grid style={gray!25}]
+\addplot[black, thin, forget plot] coordinates {(7,0) (280,0)};
+\addplot[only marks, mark=*, mark size=0.9pt, figB0, opacity=0.5] table[x=K,y=marj_val] {\figveri mek_uyum_seed_B0.dat};
+\addplot[only marks, mark=*, mark size=0.9pt, figR, opacity=0.5] table[x=K,y=marj_val] {\figveri mek_uyum_seed_RC.dat};
+\addplot[figB0, line width=1.4pt, mark=triangle*, mark size=2.2pt] table[x=K,y=marj_val] {\figveri mek_uyum_ort_B0.dat};
+\addplot[figR, line width=1.4pt, dashed, mark=*, mark size=2pt, mark options={solid}] table[x=K,y=marj_val] {\figveri mek_uyum_ort_RC.dat};
+\end{axis}
+\end{tikzpicture}
+\caption{Son katman mekanizması (eğitim/doğrulama, $n = 3$ seed, betimsel). (a) Adım başına göreli son katman güncellemesi; renk $K$, kesikli RC. (b) Eğitim alt kümesinde doğru-sınıf olasılığı; (c) doğrulama marjının etiket-yumuşatma optimumuna oranı. RC: R'nin korumasız son-katman kolu, kaynak lr'de $m = K/10$.}
+\label{fig:mekanizma}
+\end{figure}

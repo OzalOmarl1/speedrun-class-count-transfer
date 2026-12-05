@@ -1,0 +1,48 @@
+% F1 — süre–doğruluk (CIFAR-100). Veri: figures/data/f1_*.dat (üretici figures/scripts/sure_dogruluk.py).
+% Gerekli preamble: pgfplots (compat 1.18), xcolor. Figür içi metin İngilizce; başlık Türkçe.
+\providecommand{\figveri}{../figures/data/}
+\begin{figure}[!htbp]
+\centering
+\definecolor{figR}{RGB}{0,84,159}\definecolor{figB0}{RGB}{178,24,43}\definecolor{figB2}{RGB}{90,90,90}
+\begin{tikzpicture}
+\pgfplotsset{table/comment chars={\#}}
+\begin{axis}[name=pa, width=0.53\textwidth, height=6.2cm, xmode=log, xmin=21, xmax=130,
+  xtick={26.21,52.42,104.84}, xticklabels={26.2,52.4,104.8}, log ticks with fixed point,
+  xlabel={Eğitim süresi bütçesi [s] (log)}, ylabel={CIFAR-100 test doğruluğu [\%]},
+  ymin=60.5, ymax=83, ytick={62,66,70,74,78}, tick label style={font=\footnotesize}, label style={font=\footnotesize},
+  title={(a) Bütçeye göre doğruluk}, title style={font=\footnotesize},
+  legend style={font=\footnotesize, at={(0.03,0.97)}, anchor=north west, fill=white, draw=gray!50},
+  legend cell align=left]
+\addplot[only marks, mark=*, mark size=0.6pt, figB0, opacity=0.35, forget plot] table[x=x,y=y] {\figveri f1_seed_B0.dat};
+\addplot[only marks, mark=*, mark size=0.6pt, figB2, opacity=0.35, forget plot] table[x=x,y=y] {\figveri f1_seed_B2.dat};
+\addplot[only marks, mark=*, mark size=0.6pt, figR, opacity=0.35, forget plot] table[x=x,y=y] {\figveri f1_seed_R.dat};
+\addplot[figB0, line width=1.4pt, mark=triangle*, mark size=2pt, error bars/.cd, y dir=both, y explicit]
+  table[x=x,y=y,y error=ci] {\figveri f1_ort_B0.dat};
+\addlegendentry{B0 (naif port)}
+\addplot[figB2, line width=1.4pt, dashed, mark=square*, mark size=1.6pt, mark options={solid}, error bars/.cd, y dir=both, y explicit]
+  table[x=x,y=y,y error=ci] {\figveri f1_ort_B2.dat};
+\addlegendentry{B2 (eşit bütçeli TPE)}
+\addplot[figR, line width=1.6pt, mark=*, mark size=1.8pt, error bars/.cd, y dir=both, y explicit]
+  table[x=x,y=y,y error=ci] {\figveri f1_ort_R.dat};
+\addlegendentry{R (kural)}
+\end{axis}
+\begin{axis}[at={(pa.east)}, anchor=west, xshift=1.4cm, width=0.47\textwidth, height=6.2cm, xmode=log, xmin=21, xmax=130,
+  xtick={26.21,52.42,104.84}, xticklabels={26.2,52.4,104.8}, log ticks with fixed point,
+  xlabel={Eğitim süresi bütçesi [s] (log)}, ylabel={Eşli R $-$ B2 [pp]},
+  ymin=-0.9, ymax=2.4, tick label style={font=\footnotesize}, label style={font=\footnotesize},
+  title={(b) Eşli fark R $-$ B2}, title style={font=\footnotesize},
+  legend style={font=\footnotesize, at={(0.97,0.97)}, anchor=north east, fill=white, draw=gray!50}, legend cell align=left]
+\addplot[name path=dlo, draw=none, forget plot] table[x=x,y=lo] {\figveri f1_delta.dat};
+\addplot[name path=dhi, draw=none, forget plot] table[x=x,y=hi] {\figveri f1_delta.dat};
+\addplot[gray!20, forget plot] fill between[of=dlo and dhi];
+\addlegendimage{area legend, fill=gray!20, draw=none}\addlegendentry{$\pm\delta$ = $\pm$0.3 pp}
+\addplot[black, thin, forget plot] coordinates {(21,0) (130,0)};
+\addplot[only marks, mark=*, mark size=0.6pt, figR, opacity=0.35, forget plot] table[x=x,y=y] {\figveri f1_fark_seed.dat};
+\addplot[figR, line width=1.6pt, mark=*, mark size=1.8pt, error bars/.cd, y dir=both, y explicit]
+  table[x=x,y=y,y error plus=ep,y error minus=em] {\figveri f1_fark_ort.dat};
+\addlegendentry{ortalama, \%95 GA}
+\end{axis}
+\end{tikzpicture}
+\caption{CIFAR-100 süre--doğruluk eğrisi. (a) Bütçe başına test doğruluğu: küçük noktalar seed'ler, büyük işaretçiler ortalama $\pm$ \%95 GA; kollar okunurluk için yatayda kaydırılmıştır. (b) Seed-eşli R $-$ B2 farkı, ortalama ve bootstrap \%95 GA; gri bant $\pm\delta$.}
+\label{fig:sure-dogruluk}
+\end{figure}

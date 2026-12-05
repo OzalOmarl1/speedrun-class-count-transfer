@@ -1,0 +1,6 @@
+# kaynak: sonuclar/k6/k5_uzun.csv (test_acc, TTA dahil); ortalama ± %95 t-GA
+# üretici: figures/scripts (deney WS salt-okunur)
+x y ci n
+24.1132 61.6109 0.0856638 69
+48.2264 70.241 0.0787485 40
+96.4528 73.14 0.0610988 69

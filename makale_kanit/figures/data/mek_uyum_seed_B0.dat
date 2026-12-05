@@ -1,0 +1,12 @@
+# kaynak: sonuclar/mekanizma/olcum_son.csv (egitim_alt_notta p_dogru_ort; val_notta marj_ls_orani; rejim recete)
+# üretici: figures/scripts (deney WS salt-okunur)
+K p_egitim marj_val
+9.59264 0.775898 0.697655
+9.59264 0.77754 0.699621
+9.59264 0.776558 0.699239
+95.9264 0.495874 0.172167
+95.9264 0.491459 0.173801
+95.9264 0.493536 0.172764
+191.853 0.211338 -0.0244882
+191.853 0.213407 -0.0232715
+191.853 0.213291 -0.0240888
