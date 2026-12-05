@@ -1,0 +1,52 @@
+{
+  "_aciklama": "ÖN-KAYIT (2026-10-14): K3-PLAN §1 ikincil satırı (airbench94_muon CIFAR-10 test, ≥10 seed) — rep94 taslağının aynısı, varyant rep94muon_c10. Çıpa: airbench94_muon.py docstring 94.01% (n=200), std verilmemiş → rep94 toleransı kullanılır (not edilir). Derle kararından bağımsız (egitim_sure_sn derlemeyi içermez: derleme ısınmada).",
+  "metrik": "test_acc",
+  "yon": "max",
+  "asama": {
+    "2": {
+      "aciklama": "ÖN-UÇUŞ seed 900, 901 — tam reçete (8 epoch, TTA 2)",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu olmalı (NaN/Inf = ıraksama/hata)"
+        },
+        {
+          "tur": "farkli_seedler_farkli",
+          "kaynak": "R5: seed bağlı (rakip_kos tohumlar) → farklı seed farklı sonuç; aynıysa seed bağlanmamış"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "rep94muon_c10",
+          "alt": 0.9349,
+          "ust": 0.9453,
+          "kaynak": "airbench94_muon.py docstring @4c1b6d1e: 94.01% (n=200, std yok) → rep94 toleransı (Jordan 2024 Tablo 4 std 0.128 pt); 2 seed için SARI bandı ±0.52 pt (K3-PLAN §1 ikincil satır) — kısaltma YOK"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 1,
+          "ust": 600,
+          "kaynak": "mekanik: CUDA-event süresi pozitif ve bekçi sınırı içinde (A100 3.83 s; RTX 4050 Laptop tahmini 30–90 s, K3-PLAN §5); üst sınır asılma/termal askı bekçisi, bilimsel kapı değil"
+        }
+      ]
+    },
+    "3": {
+      "aciklama": "TAM seed 0–9 (≥10); karar replikasyon_kapisi.py --baseline rep94muon_c10 --min-seed 10",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu olmalı (NaN/Inf = ıraksama/hata)"
+        },
+        {
+          "tur": "farkli_seedler_farkli",
+          "kaynak": "R5: seed bağlı (rakip_kos tohumlar) → farklı seed farklı sonuç; aynıysa seed bağlanmamış"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 10,
+          "kaynak": "K3-PLAN §1: ikincil satır ≥10 seed"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "_aciklama": "ÖN-KAYIT (K5 betimsel T_95/T_96; Holm DIŞI; koşumdan ÖNCE). B0 reçete portları (airbench95 15 ep, airbench96 37 ep) kendi tanım bütçelerinde. R @T_95/T_96 YOK (Φ_T aile seçimi uygulanmadı).",
+  "metrik": "test_acc",
+  "yon": "max",
+  "_hucreler": {
+    "B0_FINAL_cifar100_ab95_T95": {
+      "G": 174.94,
+      "beklenen_sn": 174.94,
+      "bant": [
+        166.193,
+        183.687
+      ],
+      "n": 5,
+      "seed": [
+        1000,
+        1004
+      ],
+      "hyp": null
+    },
+    "B0_FINAL_cifar100_ab96_T96": {
+      "G": 638.57,
+      "beklenen_sn": 638.57,
+      "bant": [
+        606.642,
+        670.499
+      ],
+      "n": 5,
+      "seed": [
+        1000,
+        1004
+      ],
+      "hyp": null
+    }
+  },
+  "asama": {
+    "2": {
+      "aciklama": "İLK BLOK seed 1000 — B0_FINAL_cifar100_ab95_T95 (G=174.94 s)",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu (K5 kural nan_kes=false → ıraksama ÖLDÜRÜLMEZ; NaN metrik = köprü/metrik hatası)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "test_acc",
+          "alt": 0.05,
+          "ust": 1.0,
+          "kaynak": "mekanik şans-üstü: 1/K + pay (cifar100); altı = veri/etiket/çıkış katmanı hatası ya da ıraksama → teşhis (ıraksama ise koşum AYNEN analize girer; seed seçimi yok)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "test_acc",
+          "alt": 0.0,
+          "ust": 0.816,
+          "kaynak": "TAVAN (ON-KAYIT §9; neredeyse kesin hata): ≥ 0.816 — WRN-28-10 CIFAR-100 81.2–81.6%, airbench96 AYARSIZ 79.27% (Jordan 2024 Tablo 5) → sızıntı / split / metrik soruşturması"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "sure_gecerli",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "ON-KAYIT §8 termal geçerlilik: sure_gecerli=0 (termal askı / GPU'da başka süreç) → süre analizine girmez; doğruluk geçerli, AYNI seed/ayarla süre için bir kez yeniden koşum (denetle → süre-tekrar). Kapıda İHLAL = dur + şef"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 166.193,
+          "ust": 183.687,
+          "kaynak": "ON-KAYIT §4 bütçe uyumu ±%5 (butce_doldurucu.TOLERANS); bu aşamadaki BÜTÜN satırlar airbench95 sınıfında (G = 174.94 s). HER koşuma uygulanır (medyandan sıkı; termal askı da durdurur — bilerek, K4 deseni). P: hyp yutulursa süre bant dışı"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 1,
+          "kaynak": "mekanik: aşamadaki satır sayısı kadar başarılı koşum"
+        }
+      ]
+    },
+    "3": {
+      "aciklama": "İLK BLOK seed 1000 — B0_FINAL_cifar100_ab96_T96 (G=638.57 s)",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu (K5 kural nan_kes=false → ıraksama ÖLDÜRÜLMEZ; NaN metrik = köprü/metrik hatası)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "test_acc",
+          "alt": 0.05,
+          "ust": 1.0,
+          "kaynak": "mekanik şans-üstü: 1/K + pay (cifar100); altı = veri/etiket/çıkış katmanı hatası ya da ıraksama → teşhis (ıraksama ise koşum AYNEN analize girer; seed seçimi yok)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "test_acc",
+          "alt": 0.0,
+          "ust": 0.816,
+          "kaynak": "TAVAN (ON-KAYIT §9; neredeyse kesin hata): ≥ 0.816 — WRN-28-10 CIFAR-100 81.2–81.6%, airbench96 AYARSIZ 79.27% (Jordan 2024 Tablo 5) → sızıntı / split / metrik soruşturması"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "sure_gecerli",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "ON-KAYIT §8 termal geçerlilik: sure_gecerli=0 (termal askı / GPU'da başka süreç) → süre analizine girmez; doğruluk geçerli, AYNI seed/ayarla süre için bir kez yeniden koşum (denetle → süre-tekrar). Kapıda İHLAL = dur + şef"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 606.642,
+          "ust": 670.499,
+          "kaynak": "ON-KAYIT §4 bütçe uyumu ±%5 (butce_doldurucu.TOLERANS); bu aşamadaki BÜTÜN satırlar airbench96 sınıfında (G = 638.57 s). HER koşuma uygulanır (medyandan sıkı; termal askı da durdurur — bilerek, K4 deseni). P: hyp yutulursa süre bant dışı"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 1,
+          "kaynak": "mekanik: aşamadaki satır sayısı kadar başarılı koşum"
+        }
+      ]
+    },
+    "4": {
+      "aciklama": "KALAN (betimsel; son aşama, kuyruk kapı koşmaz)",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu (K5 kural nan_kes=false → ıraksama ÖLDÜRÜLMEZ; NaN metrik = köprü/metrik hatası)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "test_acc",
+          "alt": 0.05,
+          "ust": 1.0,
+          "kaynak": "mekanik şans-üstü: 1/K + pay (cifar100); altı = veri/etiket/çıkış katmanı hatası ya da ıraksama → teşhis (ıraksama ise koşum AYNEN analize girer; seed seçimi yok)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "test_acc",
+          "alt": 0.0,
+          "ust": 0.816,
+          "kaynak": "TAVAN (ON-KAYIT §9; neredeyse kesin hata): ≥ 0.816 — WRN-28-10 CIFAR-100 81.2–81.6%, airbench96 AYARSIZ 79.27% (Jordan 2024 Tablo 5) → sızıntı / split / metrik soruşturması"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "sure_gecerli",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "ON-KAYIT §8 termal geçerlilik: sure_gecerli=0 (termal askı / GPU'da başka süreç) → süre analizine girmez; doğruluk geçerli, AYNI seed/ayarla süre için bir kez yeniden koşum (denetle → süre-tekrar). Kapıda İHLAL = dur + şef"
+        },
+        {
+          "tur": "farkli_seedler_farkli",
+          "kaynak": "R5: seed bağlı → farklı seed farklı sonuç"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 10,
+          "kaynak": "mekanik: aşamadaki satır sayısı kadar başarılı koşum"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,544 @@
+{
+  "_aciklama": "ÖN-KAYIT (K5, deney-yürütücü; koşumdan ÖNCE, sonra DEĞİŞTİRİLMEZ). Kaynak: TUR4-PLAN §4, ON-KAYIT §2–§5, §8–§9. Bütün satırlar TEST kipi (--bolum test --egitim-kumesi split); test kilidi (sonuclar/TEST_KILIDI_ACIK) yoksa rakip_kos/b1_kos rc=3 ile reddeder. Kapılar YALNIZ mekanik: İHLAL'de teşhis; ıraksama gerçekse aynı satırlar yeni adla AYNEN sürdürülür (seed/kol düşürme YOK, ön kayıt §9-§11). 0.793 İNCELE kuralı ≤2·T_94 satırları içindir (B1 dahil).",
+  "metrik": "test_acc",
+  "yon": "max",
+  "_mühür": {
+    "yol": "E:\\yzmakaleuretimskill\\deney_workspace\\2-6-do-speedrun-recipes-transfer-adapting-cifar-10-f\\sonuclar\\muhur\\MUHUR.json",
+    "sha256": "dcad59b9dbd7ad50f806eb82e53e3d0bc2a4818df6117392240f498d250b4ecc",
+    "gercek": true,
+    "aday": "B",
+    "n": 40,
+    "n_uc": 69,
+    "T94": 52.42
+  },
+  "_hucreler": {
+    "R_FINAL_cifar100_g05": {
+      "G": 26.21,
+      "beklenen_sn": 26.221,
+      "bant": [
+        24.899,
+        27.521
+      ],
+      "n": 40,
+      "seed": [
+        1000,
+        1039
+      ],
+      "hyp": {
+        "opt": {
+          "head_lr_mult": 10.0,
+          "lr": 23.0,
+          "batch_size": 512,
+          "train_epochs": 5.020747727143822
+        }
+      }
+    },
+    "R_FINAL_cifar100_g1": {
+      "G": 52.42,
+      "beklenen_sn": 52.475,
+      "bant": [
+        49.799,
+        55.041
+      ],
+      "n": 40,
+      "seed": [
+        1000,
+        1039
+      ],
+      "hyp": {
+        "opt": {
+          "head_lr_mult": 10.0,
+          "lr": 23.0,
+          "batch_size": 512,
+          "train_epochs": 10.425402461963765
+        }
+      }
+    },
+    "R_FINAL_cifar100_g2": {
+      "G": 104.84,
+      "beklenen_sn": 104.872,
+      "bant": [
+        99.598,
+        110.082
+      ],
+      "n": 40,
+      "seed": [
+        1000,
+        1039
+      ],
+      "hyp": {
+        "opt": {
+          "head_lr_mult": 10.0,
+          "lr": 23.0,
+          "batch_size": 512,
+          "train_epochs": 21.234711931603655
+        }
+      }
+    },
+    "B0_FINAL_cifar100_g05": {
+      "G": 26.21,
+      "beklenen_sn": 26.326,
+      "bant": [
+        24.899,
+        27.521
+      ],
+      "n": 69,
+      "seed": [
+        1000,
+        1068
+      ],
+      "hyp": {
+        "opt": {
+          "train_epochs": 4.65232285929889
+        }
+      }
+    },
+    "B0_FINAL_cifar100_g1": {
+      "G": 52.42,
+      "beklenen_sn": 53.711,
+      "bant": [
+        49.799,
+        55.041
+      ],
+      "n": 40,
+      "seed": [
+        1000,
+        1039
+      ],
+      "hyp": null
+    },
+    "B0_FINAL_cifar100_g2": {
+      "G": 104.84,
+      "beklenen_sn": 104.951,
+      "bant": [
+        99.598,
+        110.082
+      ],
+      "n": 69,
+      "seed": [
+        1000,
+        1068
+      ],
+      "hyp": {
+        "opt": {
+          "train_epochs": 19.676498621098045
+        }
+      }
+    },
+    "B2_FINAL_cifar100_g05": {
+      "G": 26.21,
+      "beklenen_sn": 26.221,
+      "bant": [
+        24.899,
+        27.521
+      ],
+      "n": 69,
+      "seed": [
+        1000,
+        1068
+      ],
+      "hyp": {
+        "opt": {
+          "train_epochs": 5.020747727143822,
+          "batch_size": 512,
+          "lr": 3.2266512731370858,
+          "momentum": 0.8139905044669974,
+          "weight_decay": 0.015588889220191223,
+          "bias_scaler": 29.119893209487188,
+          "label_smoothing": 0.16450381993571428,
+          "whiten_bias_epochs": 4,
+          "head_lr_mult": 10.281938894470414
+        },
+        "aug": {
+          "translate": 1,
+          "cutout": 4
+        },
+        "net": {
+          "widths": {
+            "block1": 64,
+            "block2": 256,
+            "block3": 256
+          },
+          "batchnorm_momentum": 0.43851712885587657,
+          "scaling_factor": 0.16975616010033595,
+          "tta_level": 2
+        }
+      }
+    },
+    "B2_FINAL_cifar100_g1": {
+      "G": 52.42,
+      "beklenen_sn": 52.475,
+      "bant": [
+        49.799,
+        55.041
+      ],
+      "n": 40,
+      "seed": [
+        1000,
+        1039
+      ],
+      "hyp": {
+        "opt": {
+          "train_epochs": 10.425402461963765,
+          "batch_size": 512,
+          "lr": 3.2266512731370858,
+          "momentum": 0.8139905044669974,
+          "weight_decay": 0.015588889220191223,
+          "bias_scaler": 29.119893209487188,
+          "label_smoothing": 0.16450381993571428,
+          "whiten_bias_epochs": 4,
+          "head_lr_mult": 10.281938894470414
+        },
+        "aug": {
+          "translate": 1,
+          "cutout": 4
+        },
+        "net": {
+          "widths": {
+            "block1": 64,
+            "block2": 256,
+            "block3": 256
+          },
+          "batchnorm_momentum": 0.43851712885587657,
+          "scaling_factor": 0.16975616010033595,
+          "tta_level": 2
+        }
+      }
+    },
+    "B2_FINAL_cifar100_g2": {
+      "G": 104.84,
+      "beklenen_sn": 104.872,
+      "bant": [
+        99.598,
+        110.082
+      ],
+      "n": 69,
+      "seed": [
+        1000,
+        1068
+      ],
+      "hyp": {
+        "opt": {
+          "train_epochs": 21.234711931603655,
+          "batch_size": 512,
+          "lr": 3.2266512731370858,
+          "momentum": 0.8139905044669974,
+          "weight_decay": 0.015588889220191223,
+          "bias_scaler": 29.119893209487188,
+          "label_smoothing": 0.16450381993571428,
+          "whiten_bias_epochs": 4,
+          "head_lr_mult": 10.281938894470414
+        },
+        "aug": {
+          "translate": 1,
+          "cutout": 4
+        },
+        "net": {
+          "widths": {
+            "block1": 64,
+            "block2": 256,
+            "block3": 256
+          },
+          "batchnorm_momentum": 0.43851712885587657,
+          "scaling_factor": 0.16975616010033595,
+          "tta_level": 2
+        }
+      }
+    },
+    "B1_FINAL_cifar100_g1": {
+      "G": 52.42,
+      "beklenen_sn": 52.42,
+      "bant": [
+        49.799,
+        55.041
+      ],
+      "n": 40,
+      "seed": [
+        1000,
+        1039
+      ],
+      "hyp": null
+    },
+    "R_FINAL_cifar100_g1_eksi_headlr": {
+      "G": 52.42,
+      "beklenen_sn": 52.475,
+      "bant": [
+        49.799,
+        55.041
+      ],
+      "n": 10,
+      "seed": [
+        1000,
+        1009
+      ],
+      "hyp": {
+        "opt": {
+          "head_lr_mult": 1.0,
+          "lr": 23.0,
+          "batch_size": 512,
+          "train_epochs": 10.425402461963765
+        }
+      }
+    },
+    "R_FINAL_cifar100_g1_eksi_batch": {
+      "G": 52.42,
+      "beklenen_sn": 52.493,
+      "bant": [
+        49.799,
+        55.041
+      ],
+      "n": 10,
+      "seed": [
+        1000,
+        1009
+      ],
+      "hyp": {
+        "opt": {
+          "head_lr_mult": 10.0,
+          "lr": 23.0,
+          "batch_size": 1024,
+          "train_epochs": 9.660381446565275
+        }
+      }
+    },
+    "R_FINAL_cifar100_g1_eksi_lr": {
+      "G": 52.42,
+      "beklenen_sn": 52.475,
+      "bant": [
+        49.799,
+        55.041
+      ],
+      "n": 10,
+      "seed": [
+        1000,
+        1009
+      ],
+      "hyp": {
+        "opt": {
+          "head_lr_mult": 10.0,
+          "lr": 11.5,
+          "batch_size": 512,
+          "train_epochs": 10.425402461963765
+        }
+      }
+    }
+  },
+  "asama": {
+    "2": {
+      "aciklama": "İLK BLOK seed 1000 — T_94 sınıfı (7 satır; FİNAL koşumlar, atılmaz). Kapı MEKANİK: kurulum/süre/termal/tavan",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu (K5 kural nan_kes=false → ıraksama ÖLDÜRÜLMEZ; NaN metrik = köprü/metrik hatası)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "test_acc",
+          "alt": 0.05,
+          "ust": 1.0,
+          "kaynak": "mekanik şans-üstü: 1/K + pay (cifar100); altı = veri/etiket/çıkış katmanı hatası ya da ıraksama → teşhis (ıraksama ise koşum AYNEN analize girer; seed seçimi yok)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "test_acc",
+          "alt": 0.0,
+          "ust": 0.816,
+          "kaynak": "TAVAN (ON-KAYIT §9; neredeyse kesin hata): ≥ 0.816 — WRN-28-10 CIFAR-100 81.2–81.6%, airbench96 AYARSIZ 79.27% (Jordan 2024 Tablo 5) → sızıntı / split / metrik soruşturması"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "test_acc",
+          "alt": 0.0,
+          "ust": 0.793,
+          "kaynak": "İNCELE (ON-KAYIT §9): kısa bütçede (≤ 2·T_94, airbench94 mimarisi) CIFAR-100 ≥ 0.793 görülmemiş → kapı durur, beklenti-ihlali.md denetimi (sonuç ne olursa olsun yazılır)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "sure_gecerli",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "ON-KAYIT §8 termal geçerlilik: sure_gecerli=0 (termal askı / GPU'da başka süreç) → süre analizine girmez; doğruluk geçerli, AYNI seed/ayarla süre için bir kez yeniden koşum (denetle → süre-tekrar). Kapıda İHLAL = dur + şef"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 49.799,
+          "ust": 55.041,
+          "kaynak": "ON-KAYIT §4 bütçe uyumu ±%5 (butce_doldurucu.TOLERANS); bu aşamadaki BÜTÜN satırlar T_94 sınıfında (G = 52.42 s). HER koşuma uygulanır (medyandan sıkı; termal askı da durdurur — bilerek, K4 deseni). P: hyp yutulursa süre bant dışı"
+        },
+        {
+          "tur": "kollar_farkli",
+          "kaynak": "P (M8): aynı seed'de kollar bit-bit aynıysa hyp/varyant yutulmuş (plasebo kol)"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 7,
+          "kaynak": "mekanik: aşamadaki satır sayısı kadar başarılı koşum"
+        }
+      ]
+    },
+    "3": {
+      "aciklama": "İLK BLOK seed 1000 — ½T_94 sınıfı (3 satır; FİNAL koşumlar, atılmaz). Kapı MEKANİK: kurulum/süre/termal/tavan",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu (K5 kural nan_kes=false → ıraksama ÖLDÜRÜLMEZ; NaN metrik = köprü/metrik hatası)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "test_acc",
+          "alt": 0.05,
+          "ust": 1.0,
+          "kaynak": "mekanik şans-üstü: 1/K + pay (cifar100); altı = veri/etiket/çıkış katmanı hatası ya da ıraksama → teşhis (ıraksama ise koşum AYNEN analize girer; seed seçimi yok)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "test_acc",
+          "alt": 0.0,
+          "ust": 0.816,
+          "kaynak": "TAVAN (ON-KAYIT §9; neredeyse kesin hata): ≥ 0.816 — WRN-28-10 CIFAR-100 81.2–81.6%, airbench96 AYARSIZ 79.27% (Jordan 2024 Tablo 5) → sızıntı / split / metrik soruşturması"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "test_acc",
+          "alt": 0.0,
+          "ust": 0.793,
+          "kaynak": "İNCELE (ON-KAYIT §9): kısa bütçede (≤ 2·T_94, airbench94 mimarisi) CIFAR-100 ≥ 0.793 görülmemiş → kapı durur, beklenti-ihlali.md denetimi (sonuç ne olursa olsun yazılır)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "sure_gecerli",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "ON-KAYIT §8 termal geçerlilik: sure_gecerli=0 (termal askı / GPU'da başka süreç) → süre analizine girmez; doğruluk geçerli, AYNI seed/ayarla süre için bir kez yeniden koşum (denetle → süre-tekrar). Kapıda İHLAL = dur + şef"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 24.899,
+          "ust": 27.521,
+          "kaynak": "ON-KAYIT §4 bütçe uyumu ±%5 (butce_doldurucu.TOLERANS); bu aşamadaki BÜTÜN satırlar ½T_94 sınıfında (G = 26.21 s). HER koşuma uygulanır (medyandan sıkı; termal askı da durdurur — bilerek, K4 deseni). P: hyp yutulursa süre bant dışı"
+        },
+        {
+          "tur": "kollar_farkli",
+          "kaynak": "P (M8): aynı seed'de kollar bit-bit aynıysa hyp/varyant yutulmuş (plasebo kol)"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 3,
+          "kaynak": "mekanik: aşamadaki satır sayısı kadar başarılı koşum"
+        }
+      ]
+    },
+    "4": {
+      "aciklama": "İLK BLOK seed 1000 — 2T_94 sınıfı (3 satır; FİNAL koşumlar, atılmaz). Kapı MEKANİK: kurulum/süre/termal/tavan",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu (K5 kural nan_kes=false → ıraksama ÖLDÜRÜLMEZ; NaN metrik = köprü/metrik hatası)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "test_acc",
+          "alt": 0.05,
+          "ust": 1.0,
+          "kaynak": "mekanik şans-üstü: 1/K + pay (cifar100); altı = veri/etiket/çıkış katmanı hatası ya da ıraksama → teşhis (ıraksama ise koşum AYNEN analize girer; seed seçimi yok)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "test_acc",
+          "alt": 0.0,
+          "ust": 0.816,
+          "kaynak": "TAVAN (ON-KAYIT §9; neredeyse kesin hata): ≥ 0.816 — WRN-28-10 CIFAR-100 81.2–81.6%, airbench96 AYARSIZ 79.27% (Jordan 2024 Tablo 5) → sızıntı / split / metrik soruşturması"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "test_acc",
+          "alt": 0.0,
+          "ust": 0.793,
+          "kaynak": "İNCELE (ON-KAYIT §9): kısa bütçede (≤ 2·T_94, airbench94 mimarisi) CIFAR-100 ≥ 0.793 görülmemiş → kapı durur, beklenti-ihlali.md denetimi (sonuç ne olursa olsun yazılır)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "sure_gecerli",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "ON-KAYIT §8 termal geçerlilik: sure_gecerli=0 (termal askı / GPU'da başka süreç) → süre analizine girmez; doğruluk geçerli, AYNI seed/ayarla süre için bir kez yeniden koşum (denetle → süre-tekrar). Kapıda İHLAL = dur + şef"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 99.598,
+          "ust": 110.082,
+          "kaynak": "ON-KAYIT §4 bütçe uyumu ±%5 (butce_doldurucu.TOLERANS); bu aşamadaki BÜTÜN satırlar 2T_94 sınıfında (G = 104.84 s). HER koşuma uygulanır (medyandan sıkı; termal askı da durdurur — bilerek, K4 deseni). P: hyp yutulursa süre bant dışı"
+        },
+        {
+          "tur": "kollar_farkli",
+          "kaynak": "P (M8): aynı seed'de kollar bit-bit aynıysa hyp/varyant yutulmuş (plasebo kol)"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 3,
+          "kaynak": "mekanik: aşamadaki satır sayısı kadar başarılı koşum"
+        }
+      ]
+    },
+    "5": {
+      "aciklama": "KALAN (533 satır; seed-öncelikli serpiştirme). Kuyruk bu aşamada kapı KOŞMAZ (son aşama) → şef: beklenti_kontrol --asama 5 + `k5_kuyruk_uret.py denetle --kuyruk k5-cifar100` (HER koşum kendi G ±%5 + termal). Süre bandı varyant başına olduğundan burada yalnız mekanik süre",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu (K5 kural nan_kes=false → ıraksama ÖLDÜRÜLMEZ; NaN metrik = köprü/metrik hatası)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "test_acc",
+          "alt": 0.05,
+          "ust": 1.0,
+          "kaynak": "mekanik şans-üstü: 1/K + pay (cifar100); altı = veri/etiket/çıkış katmanı hatası ya da ıraksama → teşhis (ıraksama ise koşum AYNEN analize girer; seed seçimi yok)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "test_acc",
+          "alt": 0.0,
+          "ust": 0.816,
+          "kaynak": "TAVAN (ON-KAYIT §9; neredeyse kesin hata): ≥ 0.816 — WRN-28-10 CIFAR-100 81.2–81.6%, airbench96 AYARSIZ 79.27% (Jordan 2024 Tablo 5) → sızıntı / split / metrik soruşturması"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "test_acc",
+          "alt": 0.0,
+          "ust": 0.793,
+          "kaynak": "İNCELE (ON-KAYIT §9): kısa bütçede (≤ 2·T_94, airbench94 mimarisi) CIFAR-100 ≥ 0.793 görülmemiş → kapı durur, beklenti-ihlali.md denetimi (sonuç ne olursa olsun yazılır)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "sure_gecerli",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "ON-KAYIT §8 termal geçerlilik: sure_gecerli=0 (termal askı / GPU'da başka süreç) → süre analizine girmez; doğruluk geçerli, AYNI seed/ayarla süre için bir kez yeniden koşum (denetle → süre-tekrar). Kapıda İHLAL = dur + şef"
+        },
+        {
+          "tur": "farkli_seedler_farkli",
+          "kaynak": "R5: seed bağlı → farklı seed farklı sonuç"
+        },
+        {
+          "tur": "kollar_farkli",
+          "kaynak": "P (M8): aynı seed'de kollar bit-bit aynıysa hyp/varyant yutulmuş (plasebo kol)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 1,
+          "ust": 900,
+          "kaynak": "mekanik: CUDA-event süresi pozitif ve asılma bekçisi içinde (en uzun satır 2T_94 ≈ 105 s)"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 546,
+          "kaynak": "ön kayıt §5: bütün final satırları (n = 40; H_P5 kolları n_uç = 69)"
+        }
+      ]
+    }
+  }
+}

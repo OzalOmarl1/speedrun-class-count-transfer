@@ -1,0 +1,75 @@
+{
+  "_aciklama": "ÖN-KAYIT (2026-10-20, deney-yürütücü, K4 tur 3 DUMAN; koşumdan ÖNCE). Tek aşama → kuyruk kapı koşmaz; şef: beklenti_kontrol --kuyruk k4-tur3-duman --asama 1 + `k4_kuyruk_uret.py tur3` (duman sonucunu okur: H04_w2x bellek-uygunluğu (butce_doldurucu UYGUNLUK_ESIK (a)/(c)) ya da OOM → yalnız o seviye düşer (H04 kartı); H06 ya da H04'ün başka her sorunu (çökme, ıraksama, H06 süresi T_94 ±%5 dışı, H04 süresi ±%25 dışı) → DUR + teşhis). Süre kuralı burada mekanik: iki satır farklı süre sınıfında (ikincil_aralik varyant süzmez).",
+  "metrik": "val_acc",
+  "yon": "max",
+  "_sure_denetimi": {
+    "kural": "varyant başına MEDYAN egitim_sure_sn (yalnız sure_gecerli=1) ∈ beklenen·[0.95, 1.05] (butce_doldurucu.gecerlilik)",
+    "komut": "\"$PY\" scripts/k4_kuyruk_uret.py sure-denetle --kuyruk <ad> [--asama k]",
+    "kalibrasyon": "sonuclar/kalibrasyon/butce_kalibrasyon.json (KAL2; bağıl RMS %0.57)",
+    "h09_hesapla": {
+      "epoch": 10.612802401109024,
+      "adim_toplam": 924,
+      "beklenen_sure_sn": 52.45824942371797,
+      "kart_elle_epoch": 10.6128
+    },
+    "varyant": {
+      "H04_w2x": {
+        "beklenen_sn": 139.642,
+        "kalibrasyon_ongorusu_sn": 139.642,
+        "adim": 426,
+        "alt": 132.66,
+        "ust": 146.624,
+        "seviye": "UYARI (ebeveyn tanım gereği T_94)"
+      },
+      "H06_cut8": {
+        "beklenen_sn": 52.42,
+        "kalibrasyon_ongorusu_sn": 52.802,
+        "adim": 426,
+        "alt": 49.799,
+        "ust": 55.041,
+        "seviye": "UYARI (ebeveyn tanım gereği T_94)"
+      }
+    }
+  },
+  "asama": {
+    "1": {
+      "aciklama": "DUMAN s900: H04_w2x (en geniş: bellek/WDDM taşması, süre 139.6 s), H06_cut8 (cutout varyant yolu)",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu olmalı (NaN/Inf = ıraksama/hata; H05 m=10 nan_kes)"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.05,
+          "ust": 1.0,
+          "kaynak": "mekanik alt sınır: CIFAR-100 şans 1/100 = 0.01 + pay (K3-PLAN §2; k3-b0.beklenti ile aynı)"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.0,
+          "ust": 0.816,
+          "kaynak": "TAVAN (neredeyse kesin hata, K3-PLAN §2): kısa bütçede val_acc ≥ 0.816 görülmemiş — WRN-28-10 200 ep CIFAR-100 81.2–81.6%; airbench96 AYARSIZ 79.27% (Jordan 2024 Tablo 5) → İHLAL = sızıntı / val–train karışması / yanlış metrik"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.0,
+          "ust": 0.793,
+          "kaynak": "İNCELE (ON-KAYIT-TASLAK §7: ön-uçuş otomatik kapısı 'tavan 0.793 → İNCELE'; H03/H05/H09 kartları 'herhangi bir seviyede val_acc ≥ 0.793 → İNCELE'): airbench96 AYARSIZ CIFAR-100 79.27% (Jordan 2024 Tablo 5, 40 ep, daha geniş/derin) — 9.9–29.7 epoch w1 bunu geçmemeli; geçerse kuyruk durur, sızıntı/split/metrik soruşturması"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 1,
+          "ust": 600,
+          "kaynak": "mekanik: CUDA-event süresi pozitif ve asılma bekçisi içinde (en uzun satır H03 3× ≈ 156.5 s beklenir)"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 2,
+          "kaynak": "mekanik: aşamadaki satır sayısı kadar başarılı koşum"
+        }
+      ]
+    }
+  }
+}

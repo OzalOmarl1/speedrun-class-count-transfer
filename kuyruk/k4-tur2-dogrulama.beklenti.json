@@ -1,0 +1,83 @@
+{
+  "_aciklama": "ÖN-KAYIT (K4 tur 2 doğrulama; üretim anı koşumdan ÖNCE): H08_lr2x, H02_ls0p10 × 200–214 (seçim: h05b-sec/h08-sec/h02-sec, kart kuralı). Karşı kollar mevcut: B0_ab94 (k4-tur1-v2) ve H05_hl10 (k4-tur1-dogrulama) 200–214. Seviyeler taramada 5 seed koştu → ayrı ön-uçuş yok (tur 1 deseni).",
+  "metrik": "val_acc",
+  "yon": "max",
+  "_sure_denetimi": {
+    "kural": "varyant başına MEDYAN egitim_sure_sn (yalnız sure_gecerli=1) ∈ beklenen·[0.95, 1.05] (butce_doldurucu.gecerlilik)",
+    "komut": "\"$PY\" scripts/k4_kuyruk_uret.py sure-denetle --kuyruk <ad> [--asama k]",
+    "kalibrasyon": "sonuclar/kalibrasyon/butce_kalibrasyon.json (KAL2; bağıl RMS %0.57)",
+    "h09_hesapla": {
+      "epoch": 10.612802401109024,
+      "adim_toplam": 924,
+      "beklenen_sure_sn": 52.45824942371797,
+      "kart_elle_epoch": 10.6128
+    },
+    "varyant": {
+      "H08_lr2x": {
+        "beklenen_sn": 52.42,
+        "kalibrasyon_ongorusu_sn": 52.802,
+        "adim": 426,
+        "alt": 49.799,
+        "ust": 55.041,
+        "seviye": "UYARI (H08/H02 kartı: egitim_sure_sn değişmemeli)"
+      },
+      "H02_ls0p10": {
+        "beklenen_sn": 52.42,
+        "kalibrasyon_ongorusu_sn": 52.802,
+        "adim": 426,
+        "alt": 49.799,
+        "ust": 55.041,
+        "seviye": "UYARI (H08/H02 kartı: egitim_sure_sn değişmemeli)"
+      }
+    }
+  },
+  "asama": {
+    "3": {
+      "aciklama": "DOĞRULAMA (30 satır; N_dev'e girer). Kapı kuyrukta koşmaz",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu olmalı (NaN/Inf = ıraksama/hata; H05 m=10 nan_kes)"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.05,
+          "ust": 1.0,
+          "kaynak": "mekanik alt sınır: CIFAR-100 şans 1/100 = 0.01 + pay (K3-PLAN §2; k3-b0.beklenti ile aynı)"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.0,
+          "ust": 0.816,
+          "kaynak": "TAVAN (neredeyse kesin hata, K3-PLAN §2): kısa bütçede val_acc ≥ 0.816 görülmemiş — WRN-28-10 200 ep CIFAR-100 81.2–81.6%; airbench96 AYARSIZ 79.27% (Jordan 2024 Tablo 5) → İHLAL = sızıntı / val–train karışması / yanlış metrik"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.0,
+          "ust": 0.793,
+          "kaynak": "İNCELE (ON-KAYIT-TASLAK §7: ön-uçuş otomatik kapısı 'tavan 0.793 → İNCELE'; H03/H05/H09 kartları 'herhangi bir seviyede val_acc ≥ 0.793 → İNCELE'): airbench96 AYARSIZ CIFAR-100 79.27% (Jordan 2024 Tablo 5, 40 ep, daha geniş/derin) — 9.9–29.7 epoch w1 bunu geçmemeli; geçerse kuyruk durur, sızıntı/split/metrik soruşturması"
+        },
+        {
+          "tur": "farkli_seedler_farkli",
+          "kaynak": "R5: seed bağlı (rakip_kos tohumlar) → farklı seed farklı sonuç; aynıysa seed bağlanmamış"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 49.799,
+          "ust": 55.041,
+          "kaynak": "H05b/H08/H02 kartları: egitim_sure_sn değişmemeli (yalnız head lr / lr / ε); TUR2-PLAN §2 süre bandı T_94 ±%5 HER koşum (butce_doldurucu.TOLERANS; T_94 = 52.42 s K3 medyanı); termal askı da durdurur"
+        },
+        {
+          "tur": "kollar_farkli",
+          "kaynak": "P (M8): kart değişikliği devreye girmiş mi — aynı seed'de ebeveynle/kardeş kolla bit-bit aynı val_acc = değişiklik uygulanmamış (plasebo kol; ör. H05 varyant yolu ya da hyp-json yutulmuş)"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 30,
+          "kaynak": "seçilen seviye × 15 (kartlar)"
+        }
+      ]
+    }
+  }
+}

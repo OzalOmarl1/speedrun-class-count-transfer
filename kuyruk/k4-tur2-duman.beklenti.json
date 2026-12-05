@@ -1,0 +1,46 @@
+{
+  "_aciklama": "ÖN-KAYIT (2026-10-19, deney-yürütücü, K4 tur 2 DUMAN; koşumdan ÖNCE). Tek aşama → kuyruk kapı koşmaz; şef: beklenti_kontrol --kuyruk k4-tur2-duman --asama 1 + `k4_kuyruk_uret.py tur2` (duman sonucunu okur). IRAKSAMA (rc=95 NaN/alt-sınır ya da val_acc < 0.02): H05b_hl80 / H08_lr2x → yalnız o seviye düşer (kartlar), tur2 üreticisi düşeni dışarıda bırakır; H02 ıraksaması ve diğer her İHLAL (süre bandı, başka rc) → DUR + teşhis.",
+  "metrik": "val_acc",
+  "yon": "max",
+  "asama": {
+    "1": {
+      "aciklama": "DUMAN s900: H05b_hl80 (m=80, NaN/ıraksama), H08_lr2x (lr 23.0, NaN), H02_ls0p714 (ε=0.714)",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu olmalı (NaN/Inf = ıraksama/hata; H05 m=10 nan_kes)"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.05,
+          "ust": 1.0,
+          "kaynak": "mekanik alt sınır: CIFAR-100 şans 1/100 = 0.01 + pay (K3-PLAN §2; k3-b0.beklenti ile aynı)"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.0,
+          "ust": 0.816,
+          "kaynak": "TAVAN (neredeyse kesin hata, K3-PLAN §2): kısa bütçede val_acc ≥ 0.816 görülmemiş — WRN-28-10 200 ep CIFAR-100 81.2–81.6%; airbench96 AYARSIZ 79.27% (Jordan 2024 Tablo 5) → İHLAL = sızıntı / val–train karışması / yanlış metrik"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.0,
+          "ust": 0.793,
+          "kaynak": "İNCELE (ON-KAYIT-TASLAK §7: ön-uçuş otomatik kapısı 'tavan 0.793 → İNCELE'; H03/H05/H09 kartları 'herhangi bir seviyede val_acc ≥ 0.793 → İNCELE'): airbench96 AYARSIZ CIFAR-100 79.27% (Jordan 2024 Tablo 5, 40 ep, daha geniş/derin) — 9.9–29.7 epoch w1 bunu geçmemeli; geçerse kuyruk durur, sızıntı/split/metrik soruşturması"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 49.799,
+          "ust": 55.041,
+          "kaynak": "H05b/H08/H02 kartları: egitim_sure_sn değişmemeli (yalnız head lr / lr / ε); TUR2-PLAN §2 süre bandı T_94 ±%5 HER koşum (butce_doldurucu.TOLERANS; T_94 = 52.42 s K3 medyanı); termal askı da durdurur"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 3,
+          "kaynak": "mekanik: aşamadaki satır sayısı kadar başarılı koşum"
+        }
+      ]
+    }
+  }
+}

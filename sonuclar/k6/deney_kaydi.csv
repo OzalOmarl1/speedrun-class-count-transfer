@@ -1,0 +1,44 @@
+faz,kuyruk,kosum_dizini,rc0,rc_degil0,done_yok,gpu_sa,ilk_baslangic,son_bitis,kuyruk_toplam,kuyruk_kosulan,kuyruk_basarili,kuyruk_basarisiz,kuyruk_duvar_sa,kademeli,durduruldu_asama,tahlil_butce_kosum,tahlil_butce_duvar_sa,tahlil_butce_uyumu,kaynak
+K3 replikasyon/B0/B1/kalibrasyon (val),k3-derle,5,5,0,0,0.5151388889,2026-10-18T18:45:03,2026-10-18T19:16:10,5,5,5,0,0.5196111111,False,,,,,runs/*/config.json+.done; runs/kuyruklar/k3-derle.KUYRUK.done
+K3 replikasyon/B0/B1/kalibrasyon (val),k3-rep94,27,27,0,0,0.6586111111,2026-10-18T19:19:15,2026-10-18T20:00:10,27,27,27,0,0.6830277778,True,,,,,runs/*/config.json+.done; runs/kuyruklar/k3-rep94.KUYRUK.done
+K3 replikasyon/B0/B1/kalibrasyon (val),k3-rep94muon,12,12,0,0,0.5276111111,2026-10-18T20:00:44,2026-10-18T20:33:11,12,12,12,0,0.5418888889,True,,,,,runs/*/config.json+.done; runs/kuyruklar/k3-rep94muon.KUYRUK.done
+K3 replikasyon/B0/B1/kalibrasyon (val),k3-b0,36,36,0,0,2.853638889,2026-10-18T20:33:39,2026-10-18T23:26:44,36,36,36,0,2.885777778,True,,,,,runs/*/config.json+.done; runs/kuyruklar/k3-b0.KUYRUK.done
+K3 replikasyon/B0/B1/kalibrasyon (val),k3-kal,49,49,0,0,1.376,2026-10-18T23:27:22,2026-10-19T00:52:29,49,49,49,0,1.419333333,True,,,,,runs/*/config.json+.done; runs/kuyruklar/k3-kal.KUYRUK.done
+K3 replikasyon/B0/B1/kalibrasyon (val),k3-kal-hedef,24,24,0,0,1.1835,2026-10-19T00:52:52,2026-10-19T02:05:08,24,24,24,0,1.205166667,True,,,,,runs/*/config.json+.done; runs/kuyruklar/k3-kal-hedef.KUYRUK.done
+K3 replikasyon/B0/B1/kalibrasyon (val),k3-b1,5,5,0,0,2.184805556,2026-10-19T02:05:32,2026-10-19T04:16:51,5,5,5,0,2.189472222,True,,,,,runs/*/config.json+.done; runs/kuyruklar/k3-b1.KUYRUK.done
+K3 replikasyon/B0/B1/kalibrasyon (val),k3-kal-teshis,10,10,0,0,0.2813055556,2026-10-19T04:17:10,2026-10-19T04:34:31,10,10,10,0,0.2902222222,True,,,,,runs/*/config.json+.done; runs/kuyruklar/k3-kal-teshis.KUYRUK.done
+K3 replikasyon/B0/B1/kalibrasyon (val),k3-b0-ab95-v2,5,5,0,0,0.3079166667,2026-10-19T04:35:19,2026-10-19T04:54:01,5,5,5,0,0.3125833333,False,,,,,runs/*/config.json+.done; runs/kuyruklar/k3-b0-ab95-v2.KUYRUK.done
+K3 replikasyon/B0/B1/kalibrasyon (val),k3-kal2,47,47,0,0,0.9641666667,2026-10-19T04:54:25,2026-10-19T05:54:32,47,47,47,0,1.002722222,True,,,,,runs/*/config.json+.done; runs/kuyruklar/k3-kal2.KUYRUK.done
+K3 replikasyon/B0/B1/kalibrasyon (val),k3-kal2-hedef,42,41,1,0,1.591583333,2026-10-19T05:54:53,2026-10-19T07:32:48,42,42,41,1,1.632666667,True,,,,,runs/*/config.json+.done; runs/kuyruklar/k3-kal2-hedef.KUYRUK.done
+K4 tur 1 (val),k4-tur1,9,9,0,0,0.2475,2026-10-19T12:20:49,2026-10-19T12:36:06,153,9,9,0,0.2558055556,True,3,9,0.2475,True,runs/*/config.json+.done; runs/kuyruklar/k4-tur1.KUYRUK.done; sonuclar/tahlil-tur1/butce_tur1.csv
+K4 tur 1 (val),k4-h05-kontrol,1,1,0,0,0.02277777778,2026-10-19T12:38:04,2026-10-19T12:39:26,1,1,1,0,0.02372222222,False,,1,0.022778,True,runs/*/config.json+.done; runs/kuyruklar/k4-h05-kontrol.KUYRUK.done; sonuclar/tahlil-tur1/butce_tur1.csv
+K4 tur 1 (val),k4-tur1-v2,153,153,0,0,4.526833333,2026-10-19T12:40:02,2026-10-19T17:20:51,153,153,153,0,4.681277778,True,,153,4.526833,True,runs/*/config.json+.done; runs/kuyruklar/k4-tur1-v2.KUYRUK.done; sonuclar/tahlil-tur1/butce_tur1.csv
+K4 tur 1 (val),k4-tur1-dogrulama,31,31,0,0,0.7108055556,2026-10-19T17:22:01,2026-10-19T18:06:22,31,31,31,0,0.7401944444,True,,31,0.710806,True,runs/*/config.json+.done; runs/kuyruklar/k4-tur1-dogrulama.KUYRUK.done; sonuclar/tahlil-tur1/butce_tur1.csv
+K4 tur 2 (val),k4-tur2-duman,3,3,0,0,0.07294444444,2026-10-19T22:13:47,2026-10-19T22:18:17,3,3,3,0,0.07972222222,True,,3,0.072944,True,runs/*/config.json+.done; runs/kuyruklar/k4-tur2-duman.KUYRUK.done; sonuclar/tahlil-tur2-3/butce_tur23.csv
+K4 tur 2 (val),k4-tur2,8,6,2,0,0.1699444444,2026-10-19T22:18:59,2026-10-19T22:29:36,73,8,6,2,0.1786666667,True,2,8,0.169944,True,runs/*/config.json+.done; runs/kuyruklar/k4-tur2.KUYRUK.done; sonuclar/tahlil-tur2-3/butce_tur23.csv
+K4 tur 2 (val),k4-tur2-v2,68,68,0,0,1.635694444,2026-10-19T22:31:31,2026-10-20T00:13:29,68,68,68,0,1.700305556,True,,68,1.635694,True,runs/*/config.json+.done; runs/kuyruklar/k4-tur2-v2.KUYRUK.done; sonuclar/tahlil-tur2-3/butce_tur23.csv
+K4 tur 2 (val),k4-tur2-dogrulama,30,30,0,0,0.722,2026-10-20T00:14:14,2026-10-20T00:59:09,30,30,30,0,0.7495833333,True,,30,0.722,True,runs/*/config.json+.done; runs/kuyruklar/k4-tur2-dogrulama.KUYRUK.done; sonuclar/tahlil-tur2-3/butce_tur23.csv
+K4 tur 3 (val),k4-tur3-duman,2,2,0,0,0.07791666667,2026-10-20T00:59:34,2026-10-20T01:04:19,2,2,2,0,0.08016666667,True,,2,0.077917,True,runs/*/config.json+.done; runs/kuyruklar/k4-tur3-duman.KUYRUK.done; sonuclar/tahlil-tur2-3/butce_tur23.csv
+K4 tur 3 (val),k4-tur3,60,60,0,0,2.132055556,2026-10-20T01:05:39,2026-10-20T03:16:42,60,60,60,0,2.185083333,True,,60,2.132056,True,runs/*/config.json+.done; runs/kuyruklar/k4-tur3.KUYRUK.done; sonuclar/tahlil-tur2-3/butce_tur23.csv
+K4 tur 4 (val) — H11 birleşim,k4-tur4-duman,4,4,0,0,0.09619444444,2026-10-25T03:22:30,2026-10-25T03:28:26,4,4,4,0,0.09988888889,True,,4,0.096194,True,runs/*/config.json+.done; runs/kuyruklar/k4-tur4-duman.KUYRUK.done; sonuclar/tahlil-tur4/butce_tur4.csv
+K4 tur 4 (val) — H11 birleşim,k4-tur4,141,141,0,0,3.875861111,2026-10-25T03:28:57,2026-10-25T07:29:27,141,141,141,0,4.00925,True,,141,3.875861,True,runs/*/config.json+.done; runs/kuyruklar/k4-tur4.KUYRUK.done; sonuclar/tahlil-tur4/butce_tur4.csv
+B2 TPE araması (val),b2-c100_T94,284,284,0,0,7.027305556,2026-10-25T08:07:39,2026-10-25T15:26:00,284,,117,0,7.306805556,False,,,,,runs/*/config.json+.done; runs/kuyruklar/b2-c100_T94.KUYRUK.done
+B2 TPE araması (val),b2-c100_T94x05,90,90,0,0,1.561166667,2026-10-25T15:26:53,2026-10-25T17:05:30,90,,20,0,1.644527778,False,,,,,runs/*/config.json+.done; runs/kuyruklar/b2-c100_T94x05.KUYRUK.done
+B2 TPE araması (val),b2-c100_T94x2,130,130,0,0,5.259027778,2026-10-25T17:05:52,2026-10-25T22:29:01,124,,40,0,5.386888889,False,,,,,runs/*/config.json+.done; runs/kuyruklar/b2-c100_T94x2.KUYRUK.done
+"K5 final (test, bir kez)",k5-tiny-b0,5,5,0,0,0.2034444444,2026-10-25T22:32:15,2026-10-25T22:45:22,5,5,5,0,0.2197777778,True,,,,,runs/*/config.json+.done; runs/kuyruklar/k5-tiny-b0.KUYRUK.done
+"K5 final (test, bir kez)",k5-in32-b0,5,5,0,0,0.2600277778,2026-10-25T22:45:42,2026-10-25T23:01:32,5,5,5,0,0.2646388889,True,,,,,runs/*/config.json+.done; runs/kuyruklar/k5-in32-b0.KUYRUK.done
+B2 TPE araması (val) — B2-hedef Tiny (maskeli val),b2-tiny_T94,184,184,0,0,7.692444444,2026-10-25T23:02:39,2026-10-26T21:54:50,498,,62,0,6.997666667,False,,,,,runs/*/config.json+.done; runs/kuyruklar/b2-tiny_T94.KUYRUK.done
+"K5 final (test, bir kez)",k5-cifar100,7,7,0,0,0.1883611111,2026-10-25T23:57:05,2026-10-26T00:08:43,546,7,7,0,0.1949722222,True,2,,,,runs/*/config.json+.done; runs/kuyruklar/k5-cifar100.KUYRUK.done
+"K5 final (test, bir kez)",k5-cifar100-devam,539,539,0,0,14.19419444,2026-10-26T00:10:42,2026-10-26T14:52:37,539,539,539,0,14.69963889,True,,,,,runs/*/config.json+.done; runs/kuyruklar/k5-cifar100-devam.KUYRUK.done
+"K5 final (test, bir kez)",k5-tiny,115,115,0,0,4.628,2026-10-26T21:56:09,2026-10-27T02:41:03,115,115,115,0,4.749083333,True,,,,,runs/*/config.json+.done; runs/kuyruklar/k5-tiny.KUYRUK.done
+"K5 final (test, bir kez)",k5-in32,115,115,0,0,5.973055556,2026-10-27T02:41:45,2026-10-27T08:46:35,115,115,115,0,6.081638889,True,,,,,runs/*/config.json+.done; runs/kuyruklar/k5-in32.KUYRUK.done
+"K5 final (test, bir kez)",k5-tiny-b2hedef,40,40,0,0,1.626055556,2026-10-27T08:55:01,2026-10-27T10:34:56,40,40,40,0,1.666083333,False,,,,,runs/*/config.json+.done; runs/kuyruklar/k5-tiny-b2hedef.KUYRUK.done
+"K5 final (test, bir kez)",k5-cifar100-betimsel,10,10,0,0,1.310027778,2026-10-27T10:36:17,2026-10-27T11:55:26,10,10,10,0,1.320194444,True,,,,,runs/*/config.json+.done; runs/kuyruklar/k5-cifar100-betimsel.KUYRUK.done
+K3 replikasyon/B0/B1/kalibrasyon (val) [faz toplamı],,262,261,1,0,12.44427778,,,,,,,,,,,,,faz toplamı
+K4 tur 1 (val) [faz toplamı],,194,194,0,0,5.507916667,,,,,,,,,,,,,faz toplamı
+K4 tur 2 (val) [faz toplamı],,109,107,2,0,2.600583333,,,,,,,,,,,,,faz toplamı
+K4 tur 3 (val) [faz toplamı],,62,62,0,0,2.209972222,,,,,,,,,,,,,faz toplamı
+K4 tur 4 (val) [faz toplamı],,145,145,0,0,3.972055556,,,,,,,,,,,,,faz toplamı
+B2 TPE araması (val) [faz toplamı],,688,688,0,0,21.53994444,,,,,,,,,,,,,faz toplamı
+"K5 final (test, bir kez) [faz toplamı]",,836,836,0,0,28.38316667,,,,,,,,,,,,,faz toplamı
+TOPLAM,(hepsi),2296,2293,3,0,76.65791667,2026-10-18T18:45:03,2026-10-27T11:55:26,,,,,,,,,,,yukarıdaki satırların toplamı

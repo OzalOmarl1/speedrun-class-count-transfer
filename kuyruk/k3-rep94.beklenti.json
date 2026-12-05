@@ -1,0 +1,72 @@
+{
+  "_aciklama": "ÖN-KAYIT (2026-10-14, rakip-kurucu, hafif mod): K3-PLAN §1 taslağı BİREBİR (eşik değerleri aynı; yalnız her kurala `kaynak` ve aşamalara `aciklama` eklendi). Koşumdan ÖNCE yazıldı, sonra DEĞİŞTİRİLMEZ; derle kararından bağımsız (legacy airbench94 derlemesiz). Kuyrukta aşama-1 satırı yok (duman = k3-derle/k3-b0); aşama 3 kapısını kuyruk koşmaz (son aşama) → şef: beklenti_kontrol --asama 3 + replikasyon_kapisi (YEŞİL bant 94.01 ± 0.26 pt = 2×std; SARI ±0.52).",
+  "metrik": "test_acc",
+  "yon": "max",
+  "asama": {
+    "1": {
+      "aciklama": "duman (bu kuyrukta satır yok; taslakta olduğu gibi korunur)",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu olmalı (NaN/Inf = ıraksama/hata)"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.0,
+          "ust": 1.0,
+          "kaynak": "metrik tanımı"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 1,
+          "kaynak": "mekanik: aşamadaki satır sayısı kadar başarılı koşum"
+        }
+      ]
+    },
+    "2": {
+      "aciklama": "ÖN-UÇUŞ seed 900, 901 — TAM protokol (9.9 epoch, TTA 2; kısaltma YOK); bant n=2 gürültüsü için SARI",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu olmalı (NaN/Inf = ıraksama/hata)"
+        },
+        {
+          "tur": "farkli_seedler_farkli",
+          "kaynak": "R5: seed bağlı (rakip_kos tohumlar) → farklı seed farklı sonuç; aynıysa seed bağlanmamış"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "rep94_c10",
+          "alt": 0.9349,
+          "ust": 0.9453,
+          "kaynak": "Jordan 2024 Tablo 4: 94.01±0.128 (n=1e4); 2 seed için SARI bandı (±0.52 pt ≈ 4σ) — kısaltma YOK, gevşetme yalnız n=2 gürültüsü için"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 1,
+          "ust": 600,
+          "kaynak": "mekanik: CUDA-event süresi pozitif ve bekçi sınırı içinde (A100 3.83 s; RTX 4050 Laptop tahmini 30–90 s, K3-PLAN §5); üst sınır asılma/termal askı bekçisi, bilimsel kapı değil"
+        }
+      ]
+    },
+    "3": {
+      "aciklama": "TAM seed 0–24 (25 seed); bilimsel karar replikasyon_kapisi.py (--lit 0.9401 --tolerans 0.0026)",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu olmalı (NaN/Inf = ıraksama/hata)"
+        },
+        {
+          "tur": "farkli_seedler_farkli",
+          "kaynak": "R5: seed bağlı (rakip_kos tohumlar) → farklı seed farklı sonuç; aynıysa seed bağlanmamış"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 25,
+          "kaynak": "K3-PLAN §1: tam koşum 25 seed (Tablo 4 karşılaştırması)"
+        }
+      ]
+    }
+  }
+}

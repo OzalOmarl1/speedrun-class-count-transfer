@@ -1,0 +1,336 @@
+{
+  "_aciklama": "ÖN-KAYIT (2026-10-25, deney-yürütücü, K4 tur 4 = H11 DUMAN; koşumdan ÖNCE, sonra DEĞİŞTİRİLMEZ). Tek aşama → kuyruk kapı koşmaz; şef: beklenti_kontrol --kuyruk k4-tur4-duman --asama 1 + `k4_kuyruk_uret.py tur4 --kuru` (duman sonucunu okur). Satırlar iki süre sınıfında (A@½T G=26.21; diğerleri T_94) → ikincil_aralik varyant süzmediği için süre G ±%5 denetimi `tur4` duman okumasında HER koşum için yapılır (dışı → DUR + kalibrasyon). IRAKSAMA (rc=95 NaN/alt sınır ya da val < 0.02) → o ADAY tamamen düşer (kart S0; `tur4` düşeni dışarıda bırakır); başka her sorun → DUR + teşhis. A@½T: E 1.93 < whiten_bias_epochs 3, 169 adım < min_adim 261 → Ş6 muafiyeti (doldurucu reddetmedi; kural aynı biçim, alt_sinir bu satırda devreye girmez).",
+  "metrik": "val_acc",
+  "yon": "max",
+  "_R": {
+    "tanim": "R = Ψ_K ∘ Φ_T (H11 §1; Ş1–Ş6) — scripts/r_hyp_uret.py::r_hyp(cifar100, aday, T=G) (hyp ELLE yazılmadı)",
+    "K": 100,
+    "aday": {
+      "C": {
+        "psi": {
+          "m_literal": 10.0,
+          "m": 10.0,
+          "koruma_bagladi": false,
+          "m_tavan": 40.0,
+          "m_etkin_carpan": 10.0,
+          "m_etkin_literal": 10.0,
+          "head_lr_mutlak": 115.0,
+          "lr": 11.5,
+          "batch_size": 1024,
+          "genislik_ham": 1.0,
+          "genislik_izgara": 1.0,
+          "genislik_kirpildi": false,
+          "label_smoothing": 0.2,
+          "tta_level": 2,
+          "cutout": 0,
+          "norm": "kaynak"
+        },
+        "sabitler": {
+          "a_m": 1.0,
+          "m_kararli": 40.0,
+          "koruma": "Ş1 etkin: m·lr/11.5 ≤ m_kararli",
+          "a_lr": 0.3010299956639812,
+          "a_w": 0.3010299956639812,
+          "K_b": 31.622776601683793,
+          "izgara_w": [
+            0.75,
+            1.0,
+            1.5,
+            2.0
+          ],
+          "lr_src": 11.5,
+          "B_src": 1024
+        },
+        "uygunluk": {
+          "istenen": {
+            "genislik_carpani": 1.0,
+            "batch_size": 1024
+          },
+          "etkin": {
+            "genislik_carpani": 1.0,
+            "batch_size": 1024
+          },
+          "geri_cekilme": null
+        },
+        "kaynak_sha256": {
+          "kalibrasyon": "8671756ecceed6895b87e6494a7d11ddc6a945f058c23647c1012d095384b56d",
+          "hucre_uygunluk": "0b82e28a7f1915b802b1bf2992a81151184caaa90ee652e7218ebfae46d52e0c",
+          "varyant": "ceb3ce53917a0ee15212ef53dc9c798c425460b4dcfdacab6aa15c8347d97fda"
+        },
+        "hucre": {
+          "g05": {
+            "G": 26.21,
+            "epoch": 4.825971301343333,
+            "adim": 208,
+            "beklenen_sure_sn": 26.269,
+            "min_adim": 129,
+            "kart_elle_epoch": 4.826
+          },
+          "g1": {
+            "G": 52.42,
+            "epoch": 9.834029888609718,
+            "adim": 423,
+            "beklenen_sure_sn": 52.437,
+            "min_adim": 129,
+            "kart_elle_epoch": 9.834
+          },
+          "g2": {
+            "G": 104.84,
+            "epoch": 19.85014706314249,
+            "adim": 854,
+            "beklenen_sure_sn": 104.894,
+            "min_adim": 129,
+            "kart_elle_epoch": 19.8501
+          }
+        }
+      },
+      "B": {
+        "psi": {
+          "m_literal": 10.0,
+          "m": 10.0,
+          "koruma_bagladi": false,
+          "m_tavan": 20.0,
+          "m_etkin_carpan": 20.0,
+          "m_etkin_literal": 20.0,
+          "head_lr_mutlak": 230.0,
+          "lr": 23.0,
+          "batch_size": 512,
+          "genislik_ham": 1.0,
+          "genislik_izgara": 1.0,
+          "genislik_kirpildi": false,
+          "label_smoothing": 0.2,
+          "tta_level": 2,
+          "cutout": 0,
+          "norm": "kaynak"
+        },
+        "sabitler": {
+          "a_m": 1.0,
+          "m_kararli": 40.0,
+          "koruma": "Ş1 etkin: m·lr/11.5 ≤ m_kararli",
+          "a_lr": 0.3010299956639812,
+          "a_w": 0.3010299956639812,
+          "K_b": 31.622776601683793,
+          "izgara_w": [
+            0.75,
+            1.0,
+            1.5,
+            2.0
+          ],
+          "lr_src": 11.5,
+          "B_src": 1024
+        },
+        "uygunluk": {
+          "istenen": {
+            "genislik_carpani": 1.0,
+            "batch_size": 512
+          },
+          "etkin": {
+            "genislik_carpani": 1.0,
+            "batch_size": 512
+          },
+          "geri_cekilme": null
+        },
+        "kaynak_sha256": {
+          "kalibrasyon": "8671756ecceed6895b87e6494a7d11ddc6a945f058c23647c1012d095384b56d",
+          "hucre_uygunluk": "0b82e28a7f1915b802b1bf2992a81151184caaa90ee652e7218ebfae46d52e0c",
+          "varyant": "ceb3ce53917a0ee15212ef53dc9c798c425460b4dcfdacab6aa15c8347d97fda"
+        },
+        "hucre": {
+          "g05": {
+            "G": 26.21,
+            "epoch": 5.208147666289081,
+            "adim": 454,
+            "beklenen_sure_sn": 26.26,
+            "min_adim": 261,
+            "kart_elle_epoch": 5.2082
+          },
+          "g1": {
+            "G": 52.42,
+            "epoch": 10.612802401109024,
+            "adim": 924,
+            "beklenen_sure_sn": 52.458,
+            "min_adim": 261,
+            "kart_elle_epoch": 10.6128
+          },
+          "g2": {
+            "G": 104.84,
+            "epoch": 21.422111870748914,
+            "adim": 1864,
+            "beklenen_sure_sn": 104.855,
+            "min_adim": 261,
+            "kart_elle_epoch": 21.4221
+          }
+        }
+      },
+      "A": {
+        "psi": {
+          "m_literal": 10.0,
+          "m": 10.0,
+          "koruma_bagladi": false,
+          "m_tavan": 20.0,
+          "m_etkin_carpan": 20.0,
+          "m_etkin_literal": 20.0,
+          "head_lr_mutlak": 230.0,
+          "lr": 23.0,
+          "batch_size": 512,
+          "genislik_ham": 2.0,
+          "genislik_izgara": 2.0,
+          "genislik_kirpildi": false,
+          "label_smoothing": 0.2,
+          "tta_level": 2,
+          "cutout": 0,
+          "norm": "kaynak"
+        },
+        "sabitler": {
+          "a_m": 1.0,
+          "m_kararli": 40.0,
+          "koruma": "Ş1 etkin: m·lr/11.5 ≤ m_kararli",
+          "a_lr": 0.3010299956639812,
+          "a_w": 0.3010299956639812,
+          "K_b": 31.622776601683793,
+          "izgara_w": [
+            0.75,
+            1.0,
+            1.5,
+            2.0
+          ],
+          "lr_src": 11.5,
+          "B_src": 1024
+        },
+        "uygunluk": {
+          "istenen": {
+            "genislik_carpani": 2.0,
+            "batch_size": 512
+          },
+          "etkin": {
+            "genislik_carpani": 2.0,
+            "batch_size": 512
+          },
+          "geri_cekilme": null
+        },
+        "kaynak_sha256": {
+          "kalibrasyon": "8671756ecceed6895b87e6494a7d11ddc6a945f058c23647c1012d095384b56d",
+          "hucre_uygunluk": "0b82e28a7f1915b802b1bf2992a81151184caaa90ee652e7218ebfae46d52e0c",
+          "varyant": "ceb3ce53917a0ee15212ef53dc9c798c425460b4dcfdacab6aa15c8347d97fda"
+        },
+        "hucre": {
+          "g05": {
+            "G": 26.21,
+            "epoch": 1.934274717682951,
+            "adim": 169,
+            "beklenen_sure_sn": 26.312,
+            "min_adim": null,
+            "kart_elle_epoch": 1.9343
+          },
+          "g1": {
+            "G": 52.42,
+            "epoch": 4.060482348566899,
+            "adim": 354,
+            "beklenen_sure_sn": 52.525,
+            "min_adim": 261,
+            "kart_elle_epoch": 4.0605
+          },
+          "g2": {
+            "G": 104.84,
+            "epoch": 8.312897610334797,
+            "adim": 724,
+            "beklenen_sure_sn": 104.95,
+            "min_adim": 261,
+            "kart_elle_epoch": 8.3129
+          }
+        }
+      }
+    }
+  },
+  "_sure_denetimi": {
+    "kural": "HER koşum egitim_sure_sn ∈ G·[0.95, 1.05] (H11 kartı; sure_gecerli=1 olanlar) — `tur4-sure`; medyan da raporlanır",
+    "komut": "\"$PY\" scripts/k4_kuyruk_uret.py tur4-sure [--kuyruk k4-tur4]",
+    "kalibrasyon": "sonuclar/kalibrasyon/butce_kalibrasyon.json (sha 8671756e…; KAL2) + gömülü uygunluk (hucre_uygunluk.json 0b82e28a…)",
+    "varyant": {
+      "H11_A_g05": {
+        "beklenen_sn": 26.21,
+        "kalibrasyon_ongorusu_sn": 26.312,
+        "adim": 169,
+        "alt": 24.899,
+        "ust": 27.521,
+        "seviye": "KARAR ERTELENİR (H11 kartı: her koşum G ±%5; dışındaysa yeniden kalibrasyon)"
+      },
+      "H11_A_g1": {
+        "beklenen_sn": 52.42,
+        "kalibrasyon_ongorusu_sn": 52.525,
+        "adim": 354,
+        "alt": 49.799,
+        "ust": 55.041,
+        "seviye": "KARAR ERTELENİR (H11 kartı: her koşum G ±%5; dışındaysa yeniden kalibrasyon)"
+      },
+      "H11_B_g1": {
+        "beklenen_sn": 52.42,
+        "kalibrasyon_ongorusu_sn": 52.458,
+        "adim": 924,
+        "alt": 49.799,
+        "ust": 55.041,
+        "seviye": "KARAR ERTELENİR (H11 kartı: her koşum G ±%5; dışındaysa yeniden kalibrasyon)"
+      },
+      "H11_C_g1": {
+        "beklenen_sn": 52.42,
+        "kalibrasyon_ongorusu_sn": 52.437,
+        "adim": 423,
+        "alt": 49.799,
+        "ust": 55.041,
+        "seviye": "KARAR ERTELENİR (H11 kartı: her koşum G ±%5; dışındaysa yeniden kalibrasyon)"
+      }
+    }
+  },
+  "asama": {
+    "1": {
+      "aciklama": "DUMAN s900 (N_dev dışı): H11_A_g05 (en kısa: E 1.93, doldurucu/min_adim), H11_A_g1 (w2×b512), H11_B_g1 (lr 23 × b512 × m10: etkileşim (i)/(ii), ıraksama), H11_C_g1 (ebeveyn yolu + doldurucu)",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu olmalı (NaN/Inf = ıraksama/hata; H05 m=10 nan_kes)"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.05,
+          "ust": 1.0,
+          "kaynak": "mekanik alt sınır: CIFAR-100 şans 1/100 = 0.01 + pay (K3-PLAN §2; k3-b0.beklenti ile aynı)"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.0,
+          "ust": 0.816,
+          "kaynak": "TAVAN (neredeyse kesin hata, K3-PLAN §2): kısa bütçede val_acc ≥ 0.816 görülmemiş — WRN-28-10 200 ep CIFAR-100 81.2–81.6%; airbench96 AYARSIZ 79.27% (Jordan 2024 Tablo 5) → İHLAL = sızıntı / val–train karışması / yanlış metrik"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.0,
+          "ust": 0.793,
+          "kaynak": "İNCELE (ON-KAYIT-TASLAK §7: ön-uçuş otomatik kapısı 'tavan 0.793 → İNCELE'; H03/H05/H09 kartları 'herhangi bir seviyede val_acc ≥ 0.793 → İNCELE'): airbench96 AYARSIZ CIFAR-100 79.27% (Jordan 2024 Tablo 5, 40 ep, daha geniş/derin) — 9.9–29.7 epoch w1 bunu geçmemeli; geçerse kuyruk durur, sızıntı/split/metrik soruşturması"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "val_acc",
+          "alt": 0.0,
+          "ust": 0.793,
+          "kaynak": "H11 kartı 'görülmemiş': herhangi bir koşumda val ≥ 0.793 (global İNCELE; airbench96 AYARSIZ CIFAR-100 79.27%, Jordan 2024 Tablo 5) → DURDURUCU, beklenti-ihlali.md 5 hipotezli denetim + H05_hl10 s900 tekrarı. Kural HER koşuma uygulanır (ort. değil)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 1,
+          "ust": 600,
+          "kaynak": "mekanik: CUDA-event süresi pozitif ve asılma bekçisi içinde (en uzun satır H03 3× ≈ 156.5 s beklenir)"
+        },
+        {
+          "tur": "kollar_farkli",
+          "kaynak": "P (M8): kart değişikliği devreye girmiş mi — aynı seed'de ebeveynle/kardeş kolla bit-bit aynı val_acc = değişiklik uygulanmamış (plasebo kol; ör. H05 varyant yolu ya da hyp-json yutulmuş)"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 4,
+          "kaynak": "mekanik: aşamadaki satır sayısı kadar başarılı koşum"
+        }
+      ]
+    }
+  }
+}

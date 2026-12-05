@@ -1,0 +1,367 @@
+{
+  "_aciklama": "ÖN-KAYIT (2026-10-19, deney-yürütücü, K4 tur 2; koşumdan ÖNCE, sonra DEĞİŞTİRİLMEZ). Kaynak: TUR2-PLAN.md §2, kartlar H05b/H08/H02. Duman ayrı kuyrukta (k4-tur2-duman). Düşen seviyeler: H05b_hl80. Karşı kollar (B0_ab94, H05_hl10) YENİDEN KOŞULMAZ — tavanlar tur 1 değerlerine göre mutlak aralık; yalnız s900 sürüklenme tekrarı (ayrı ad *_surukleme). Yön kuralı YOK (üç kart iki yönlü). kollar_farkli ile çakışan (ebeveynle aynı olması beklenen) kontrol satırı YOK; sürüklenme satırları ebeveynin kendisidir, kart kollarıyla aynı seed'de FARKLI olmaları beklenir (plasebo yakalayıcı). Son aşama (a3) kapısını kuyruk koşmaz → şef: beklenti_kontrol --asama 3 + sure-denetle + h05b-sec/h08-sec/h02-sec. a3'te H05b/H08 ıraksaması (rc=95) beklenen olası sonuçtur (seviye düşer; kart), kapı raporundaki rc≠0 satırı o durumda bulgu kaydıdır. | v2: k4-tur2 aşama 2'de H05b_hl80 s900/s901 rc=95 (adım 129'da val_acc 0.011 — ıraksama/çöküş); kart kuralı: ıraksayan seviye tamamen düşer → m=80 çıkarıldı (--dus H05b_hl80); m_max_test = 40 (kararlı sınanan en büyük m, ön-uçuş sonrası).",
+  "metrik": "val_acc",
+  "yon": "max",
+  "_sure_denetimi": {
+    "kural": "varyant başına MEDYAN egitim_sure_sn (yalnız sure_gecerli=1) ∈ beklenen·[0.95, 1.05] (butce_doldurucu.gecerlilik)",
+    "komut": "\"$PY\" scripts/k4_kuyruk_uret.py sure-denetle --kuyruk <ad> [--asama k]",
+    "kalibrasyon": "sonuclar/kalibrasyon/butce_kalibrasyon.json (KAL2; bağıl RMS %0.57)",
+    "h09_hesapla": {
+      "epoch": 10.612802401109024,
+      "adim_toplam": 924,
+      "beklenen_sure_sn": 52.45824942371797,
+      "kart_elle_epoch": 10.6128
+    },
+    "varyant": {
+      "B0_ab94": {
+        "beklenen_sn": 52.42,
+        "kalibrasyon_ongorusu_sn": 52.802,
+        "adim": 426,
+        "alt": 49.799,
+        "ust": 55.041,
+        "seviye": "UYARI (ebeveyn tanım gereği T_94)"
+      },
+      "H05_hl10": {
+        "beklenen_sn": 52.42,
+        "kalibrasyon_ongorusu_sn": 52.802,
+        "adim": 426,
+        "alt": 49.799,
+        "ust": 55.041,
+        "seviye": "UYARI (H05 kartı: süre değişmemeli)"
+      },
+      "H05b_hl20": {
+        "beklenen_sn": 52.42,
+        "kalibrasyon_ongorusu_sn": 52.802,
+        "adim": 426,
+        "alt": 49.799,
+        "ust": 55.041,
+        "seviye": "UYARI (H05b kartı: süre değişmemeli, ±%5)"
+      },
+      "H05b_hl40": {
+        "beklenen_sn": 52.42,
+        "kalibrasyon_ongorusu_sn": 52.802,
+        "adim": 426,
+        "alt": 49.799,
+        "ust": 55.041,
+        "seviye": "UYARI (H05b kartı: süre değişmemeli, ±%5)"
+      },
+      "H05b_hl80": {
+        "beklenen_sn": 52.42,
+        "kalibrasyon_ongorusu_sn": 52.802,
+        "adim": 426,
+        "alt": 49.799,
+        "ust": 55.041,
+        "seviye": "UYARI (H05b kartı: süre değişmemeli, ±%5)"
+      },
+      "H08_lr0p5x": {
+        "beklenen_sn": 52.42,
+        "kalibrasyon_ongorusu_sn": 52.802,
+        "adim": 426,
+        "alt": 49.799,
+        "ust": 55.041,
+        "seviye": "UYARI (H08/H02 kartı: egitim_sure_sn değişmemeli)"
+      },
+      "H08_lr0p71x": {
+        "beklenen_sn": 52.42,
+        "kalibrasyon_ongorusu_sn": 52.802,
+        "adim": 426,
+        "alt": 49.799,
+        "ust": 55.041,
+        "seviye": "UYARI (H08/H02 kartı: egitim_sure_sn değişmemeli)"
+      },
+      "H08_lr1p41x": {
+        "beklenen_sn": 52.42,
+        "kalibrasyon_ongorusu_sn": 52.802,
+        "adim": 426,
+        "alt": 49.799,
+        "ust": 55.041,
+        "seviye": "UYARI (H08/H02 kartı: egitim_sure_sn değişmemeli)"
+      },
+      "H08_lr2x": {
+        "beklenen_sn": 52.42,
+        "kalibrasyon_ongorusu_sn": 52.802,
+        "adim": 426,
+        "alt": 49.799,
+        "ust": 55.041,
+        "seviye": "UYARI (H08/H02 kartı: egitim_sure_sn değişmemeli)"
+      },
+      "H02_ls0p00": {
+        "beklenen_sn": 52.42,
+        "kalibrasyon_ongorusu_sn": 52.802,
+        "adim": 426,
+        "alt": 49.799,
+        "ust": 55.041,
+        "seviye": "UYARI (H08/H02 kartı: egitim_sure_sn değişmemeli)"
+      },
+      "H02_ls0p05": {
+        "beklenen_sn": 52.42,
+        "kalibrasyon_ongorusu_sn": 52.802,
+        "adim": 426,
+        "alt": 49.799,
+        "ust": 55.041,
+        "seviye": "UYARI (H08/H02 kartı: egitim_sure_sn değişmemeli)"
+      },
+      "H02_ls0p10": {
+        "beklenen_sn": 52.42,
+        "kalibrasyon_ongorusu_sn": 52.802,
+        "adim": 426,
+        "alt": 49.799,
+        "ust": 55.041,
+        "seviye": "UYARI (H08/H02 kartı: egitim_sure_sn değişmemeli)"
+      },
+      "H02_ls0p30": {
+        "beklenen_sn": 52.42,
+        "kalibrasyon_ongorusu_sn": 52.802,
+        "adim": 426,
+        "alt": 49.799,
+        "ust": 55.041,
+        "seviye": "UYARI (H08/H02 kartı: egitim_sure_sn değişmemeli)"
+      },
+      "H02_ls0p50": {
+        "beklenen_sn": 52.42,
+        "kalibrasyon_ongorusu_sn": 52.802,
+        "adim": 426,
+        "alt": 49.799,
+        "ust": 55.041,
+        "seviye": "UYARI (H08/H02 kartı: egitim_sure_sn değişmemeli)"
+      },
+      "H02_ls0p714": {
+        "beklenen_sn": 52.42,
+        "kalibrasyon_ongorusu_sn": 52.802,
+        "adim": 426,
+        "alt": 49.799,
+        "ust": 55.041,
+        "seviye": "UYARI (H08/H02 kartı: egitim_sure_sn değişmemeli)"
+      }
+    }
+  },
+  "asama": {
+    "2": {
+      "aciklama": "ÖN-UÇUŞ (900/901; N_dev dışı): H05b_hl40, H08_lr2x, H02_ls0p714 + SÜRÜKLENME s900: B0_ab94_surukleme, H05_hl10_surukleme",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu olmalı (NaN/Inf = ıraksama/hata; H05 m=10 nan_kes)"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.05,
+          "ust": 1.0,
+          "kaynak": "mekanik alt sınır: CIFAR-100 şans 1/100 = 0.01 + pay (K3-PLAN §2; k3-b0.beklenti ile aynı)"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.0,
+          "ust": 0.816,
+          "kaynak": "TAVAN (neredeyse kesin hata, K3-PLAN §2): kısa bütçede val_acc ≥ 0.816 görülmemiş — WRN-28-10 200 ep CIFAR-100 81.2–81.6%; airbench96 AYARSIZ 79.27% (Jordan 2024 Tablo 5) → İHLAL = sızıntı / val–train karışması / yanlış metrik"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.0,
+          "ust": 0.793,
+          "kaynak": "İNCELE (ON-KAYIT-TASLAK §7: ön-uçuş otomatik kapısı 'tavan 0.793 → İNCELE'; H03/H05/H09 kartları 'herhangi bir seviyede val_acc ≥ 0.793 → İNCELE'): airbench96 AYARSIZ CIFAR-100 79.27% (Jordan 2024 Tablo 5, 40 ep, daha geniş/derin) — 9.9–29.7 epoch w1 bunu geçmemeli; geçerse kuyruk durur, sızıntı/split/metrik soruşturması"
+        },
+        {
+          "tur": "farkli_seedler_farkli",
+          "kaynak": "R5: seed bağlı (rakip_kos tohumlar) → farklı seed farklı sonuç; aynıysa seed bağlanmamış"
+        },
+        {
+          "tur": "kollar_farkli",
+          "kaynak": "P (M8): kart değişikliği devreye girmiş mi — aynı seed'de ebeveynle/kardeş kolla bit-bit aynı val_acc = değişiklik uygulanmamış (plasebo kol; ör. H05 varyant yolu ya da hyp-json yutulmuş)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 49.799,
+          "ust": 55.041,
+          "kaynak": "H05b/H08/H02 kartları: egitim_sure_sn değişmemeli (yalnız head lr / lr / ε); TUR2-PLAN §2 süre bandı T_94 ±%5 HER koşum (butce_doldurucu.TOLERANS; T_94 = 52.42 s K3 medyanı); termal askı da durdurur"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "val_acc",
+          "alt": 0.0,
+          "ust": 0.74,
+          "kaynak": "H05b kartı 'görülmemiş': herhangi bir koşumda val_acc ≥ 0.740 (= 69.52 + 2.47 + 2.0; ≈ KAL2 w1.5 e9.9'un 2× sürede ulaştığı 73.72) → İNCELE, DURDURUCU (ölçülmüş eğriden türetilmiş). Kural aşamadaki HER koşuma uygulanır: H08/H02 için 0.740 kendi tavanlarının (B0 + 2.0 / + 1.2 pp) çok üstünde → onlar için ek kısıt değil"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "H05b_hl40",
+          "alt": 0.0,
+          "ust": 0.7393,
+          "kaynak": "H05b kartı 'görülmemiş': D̄ ≥ +2.0 pp vs H05_hl10 (tur 1 ön-uçuş s900/901 = 0.721/0.7176, ort 0.7193; karşı kol yeniden koşulmaz) → İNCELE, DURDURUCU — eşik ölçülmüş H05 eğrisinden türetildi (10→80 son eğim 0.43 pp/katlanma × 3 × 1.5 = 1.94 ≈ 2.0); tetiklenirse beklenti-ihlali.md 5 hipotezli denetim"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "H08_lr2x",
+          "alt": 0.0,
+          "ust": 0.714,
+          "kaynak": "H08 kartı 'görülmemiş': Δ ≥ +2.0 pp vs B0_ab94 (tur 1 ön-uçuş s900/901 = 0.692/0.696, ort 0.694; karşı kol yeniden koşulmaz) → İNCELE (kart eşiği DEĞİŞMEZ; kütüphane A1 × 2)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "H02_ls0p714",
+          "alt": 0.0,
+          "ust": 0.706,
+          "kaynak": "H02 kartı 'görülmemiş': Δ ≥ +1.2 pp vs B0_ab94 (tur 1 ön-uçuş s900/901 = 0.692/0.696, ort 0.694; karşı kol yeniden koşulmaz) → İNCELE (Müller 2019 +0.6 × 2)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "B0_ab94_surukleme",
+          "alt": 0.677,
+          "ust": 0.707,
+          "kaynak": "SÜRÜKLENME (TUR2-PLAN §2 a2'; H05b kartı bütçe satırı, H08 kartı tur 2 notu 5): B0_ab94 s900 tekrarı |acc − 0.692| ≤ 0.006 (≈2σ_run; tur 1 karşı kolları ile eşleştirme geçerli mi). Aşılırsa DUR + şef teşhisi. NOT: aynı-seed GPU tekrarları k4-tur1→v2'de B0 0.6920→0.6872, H05_hl10 0.7210→0.7156 verdi (nondeterminizm ≈0.5 pp) → yanlış alarm riski var | ŞEF REVİZYONU (k4-tur2 ile aynı, koşum öncesi): ±0.006 → ±0.015 (aynı seed GPU tekrarı tur 1'de 0.5 pp; ±1.5 pp ≈ 3σ)."
+        },
+        {
+          "tur": "aralik",
+          "varyant": "H05_hl10_surukleme",
+          "alt": 0.706,
+          "ust": 0.736,
+          "kaynak": "SÜRÜKLENME (TUR2-PLAN §2 a2'; H05b kartı bütçe satırı, H08 kartı tur 2 notu 5): H05_hl10 s900 tekrarı |acc − 0.721| ≤ 0.006 (≈2σ_run; tur 1 karşı kolları ile eşleştirme geçerli mi). Aşılırsa DUR + şef teşhisi. NOT: aynı-seed GPU tekrarları k4-tur1→v2'de B0 0.6920→0.6872, H05_hl10 0.7210→0.7156 verdi (nondeterminizm ≈0.5 pp) → yanlış alarm riski var | ŞEF REVİZYONU (k4-tur2 ile aynı, koşum öncesi): ±0.006 → ±0.015 (aynı seed GPU tekrarı tur 1'de 0.5 pp; ±1.5 pp ≈ 3σ)."
+        },
+        {
+          "tur": "min_kosum",
+          "n": 8,
+          "kaynak": "mekanik: aşamadaki satır sayısı kadar başarılı koşum"
+        }
+      ]
+    },
+    "3": {
+      "aciklama": "TARAMA (60 satır, seed 100–104; N_dev'e girer), seed-öncelikli serpiştirme. Kapı kuyrukta koşmaz",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu olmalı (NaN/Inf = ıraksama/hata; H05 m=10 nan_kes)"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.05,
+          "ust": 1.0,
+          "kaynak": "mekanik alt sınır: CIFAR-100 şans 1/100 = 0.01 + pay (K3-PLAN §2; k3-b0.beklenti ile aynı)"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.0,
+          "ust": 0.816,
+          "kaynak": "TAVAN (neredeyse kesin hata, K3-PLAN §2): kısa bütçede val_acc ≥ 0.816 görülmemiş — WRN-28-10 200 ep CIFAR-100 81.2–81.6%; airbench96 AYARSIZ 79.27% (Jordan 2024 Tablo 5) → İHLAL = sızıntı / val–train karışması / yanlış metrik"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.0,
+          "ust": 0.793,
+          "kaynak": "İNCELE (ON-KAYIT-TASLAK §7: ön-uçuş otomatik kapısı 'tavan 0.793 → İNCELE'; H03/H05/H09 kartları 'herhangi bir seviyede val_acc ≥ 0.793 → İNCELE'): airbench96 AYARSIZ CIFAR-100 79.27% (Jordan 2024 Tablo 5, 40 ep, daha geniş/derin) — 9.9–29.7 epoch w1 bunu geçmemeli; geçerse kuyruk durur, sızıntı/split/metrik soruşturması"
+        },
+        {
+          "tur": "farkli_seedler_farkli",
+          "kaynak": "R5: seed bağlı (rakip_kos tohumlar) → farklı seed farklı sonuç; aynıysa seed bağlanmamış"
+        },
+        {
+          "tur": "kollar_farkli",
+          "kaynak": "P (M8): kart değişikliği devreye girmiş mi — aynı seed'de ebeveynle/kardeş kolla bit-bit aynı val_acc = değişiklik uygulanmamış (plasebo kol; ör. H05 varyant yolu ya da hyp-json yutulmuş)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 49.799,
+          "ust": 55.041,
+          "kaynak": "H05b/H08/H02 kartları: egitim_sure_sn değişmemeli (yalnız head lr / lr / ε); TUR2-PLAN §2 süre bandı T_94 ±%5 HER koşum (butce_doldurucu.TOLERANS; T_94 = 52.42 s K3 medyanı); termal askı da durdurur"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "val_acc",
+          "alt": 0.0,
+          "ust": 0.74,
+          "kaynak": "H05b kartı 'görülmemiş': herhangi bir koşumda val_acc ≥ 0.740 (= 69.52 + 2.47 + 2.0; ≈ KAL2 w1.5 e9.9'un 2× sürede ulaştığı 73.72) → İNCELE, DURDURUCU (ölçülmüş eğriden türetilmiş). Kural aşamadaki HER koşuma uygulanır: H08/H02 için 0.740 kendi tavanlarının (B0 + 2.0 / + 1.2 pp) çok üstünde → onlar için ek kısıt değil"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "H05b_hl20",
+          "alt": 0.0,
+          "ust": 0.7398,
+          "kaynak": "H05b kartı 'görülmemiş': D̄ ≥ +2.0 pp vs H05_hl10 (tur 1 tarama 100–104 ort 0.7198 (k4-tur1-v2)) → İNCELE, DURDURUCU — eşik ölçülmüş H05 eğrisinden türetildi (10→80 son eğim 0.43 pp/katlanma × 3 × 1.5 = 1.94 ≈ 2.0); tetiklenirse beklenti-ihlali.md 5 hipotezli denetim"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "H05b_hl40",
+          "alt": 0.0,
+          "ust": 0.7398,
+          "kaynak": "H05b kartı 'görülmemiş': D̄ ≥ +2.0 pp vs H05_hl10 (tur 1 tarama 100–104 ort 0.7198 (k4-tur1-v2)) → İNCELE, DURDURUCU — eşik ölçülmüş H05 eğrisinden türetildi (10→80 son eğim 0.43 pp/katlanma × 3 × 1.5 = 1.94 ≈ 2.0); tetiklenirse beklenti-ihlali.md 5 hipotezli denetim"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "H08_lr0p5x",
+          "alt": 0.0,
+          "ust": 0.7166,
+          "kaynak": "H08 kartı 'görülmemiş': Δ ≥ +2.0 pp vs B0_ab94 (tur 1 tarama 100–104 ort 0.69664 (k4-tur1-v2)) → İNCELE (kart eşiği DEĞİŞMEZ; kütüphane A1 × 2)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "H08_lr0p71x",
+          "alt": 0.0,
+          "ust": 0.7166,
+          "kaynak": "H08 kartı 'görülmemiş': Δ ≥ +2.0 pp vs B0_ab94 (tur 1 tarama 100–104 ort 0.69664 (k4-tur1-v2)) → İNCELE (kart eşiği DEĞİŞMEZ; kütüphane A1 × 2)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "H08_lr1p41x",
+          "alt": 0.0,
+          "ust": 0.7166,
+          "kaynak": "H08 kartı 'görülmemiş': Δ ≥ +2.0 pp vs B0_ab94 (tur 1 tarama 100–104 ort 0.69664 (k4-tur1-v2)) → İNCELE (kart eşiği DEĞİŞMEZ; kütüphane A1 × 2)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "H08_lr2x",
+          "alt": 0.0,
+          "ust": 0.7166,
+          "kaynak": "H08 kartı 'görülmemiş': Δ ≥ +2.0 pp vs B0_ab94 (tur 1 tarama 100–104 ort 0.69664 (k4-tur1-v2)) → İNCELE (kart eşiği DEĞİŞMEZ; kütüphane A1 × 2)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "H02_ls0p00",
+          "alt": 0.0,
+          "ust": 0.7086,
+          "kaynak": "H02 kartı 'görülmemiş': Δ ≥ +1.2 pp vs B0_ab94 (tur 1 tarama 100–104 ort 0.69664 (k4-tur1-v2)) → İNCELE (Müller 2019 +0.6 × 2)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "H02_ls0p05",
+          "alt": 0.0,
+          "ust": 0.7086,
+          "kaynak": "H02 kartı 'görülmemiş': Δ ≥ +1.2 pp vs B0_ab94 (tur 1 tarama 100–104 ort 0.69664 (k4-tur1-v2)) → İNCELE (Müller 2019 +0.6 × 2)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "H02_ls0p10",
+          "alt": 0.0,
+          "ust": 0.7086,
+          "kaynak": "H02 kartı 'görülmemiş': Δ ≥ +1.2 pp vs B0_ab94 (tur 1 tarama 100–104 ort 0.69664 (k4-tur1-v2)) → İNCELE (Müller 2019 +0.6 × 2)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "H02_ls0p30",
+          "alt": 0.0,
+          "ust": 0.7086,
+          "kaynak": "H02 kartı 'görülmemiş': Δ ≥ +1.2 pp vs B0_ab94 (tur 1 tarama 100–104 ort 0.69664 (k4-tur1-v2)) → İNCELE (Müller 2019 +0.6 × 2)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "H02_ls0p50",
+          "alt": 0.0,
+          "ust": 0.7086,
+          "kaynak": "H02 kartı 'görülmemiş': Δ ≥ +1.2 pp vs B0_ab94 (tur 1 tarama 100–104 ort 0.69664 (k4-tur1-v2)) → İNCELE (Müller 2019 +0.6 × 2)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "H02_ls0p714",
+          "alt": 0.0,
+          "ust": 0.7086,
+          "kaynak": "H02 kartı 'görülmemiş': Δ ≥ +1.2 pp vs B0_ab94 (tur 1 tarama 100–104 ort 0.69664 (k4-tur1-v2)) → İNCELE (Müller 2019 +0.6 × 2)"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 60,
+          "kaynak": "kartlar: H05b 3×5, H08 4×5, H02 6×5 (düşen seviyeler hariç)"
+        }
+      ]
+    }
+  }
+}

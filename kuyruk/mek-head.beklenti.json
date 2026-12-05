@@ -1,0 +1,291 @@
+{
+  "_aciklama": "ÖN-KAYIT (2026-10-27 13:35, deney-gelistirici; koşumdan ÖNCE). Post-hoc MEKANİZMA ölçümü kuyruğu `mek-head` (scripts/mek_head_olcum.py; öngörüler sonuclar/mekanizma/ONCEDEN.md). Bu kapı YALNIZ mekanik geçerliliği ve bilinen doğruluk yönünü sınar; P1–P3 mekanizma öngörüleri bilimsel bulgudur, kuyruğu DURDURMAZ (topla → ongoru.csv). B0_c100 / RC_c100 aralıkları aynı seed'in K4 kancasız değerlerine ±1 pp: kancanın eğitimi değiştirmediğinin kanıtı. Süre kuralı YOK (kanca zamanlanan bölgeye girer; süre deneyi değil). Aşama 3 son aşama olduğundan kuyruk kapıyı koşmaz → şef: beklenti_kontrol.py --kuyruk mek-head --asama 3.",
+  "metrik": "val_acc",
+  "yon": "max",
+  "asama": {
+    "2": {
+      "aciklama": "ön-uçuş: seed 100, BÜTÜN 7 kol (c10 B0; c100 B0/RC; tiny 9.9ep B0/RC; tiny 426-adım B0/RC)",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "MEK_B0_c10",
+          "alt": 0.925,
+          "ust": 0.955,
+          "kaynak": "replikasyon rep94 CIFAR-10 test 0.9399±0.0014 (n=27, 50k train; sonuclar/replikasyon_rep94.md); burada 45k train / 5k val split, 426 adım → ±1.5 pp pay"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "MEK_B0_c100",
+          "alt": 0.689,
+          "ust": 0.709,
+          "kaynak": "K4 tarama koşumları (aynı seed, aynı köprü/protokol, kancasız): B0_ab94 s100 = 0.6990 (20261019-130827_B0_ab94_s100); ±1 pp (aynı-seed tekrar ≈0.13 pp, ON-KAYIT §10)"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "MEK_RC_c100",
+          "alt": 0.711,
+          "ust": 0.731,
+          "kaynak": "K4 tarama koşumları (aynı seed, aynı köprü/protokol, kancasız): H05_hl10 s100 = 0.7214 (20261019-131838_H05_hl10_s100); ±1 pp"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "MEK_B0_tiny",
+          "alt": 0.4,
+          "ust": 0.49,
+          "kaynak": "K5 B0_FINAL_tiny_T94h test 0.4437±0.0034 (n=40, 9.9 ep ≈ 862 adım; sonuclar/leaderboard.csv); val split ≠ test → ±4 pp pay"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "MEK_RC_tiny",
+          "alt": 0.42,
+          "ust": 0.53,
+          "kaynak": "alt: B0 tiny aralığı (head-lr zarar vermez beklentisi ayrıca yon_vs ile); üst: tam R tiny test 0.5070 (K5; head+lr+batch) + 2 pp — head-only bileşen tam R'yi belirgin aşmamalı"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "MEK_B0_tinyES",
+          "alt": 0.33,
+          "ust": 0.45,
+          "kaynak": "türetilmiş: B0 tiny 0.4437 × (CIFAR-100 B0 ½T/T test oranı 0.6161/0.7024 = 0.877; K5 leaderboard) ≈ 0.389; ±5 pp"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "MEK_RC_tinyES",
+          "alt": 0.34,
+          "ust": 0.49,
+          "kaynak": "türetilmiş: B0_tinyES aralığı + head-lr kazancı (c100 ½T R−B0 +6.5 pp K5 tam-R üst sınırı)"
+        },
+        {
+          "tur": "kollar_farkli",
+          "kaynak": "mekanik: plasebo kol yakalayıcı"
+        },
+        {
+          "tur": "yon_vs",
+          "varyant": "MEK_RC_c100",
+          "referans": "MEK_B0_c100",
+          "beklenen": "+",
+          "en_az": 0.0,
+          "kaynak": "H05 kartı: m=10 doğrulama Δ̄ +2.41 pp (n=15, p 3.7e-13); tarama s100–102 hepsi pozitif"
+        },
+        {
+          "tur": "yon_vs",
+          "varyant": "MEK_RC_tiny",
+          "referans": "MEK_B0_tiny",
+          "beklenen": "+",
+          "en_az": 0.0,
+          "kaynak": "K5: R tiny − B0 tiny test +6.3 pp (n=40); CIFAR-100 ablasyonunda head-lr bileşeni +1.3 pp (sonuclar/ablasyon.csv) → m=20 head-only'nin yönü +"
+        },
+        {
+          "tur": "yon_vs",
+          "varyant": "MEK_RC_tinyES",
+          "referans": "MEK_B0_tinyES",
+          "beklenen": "+",
+          "en_az": 0.0,
+          "kaynak": "aynı gerekçe (kısa bütçede head-lr kazancı ½T'de daha büyük: K5 R−B0 c100 ½T +6.5 pp)"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "MEK_RC_c100",
+          "referans": "MEK_B0_c100",
+          "en_cok": 0.04,
+          "kaynak": "H05 doğrulama +2.41 pp, tek seed en büyük ≈ +2.9 pp; +4 pp üstü kanca/kol karışması şüphesi"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "MEK_RC_tiny",
+          "referans": "MEK_B0_tiny",
+          "en_cok": 0.08,
+          "kaynak": "tam R (head+lr+batch) tiny kazancı +6.3 pp (K5); head-only bunu +1.7 pp'den fazla aşmamalı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "mek_kanca_rec_hata_maks",
+          "alt": 0.0,
+          "ust": 0.05,
+          "kaynak": "mekanik: pozitif+negatif ayrışım autograd head gradyanını yeniden kurmalı (fp16 matmul hatası ~1e-3; duman 20261027-133021_MEK_duman_c10_s100: 0.0012) — kanca head'i yakalıyor kanıtı (ONCEDEN.md §2)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "mek_head_lr_orani_hata",
+          "alt": 0.0,
+          "ust": 1e-06,
+          "kaynak": "mekanik: head grubu lr / gövde lr = m (H05 varyantı V05b; plasebo-kol yakalayıcı: RC'de m gerçekten uygulanıyor)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "mek_adim_tutarli",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "mekanik: kanca adımı = köprü adımı = ceil(⌊n/B⌋·epoch)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "mek_olcum_sonlu",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "mekanik: bütün ölçümler sonlu (sıfır-başlatılmış bias'ların adım-1 oranı hariç)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "mek_olcum_sayisi",
+          "alt": 85,
+          "ust": 176,
+          "kaynak": "mekanik: adım 1 + her 5 adım + son adım → 426 adımda 87, 862 adımda 174 (sessiz ölçüm kaybı yok)"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 7,
+          "kaynak": "mekanik: 7 satır"
+        }
+      ]
+    },
+    "3": {
+      "aciklama": "tam: seed 101–102, 7 kol (14 koşum)",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik"
+        },
+        {
+          "tur": "farkli_seedler_farkli",
+          "kaynak": "mekanik"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "MEK_B0_c10",
+          "alt": 0.925,
+          "ust": 0.955,
+          "kaynak": "replikasyon rep94 CIFAR-10 test 0.9399±0.0014 (n=27, 50k train; sonuclar/replikasyon_rep94.md); burada 45k train / 5k val split, 426 adım → ±1.5 pp pay"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "MEK_B0_c100",
+          "alt": 0.685,
+          "ust": 0.706,
+          "kaynak": "K4 tarama koşumları (aynı seed, aynı köprü/protokol, kancasız): B0_ab94 s101/s102 = 0.6954/0.6954 (ort 0.6954); ±1 pp"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "MEK_RC_c100",
+          "alt": 0.707,
+          "ust": 0.728,
+          "kaynak": "K4 tarama koşumları (aynı seed, aynı köprü/protokol, kancasız): H05_hl10 s101/s102 = 0.7144/0.7204 (ort 0.7174); ±1 pp"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "MEK_B0_tiny",
+          "alt": 0.4,
+          "ust": 0.49,
+          "kaynak": "K5 B0_FINAL_tiny_T94h test 0.4437±0.0034 (n=40, 9.9 ep ≈ 862 adım; sonuclar/leaderboard.csv); val split ≠ test → ±4 pp pay"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "MEK_RC_tiny",
+          "alt": 0.42,
+          "ust": 0.53,
+          "kaynak": "alt: B0 tiny aralığı (head-lr zarar vermez beklentisi ayrıca yon_vs ile); üst: tam R tiny test 0.5070 (K5; head+lr+batch) + 2 pp — head-only bileşen tam R'yi belirgin aşmamalı"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "MEK_B0_tinyES",
+          "alt": 0.33,
+          "ust": 0.45,
+          "kaynak": "türetilmiş: B0 tiny 0.4437 × (CIFAR-100 B0 ½T/T test oranı 0.6161/0.7024 = 0.877; K5 leaderboard) ≈ 0.389; ±5 pp"
+        },
+        {
+          "tur": "aralik",
+          "varyant": "MEK_RC_tinyES",
+          "alt": 0.34,
+          "ust": 0.49,
+          "kaynak": "türetilmiş: B0_tinyES aralığı + head-lr kazancı (c100 ½T R−B0 +6.5 pp K5 tam-R üst sınırı)"
+        },
+        {
+          "tur": "kollar_farkli",
+          "kaynak": "mekanik"
+        },
+        {
+          "tur": "yon_vs",
+          "varyant": "MEK_RC_c100",
+          "referans": "MEK_B0_c100",
+          "beklenen": "+",
+          "en_az": 0.0,
+          "kaynak": "H05 kartı: m=10 doğrulama Δ̄ +2.41 pp (n=15, p 3.7e-13); tarama s100–102 hepsi pozitif"
+        },
+        {
+          "tur": "yon_vs",
+          "varyant": "MEK_RC_tiny",
+          "referans": "MEK_B0_tiny",
+          "beklenen": "+",
+          "en_az": 0.0,
+          "kaynak": "K5: R tiny − B0 tiny test +6.3 pp (n=40); CIFAR-100 ablasyonunda head-lr bileşeni +1.3 pp (sonuclar/ablasyon.csv) → m=20 head-only'nin yönü +"
+        },
+        {
+          "tur": "yon_vs",
+          "varyant": "MEK_RC_tinyES",
+          "referans": "MEK_B0_tinyES",
+          "beklenen": "+",
+          "en_az": 0.0,
+          "kaynak": "aynı gerekçe (kısa bütçede head-lr kazancı ½T'de daha büyük: K5 R−B0 c100 ½T +6.5 pp)"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "MEK_RC_c100",
+          "referans": "MEK_B0_c100",
+          "en_cok": 0.04,
+          "kaynak": "H05 doğrulama +2.41 pp, tek seed en büyük ≈ +2.9 pp; +4 pp üstü kanca/kol karışması şüphesi"
+        },
+        {
+          "tur": "tavan",
+          "varyant": "MEK_RC_tiny",
+          "referans": "MEK_B0_tiny",
+          "en_cok": 0.08,
+          "kaynak": "tam R (head+lr+batch) tiny kazancı +6.3 pp (K5); head-only bunu +1.7 pp'den fazla aşmamalı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "mek_kanca_rec_hata_maks",
+          "alt": 0.0,
+          "ust": 0.05,
+          "kaynak": "mekanik: pozitif+negatif ayrışım autograd head gradyanını yeniden kurmalı (fp16 matmul hatası ~1e-3; duman 20261027-133021_MEK_duman_c10_s100: 0.0012) — kanca head'i yakalıyor kanıtı (ONCEDEN.md §2)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "mek_head_lr_orani_hata",
+          "alt": 0.0,
+          "ust": 1e-06,
+          "kaynak": "mekanik: head grubu lr / gövde lr = m (H05 varyantı V05b; plasebo-kol yakalayıcı: RC'de m gerçekten uygulanıyor)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "mek_adim_tutarli",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "mekanik: kanca adımı = köprü adımı = ceil(⌊n/B⌋·epoch)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "mek_olcum_sonlu",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "mekanik: bütün ölçümler sonlu (sıfır-başlatılmış bias'ların adım-1 oranı hariç)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "mek_olcum_sayisi",
+          "alt": 85,
+          "ust": 176,
+          "kaynak": "mekanik: adım 1 + her 5 adım + son adım → 426 adımda 87, 862 adımda 174 (sessiz ölçüm kaybı yok)"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 14,
+          "kaynak": "mekanik: 14 satır"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "_aciklama": "ÖN-KAYIT (2026-10-19): k3-kal tasarımının KAL2_ yinelemesi; w2×b2048 hücresi ve bellek aşaması YOK. K3 KAPANIŞ (şef kararı 2026-10-19; rakip/K3-KAL-TESHIS.md §D, sonuclar/k3-kal-teshis.md): bütün satırlar --isinma-birak. Bu koşumlardan ayrıca bellek-uygunluk tablosu üretilir (butce_doldurucu.py uygunluk/uydur --uygunluk-desen '^KAL2_'; eşikler UYGUNLUK_ESIK, koşumdan ÖNCE sabit). YALNIZ MEKANİK kapı; yavaş (uygun olmayan) hücre kapıyı DURDURMAZ — o bir ölçüm sonucudur.",
+  "metrik": "val_acc",
+  "yon": "max",
+  "asama": {
+    "1": {
+      "aciklama": "DUMAN: KAL2_w1_b1024_t2_e3 (--isinma-birak yolu)",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu olmalı (NaN/Inf = ıraksama/hata)"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.05,
+          "ust": 1.0,
+          "kaynak": "mekanik alt sınır: CIFAR-100 şans 0.01 + pay; KISALTILMIŞ kalibrasyon koşumları (3/9.9 epoch, değişken w/B/tta) — yalnız süre ölçümü içindir, doğruluk analize girmez → bilimsel bant UYGULANMAZ"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 1,
+          "kaynak": "mekanik: aşamadaki satır sayısı kadar başarılı koşum"
+        }
+      ]
+    },
+    "2": {
+      "aciklama": "TEKRAR 1: ızgara (23 nokta; w2×b2048 zaten yok; duman hariç 22) + cutout 12 (w=1, 9.9 ep)",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu olmalı (NaN/Inf = ıraksama/hata)"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.05,
+          "ust": 1.0,
+          "kaynak": "mekanik alt sınır: CIFAR-100 şans 0.01 + pay; KISALTILMIŞ kalibrasyon koşumları (3/9.9 epoch, değişken w/B/tta) — yalnız süre ölçümü içindir, doğruluk analize girmez → bilimsel bant UYGULANMAZ"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 23,
+          "kaynak": "mekanik: aşamadaki satır sayısı kadar başarılı koşum"
+        }
+      ]
+    },
+    "3": {
+      "aciklama": "TEKRAR 2 (23 nokta, ters sıra; c12 yok)",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu olmalı (NaN/Inf = ıraksama/hata)"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.05,
+          "ust": 1.0,
+          "kaynak": "mekanik alt sınır: CIFAR-100 şans 0.01 + pay; KISALTILMIŞ kalibrasyon koşumları (3/9.9 epoch, değişken w/B/tta) — yalnız süre ölçümü içindir, doğruluk analize girmez → bilimsel bant UYGULANMAZ"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 23,
+          "kaynak": "mekanik: aşamadaki satır sayısı kadar başarılı koşum"
+        }
+      ]
+    }
+  }
+}

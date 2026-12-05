@@ -1,0 +1,178 @@
+{
+  "uretim": "2026-10-19T05:07:36",
+  "derle": "evet",
+  "t94_varsayim_sn": 52.42,
+  "betik": "scripts/k3_kuyruk_uret.py",
+  "kuyruklar": {
+    "k3-derle": {
+      "satir": 5,
+      "asama": {
+        "1": {
+          "satir": 5,
+          "tahmin_sa": 0.191
+        }
+      },
+      "tahmin_gpu_sa": 0.191,
+      "sha256": "cdd60058e989cee652fcd4cb8cf9d78f79cba99f5535627a8d5234a22e16b579",
+      "durum": "degismedi",
+      "beklenti": null
+    },
+    "k3-rep94": {
+      "satir": 27,
+      "asama": {
+        "2": {
+          "satir": 2,
+          "tahmin_sa": 0.047
+        },
+        "3": {
+          "satir": 25,
+          "tahmin_sa": 0.584
+        }
+      },
+      "tahmin_gpu_sa": 0.631,
+      "sha256": "8beae314aa9c474bb0d013548cb3e56f8924c6623da149b30fdf6e6b5470b92a",
+      "durum": "degismedi",
+      "beklenti": "k3-rep94.beklenti.json",
+      "beklenti_durum": "degismedi"
+    },
+    "k3-rep94muon": {
+      "satir": 12,
+      "asama": {
+        "2": {
+          "satir": 2,
+          "tahmin_sa": 0.11
+        },
+        "3": {
+          "satir": 10,
+          "tahmin_sa": 0.551
+        }
+      },
+      "tahmin_gpu_sa": 0.661,
+      "sha256": "51a9a624b52b3cf11a4d44bb5f43587a7dd87ae5d2d18f2c42f1c021a4928fdb",
+      "durum": "degismedi",
+      "beklenti": "k3-rep94muon.beklenti.json",
+      "beklenti_durum": "degismedi"
+    },
+    "k3-b0": {
+      "satir": 36,
+      "asama": {
+        "1": {
+          "satir": 1,
+          "tahmin_sa": 0.022
+        },
+        "2": {
+          "satir": 10,
+          "tahmin_sa": 1.103
+        },
+        "3": {
+          "satir": 25,
+          "tahmin_sa": 2.758
+        }
+      },
+      "tahmin_gpu_sa": 3.883,
+      "sha256": "d39aecf456a37cadcb97fca0665743530fcfc8a7694e595c7343e1e18c057446",
+      "durum": "degismedi",
+      "beklenti": "k3-b0.beklenti.json",
+      "beklenti_durum": "degismedi"
+    },
+    "k3-kal": {
+      "satir": 49,
+      "asama": {
+        "1": {
+          "satir": 1,
+          "tahmin_sa": 0.013
+        },
+        "2": {
+          "satir": 23,
+          "tahmin_sa": 0.488
+        },
+        "3": {
+          "satir": 23,
+          "tahmin_sa": 0.479
+        },
+        "4": {
+          "satir": 2,
+          "tahmin_sa": 0.059
+        }
+      },
+      "tahmin_gpu_sa": 1.038,
+      "sha256": "5f2a9034287dd1e72a3692ab4d306dbc41895bac07f0af88ec7060ddff84cb43",
+      "durum": "degismedi",
+      "beklenti": "k3-kal.beklenti.json",
+      "beklenti_durum": "degismedi"
+    },
+    "k3-kal-hedef": {
+      "satir": 24,
+      "asama": {
+        "1": {
+          "satir": 1,
+          "tahmin_sa": 0.02
+        },
+        "2": {
+          "satir": 11,
+          "tahmin_sa": 0.347
+        },
+        "3": {
+          "satir": 12,
+          "tahmin_sa": 0.367
+        }
+      },
+      "tahmin_gpu_sa": 0.733,
+      "sha256": "93389855ed25ac42fdd495e86f3af1ab8dab5577312ec09df45ee5ec3289f3b0",
+      "durum": "degismedi",
+      "beklenti": "k3-kal-hedef.beklenti.json",
+      "beklenti_durum": "degismedi"
+    },
+    "k3-kal2": {
+      "satir": 47,
+      "asama": {
+        "1": {
+          "satir": 1,
+          "tahmin_sa": 0.014
+        },
+        "2": {
+          "satir": 23,
+          "tahmin_sa": 0.468
+        },
+        "3": {
+          "satir": 23,
+          "tahmin_sa": 0.458
+        }
+      },
+      "tahmin_gpu_sa": 0.94,
+      "sha256": "4140f7622e0a7a021c6b4dc6824c02bf3ba022be88e0fe28a976208652a588d8",
+      "durum": "degismedi",
+      "beklenti": "k3-kal2.beklenti.json",
+      "beklenti_durum": "degismedi"
+    },
+    "k3-kal2-hedef": {
+      "satir": 42,
+      "asama": {
+        "1": {
+          "satir": 1,
+          "tahmin_sa": 0.021
+        },
+        "2": {
+          "satir": 18,
+          "tahmin_sa": 0.493
+        },
+        "3": {
+          "satir": 12,
+          "tahmin_sa": 0.334
+        },
+        "4": {
+          "satir": 11,
+          "tahmin_sa": 0.352
+        }
+      },
+      "tahmin_gpu_sa": 1.199,
+      "sha256": "1919a452cffca77fe35606f9cadd887e393b2f8593239adf05a34c183a6a80f3",
+      "durum": "uzerine_yazildi",
+      "beklenti": "k3-kal2-hedef.beklenti.json",
+      "beklenti_durum": "yeni"
+    }
+  },
+  "toplam_satir": 242,
+  "toplam_tahmin_gpu_sa": 9.276,
+  "tahmin_notu": "VARSAYIM: T94=52.42 sn; K3-PLAN §5 çarpanları (ab94 1.1, muon 1.0, ab95 4.3, ab96 15, faster 10; CIFAR-10 ×50/45); KAL: (t_sabit 3 sn + w²·E·(T94−t_sabit)/9.9) + 1 epoch ısınma; koşum başı ek yük 20 sn; derlemeli satır +120 sn. k3-b1 DAHİL DEĞİL."
+}

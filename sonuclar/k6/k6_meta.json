@@ -1,0 +1,158 @@
+{
+ "etiket": "post-hoc betimsel (Holm dışı; K5 kaydedilmiş çıktıları, yeni koşum/test erişimi yok)",
+ "maddeler": {
+  "G3": {
+   "betik": "scripts/k6_uzun_format.py",
+   "betik_sha256": "689d82d650ef7c9c713c58c5845c7fce0622500ab0257991b480025e2be4fcd1",
+   "zaman": "2026-10-27T13:06:39",
+   "ciktilar": {
+    "sonuclar/k6/k5_uzun.csv": 836
+   },
+   "girdiler": {
+    "runs": "runs/*/ (config.kuyruk ∈ k5_tahlil.KUYRUKLAR, .done rc==0)",
+    "ikincil.json_sha256": "47ce36a017f72f5b383707e045d57e118a2673df714053f6e5e1cbf13b7e2bc6",
+    "leaderboard.csv_sha256": "7eec5156fcc860a2d1c73d2c8301f0bd2f2253db9d518e7995a28753e7c84367"
+   },
+   "notlar": {
+    "dogrulama": [
+     "ikincil.json kolları: 22 varyant × 5 alan; maks |fark| = 0 (eşik 1e-9)",
+     "leaderboard.csv: 22 satır × 6 alan, yazılı hassasiyette (6 ondalık; süre 3) karşılaştırıldı"
+    ],
+    "maks_abs_fark_ikincil": 0.0,
+    "durum": "GEÇTİ",
+    "etiket": "post-hoc betimsel (Holm dışı; K5 kaydedilmiş çıktıları, yeni koşum/test erişimi yok)"
+   }
+  },
+  "G4": {
+   "betik": "scripts/k6_flop_ozet.py",
+   "betik_sha256": "cc5f933d4e349ba71bdcce76623a04681a7793d5150428efc24c678c0b1dd67f",
+   "zaman": "2026-10-27T13:07:04",
+   "ciktilar": {
+    "sonuclar/k6/flop_ozet.csv": 22
+   },
+   "girdiler": {
+    "k5_uzun.csv_sha256": "9a7f7f55a163a2a2f7156829a998dacd22f0c1b098ef1dfaa6c67bf398eb349e"
+   },
+   "notlar": {
+    "etiket": "ön-kayıtlı ikincil (ON-KAYIT §4 FLOP eş-paneli, §6 eşit-FLOP) — betimsel",
+    "flop_tanimi": "flop_tahmini = flop_egitim + flop_tta; torch.utils.flop_counter, yalnız matmul/conv (rakip_kos.py flop_say)"
+   }
+  },
+  "G1+G2": {
+   "betik": "scripts/k6_test_kirilim.py",
+   "betik_sha256": "65a4b838b49a6be5aa806a0753444a3a6e2bf999f13595b429a967c2b87c2161",
+   "zaman": "2026-10-27T13:09:13",
+   "ciktilar": {
+    "sonuclar/k6/test_kirilim_kol.csv": 17,
+    "sonuclar/k6/test_kirilim_kol_fark.csv": 57,
+    "sonuclar/k6/test_kirilim_superclass.csv": 200,
+    "sonuclar/k6/test_kirilim_superclass_fark.csv": 280,
+    "sonuclar/k6/test_kirilim_sinif.csv": 1500,
+    "sonuclar/k6/test_kirilim_sinif_ozet.csv": 12,
+    "sonuclar/k6/yakin_kopya.csv": 16,
+    "sonuclar/k6/yakin_kopya_kol.csv": 40
+   },
+   "girdiler": {
+    "cifair_dup_idx.json_sha256": "d8e355eb7fe67f34a5eebd8d744ddd339ba753cf258d6fca2d616e99620c0cfc",
+    "dhash_dup_idx.json_sha256": "5e0a6557bf9e632d5f4c08653a71620c0794d4762047094aaf650da72bdefa10",
+    "coarse.pt_sha256": "9c48c79141ea052d731710e36a506571c54e329ddc47d27669e28ca3626a971b",
+    "aile.csv_sha256": "b7c55527828cb87f45e4712896ed3a7a7d04c1949f3ab8d01dddadb4787213aa"
+   },
+   "notlar": {
+    "etiket": "ön-kayıtlı ikincil (ON-KAYIT §6: süper-sınıf, kalibrasyon, yakın-kopya) — betimsel, Holm dışı",
+    "denetim": {
+     "preds_argmax_vs_metrics_test_acc": {
+      "kosum": 400,
+      "uyumsuz_gt_1e-6": 0,
+      "maks_abs": 4.7969818117721275e-08
+     },
+     "sinif_acc_vs_alt_grup_maks_abs": 0.0,
+     "tam_kume_HP_vs_aile_csv_maks_abs_pp": {
+      "H_P1": 2.048015596001207e-07,
+      "H_P2": 5.722045886003002e-07,
+      "H_P3": 2.3709535561522443e-06,
+      "H_P4": 9.012222279558557e-08
+     },
+     "seedler": "CIFAR-100 1000–1039; hedef 2000–2039",
+     "sure_sn": 23.2
+    }
+   }
+  },
+  "G5": {
+   "betik": "scripts/k6_kart_kararlari.py",
+   "betik_sha256": "470c946418a8d15a557ae4efe7112d7e988c77a9052bfb72d58227dce8e9bde9",
+   "zaman": "2026-10-27T13:11:03",
+   "ciktilar": {
+    "sonuclar/k6/kart_kararlari.csv": 52
+   },
+   "girdiler": {
+    "kaynaklar": "sonuclar/tahlil-tur1/*, tahlil-tur2-3/*, tahlil-tur4/eslesik_farklar.csv, hipotezler/H*.md"
+   },
+   "notlar": {
+    "etiket": "K4 kart kararları (CIFAR-100 VAL; mühür öncesi) — aktarım + 2 türetilmiş özet (H03b, H07b)",
+    "err_B0_ref": 0.304813,
+    "goreli_kaynak_karsilastirilan": 17,
+    "goreli_kaynak_uyumsuz": 0
+   }
+  },
+  "G6": {
+   "betik": "scripts/k6_b2_vs_r_konfig.py",
+   "betik_sha256": "a92d38fea846a25100867561dc4ac867310703138ff567c37096a09516900573",
+   "zaman": "2026-10-27T13:12:16",
+   "ciktilar": {
+    "sonuclar/k6/b2_vs_r_konfig.csv": 32
+   },
+   "girdiler": {
+    "b2": "sonuclar/b2/*/dondurulmus.json",
+    "r_hyp": "sonuclar/r_hyp/R_*_params.json"
+   },
+   "notlar": {
+    "etiket": "konfigürasyon tablosu (betimsel; val araması çıktısı + K5 koşum meta'sı)",
+    "denetim": [
+     "B0_c100@g05: koşum hyp_etkin ↔ sonuclar/b2/c100_T94/denemeler.csv deneme 0: UYUMLU",
+     "B0_c100: G'ler arası epoch dışı params AYNI",
+     "B0_c100@g1: koşum hyp_etkin ↔ sonuclar/b2/c100_T94/denemeler.csv deneme 0: UYUMLU",
+     "B0_c100: G'ler arası epoch dışı params AYNI",
+     "B0_c100@g2: koşum hyp_etkin ↔ sonuclar/b2/c100_T94/denemeler.csv deneme 0: UYUMLU",
+     "R_c100@g05: koşum hyp_etkin ↔ sonuclar/r_hyp/R_cifar100_params.json: UYUMLU",
+     "R_c100: G'ler arası epoch dışı params AYNI",
+     "R_c100@g1: koşum hyp_etkin ↔ sonuclar/r_hyp/R_cifar100_params.json: UYUMLU",
+     "R_c100: G'ler arası epoch dışı params AYNI",
+     "R_c100@g2: koşum hyp_etkin ↔ sonuclar/r_hyp/R_cifar100_params.json: UYUMLU",
+     "B2_c100@g05: koşum hyp_etkin ↔ sonuclar/b2/c100_T94x05/dondurulmus.json: UYUMLU",
+     "B2_c100: G'ler arası epoch dışı params AYNI",
+     "B2_c100@g1: koşum hyp_etkin ↔ sonuclar/b2/c100_T94/dondurulmus.json: UYUMLU",
+     "B2_c100: G'ler arası epoch dışı params AYNI",
+     "B2_c100@g2: koşum hyp_etkin ↔ sonuclar/b2/c100_T94x2/dondurulmus.json: UYUMLU",
+     "R_tiny: koşum hyp_etkin ↔ sonuclar/r_hyp/R_tiny_params.json: UYUMLU",
+     "B2_aktarim_tiny: koşum hyp_etkin ↔ sonuclar/b2/c100_T94/dondurulmus.json: UYUMLU",
+     "B2_hedef_tiny: koşum hyp_etkin ↔ sonuclar/b2/tiny_T94/dondurulmus.json: UYUMLU",
+     "R_in32: koşum hyp_etkin ↔ sonuclar/r_hyp/R_in32_params.json: UYUMLU",
+     "B2_aktarim_in32: koşum hyp_etkin ↔ sonuclar/b2/c100_T94/dondurulmus.json: BEKLENEN FARK ['genislik_carpani'] (ön-kayıtlı bellek geri çekilmesi; config.etiket: {'genislik_carpani': 1.0, 'batch_size': 512}→{'genislik_carpani': 0.75, 'batch_size': 512})"
+    ],
+    "uyumsuz": 0
+   }
+  },
+  "G7": {
+   "betik": "scripts/k6_deney_kaydi.py",
+   "betik_sha256": "df539d2c97e05d12cbcea4ee53b15c858d60a32c6a5a6c277ffe70ba657cc7bd",
+   "zaman": "2026-10-27T13:12:54",
+   "ciktilar": {
+    "sonuclar/k6/deney_kaydi.csv": 43
+   },
+   "girdiler": {
+    "runs": "runs/*/config.json,.done",
+    "kuyruklar": "runs/kuyruklar/*.KUYRUK.done"
+   },
+   "notlar": {
+    "etiket": "deney kaydı (betimsel)",
+    "manifest_uyumu": {
+     "kosum_2296": true,
+     "gpu_sa_76.66": true
+    },
+    "tahlil_butce_uyumsuz": [],
+    "gpu_sa_tanimi": "Σ .done:sure_sn/3600 (duvar; ısınma + değerlendirme dahil)"
+   }
+  }
+ }
+}
