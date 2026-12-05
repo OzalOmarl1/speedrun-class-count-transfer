@@ -1,0 +1,326 @@
+{
+  "sema": "ek_muhur/1",
+  "durum": "MUHURLENDI",
+  "zaman": "2026-10-27T20:44:30",
+  "makine": "DESKTOP-NMGM83L",
+  "on_kayit": "hipotezler/EK-ONKAYIT-IN32-200.md",
+  "ek_surum_gerekce": null,
+  "onceki": null,
+  "veriler": {
+    "imagenet32_50": {
+      "K": 50,
+      "n_egitim": 25000,
+      "n_val": 2500,
+      "n_test": 2500
+    },
+    "imagenet32_100_n500": {
+      "K": 100,
+      "n_egitim": 50000,
+      "n_val": 5000,
+      "n_test": 5000
+    },
+    "imagenet32_200": {
+      "K": 200,
+      "n_egitim": 100000,
+      "n_val": 10000,
+      "n_test": 10000
+    }
+  },
+  "dosyalar": [
+    {
+      "yol": "hipotezler/EK-ONKAYIT-IN32-200.md",
+      "sha256": "56956790a345f623b794ba5c3278e736c93c8a6bbb1b611bc7394cc7849f6c25",
+      "bayt": 15450
+    },
+    {
+      "yol": "data/EK-data_manifest-in32.md",
+      "sha256": "bea684fe3518fd051dcff4eb6bd4a3f05eb649573faf38d0c64af6bd00405f71",
+      "bayt": 11926
+    },
+    {
+      "yol": "scripts/ek_veri_kayit.py",
+      "sha256": "cc309ef9ae3345ab95f2eff4968b8c5b5a36a6527f0b854c3d6b13af111db0e5",
+      "bayt": 10872
+    },
+    {
+      "yol": "scripts/ek_rakip_kos.py",
+      "sha256": "351db91bdfcb9cbe923c2db26eba1c61c6ce8f47ac3c2ff4d3a421b3284c8f8b",
+      "bayt": 1825
+    },
+    {
+      "yol": "scripts/ek_r_hyp_uret.py",
+      "sha256": "2ddd6a5d2cf4b01f233b5c7c637e56849ddde1fcda9a51d28313f4ff7bcf6af8",
+      "bayt": 1041
+    },
+    {
+      "yol": "scripts/ek_kalibrasyon.py",
+      "sha256": "4793f9a57da177eec7b367f76450a283632aa8dd238a678e8fb1436d110a9c95",
+      "bayt": 13783
+    },
+    {
+      "yol": "scripts/ek_k5_kuyruk_uret.py",
+      "sha256": "1ee1498eed5443fcedd6919deb3ef36e2b49e129830f14d3c20dc132667f5e93",
+      "bayt": 11477
+    },
+    {
+      "yol": "scripts/ek_veri_hazirla_imagenet32_ek.py",
+      "sha256": "5361e796be87a4795f90fbe1d635c2082c51c40cc6eb61bcb11131b4008bf105",
+      "bayt": 10753
+    },
+    {
+      "yol": "scripts/ek_tahlil_in32.py",
+      "sha256": "a58cb9427aaf44bf18201edcf145dbf82c2d80b335553ec483635ee2d3b82815",
+      "bayt": 8095
+    },
+    {
+      "yol": "scripts/ek_muhur.py",
+      "sha256": "96e7c743fbb49fcba83be64f82b137e372dd16da1e62a37859e792f6a2ff88b0",
+      "bayt": 6442
+    },
+    {
+      "yol": "scripts/testler/test_ek_in32.py",
+      "sha256": "7dc1142f2fe279c411d4d23f3ffb74d12ed7fa8f59ccf35379b86a8c8feae131",
+      "bayt": 18962
+    },
+    {
+      "yol": "scripts/ek_veri_manifest_in32.py",
+      "sha256": "eb80935b8cb53a0e74773a3decd2b8660059ad816736e7a6f2132dcf278fc798",
+      "bayt": 8198
+    },
+    {
+      "yol": "scripts/rakip_kos.py",
+      "sha256": "530fa235d8686bf61548ff87c2f5f716e8e6683f1116810f7c348c9a7bc161bf",
+      "bayt": 37344
+    },
+    {
+      "yol": "scripts/r_hyp_uret.py",
+      "sha256": "0940c5e1b4fc8156bef47937a8a5662dbaaa189eb64650561b95e991b2976866",
+      "bayt": 19684
+    },
+    {
+      "yol": "scripts/butce_doldurucu.py",
+      "sha256": "b5b69ca7331731ad37c80231a20404d6e398f0b832ab50d7ecaf19c311a70a2f",
+      "bayt": 35922
+    },
+    {
+      "yol": "scripts/b2_tpe.py",
+      "sha256": "a4e07568ce638e017b1f3df4a8bacca85e576ef659d50ced539c91eff473e641",
+      "bayt": 66143
+    },
+    {
+      "yol": "scripts/istatistik.py",
+      "sha256": "7d0c4d9e07af18cb8ec15284e98bd69630469f8dc31d8f8abcfa8a1881ebb093",
+      "bayt": 16098
+    },
+    {
+      "yol": "scripts/k3_kuyruk_uret.py",
+      "sha256": "487222802de3755c3718a8eec820848153850d3bc06a502615bd7b148cd1947c",
+      "bayt": 41046
+    },
+    {
+      "yol": "scripts/k4_kuyruk_uret.py",
+      "sha256": "50dfcc6358f87a238307a111826d0e9eb75ed023335a5da79f814b6652723c3a",
+      "bayt": 104800
+    },
+    {
+      "yol": "scripts/k5_kuyruk_uret.py",
+      "sha256": "9cc9e89787ae22f992392360d0e77a31f5bc89db3b2d3d2533f4f9f820c5b925",
+      "bayt": 57978
+    },
+    {
+      "yol": "scripts/termal_denetim.py",
+      "sha256": "71786bc0c57eb7f5b550b5736f23613bb2b6accffe5d64c001f20cafc7cfcc7a",
+      "bayt": 6602
+    },
+    {
+      "yol": "scripts/veri_ortak.py",
+      "sha256": "b0b5c3d8e69576515ae689f8b9f3cf271e7efb3b51a46b16564c1f8413e21db1",
+      "bayt": 7764
+    },
+    {
+      "yol": "scripts/veri_hazirla_imagenet32.py",
+      "sha256": "78a849dbbc07f1e2f05a5978a659659ef8d589171e86a8e2d6c41dd391eb89a5",
+      "bayt": 8358
+    },
+    {
+      "yol": "scripts/veri_sizinti.py",
+      "sha256": "9a5c67dbe7e4b9cdc9206829436d09888e3310cf580724ce1fdb66c3a0a03ba3",
+      "bayt": 7586
+    },
+    {
+      "yol": "varyantlar/ortak/airbench94.py",
+      "sha256": "30c89ece8d4f6d2b99350728a5031f9cab139000d3014098677720612b4be0a6",
+      "bayt": 20316
+    },
+    {
+      "yol": "varyantlar/ortak/port_ortak.py",
+      "sha256": "910fdd687b64df5bf93232bcf6c3b186d7212ebd1375b7dfdfa0983efe16432c",
+      "bayt": 7682
+    },
+    {
+      "yol": "varyantlar/ortak/veri_sozlesmesi.py",
+      "sha256": "6cb57ee5c3d30cee8b8f1c82013a3c55e2f8ed0ed72be6cbaf00d52945db8fea",
+      "bayt": 7130
+    },
+    {
+      "yol": "varyantlar/H05_headlr/airbench94_headlr.py",
+      "sha256": "ceb3ce53917a0ee15212ef53dc9c798c425460b4dcfdacab6aa15c8347d97fda",
+      "bayt": 21172
+    },
+    {
+      "yol": "varyantlar/B2_birlesik/airbench94_b2.py",
+      "sha256": "ae2e8bb0930bb3dd6de5b80fd7ac1416270f786743f3f0e4ab20f71f6258ef85",
+      "bayt": 22603
+    },
+    {
+      "yol": "sonuclar/kalibrasyon/butce_kalibrasyon.json",
+      "sha256": "8671756ecceed6895b87e6494a7d11ddc6a945f058c23647c1012d095384b56d",
+      "bayt": 53531
+    },
+    {
+      "yol": "sonuclar/kalibrasyon/hucre_uygunluk.json",
+      "sha256": "0b82e28a7f1915b802b1bf2992a81151184caaa90ee652e7218ebfae46d52e0c",
+      "bayt": 21369
+    },
+    {
+      "yol": "sonuclar/b2/c100_T94/dondurulmus.json",
+      "sha256": "25e80c14032a6828a5541e557c22cf95a29af6181e4d56be6c46b3bcc77ee3a2",
+      "bayt": 32045
+    },
+    {
+      "yol": "sonuclar/muhur/B2_DONMUS_c100.json",
+      "sha256": "d47c0713a9bb0106e8754087c861f92be5c587cb67125a1462c08f8459944058",
+      "bayt": 1629
+    },
+    {
+      "yol": "sonuclar/muhur/MUHUR.json",
+      "sha256": "dcad59b9dbd7ad50f806eb82e53e3d0bc2a4818df6117392240f498d250b4ecc",
+      "bayt": 7307
+    },
+    {
+      "yol": "sonuclar/muhur/MUHUR.txt",
+      "sha256": "52a4f1d1d26cd9cf6ec076ff1384dad08ba50782e92ccc2fcb414d18166415b0",
+      "bayt": 2591
+    },
+    {
+      "yol": "data/hazir/imagenet32_50/train.pt",
+      "sha256": "f6211a3cbc1fddca3607e34559d2bd073aaa42f7bc28280a3ee6e3e5cff3e0b1",
+      "bayt": 84702613
+    },
+    {
+      "yol": "data/hazir/imagenet32_50/test.pt",
+      "sha256": "5d0d30f2b6ab9406f12367cd42842f5a8825bd5425900eb1286ebc66cf67aad6",
+      "bayt": 7702605
+    },
+    {
+      "yol": "data/hazir/imagenet32_50/siniflar.txt",
+      "sha256": "e2dacb991abefb6ce9b8c12eac225f80675b4a2275a554bc7a8c3a59d87fc588",
+      "bayt": 550
+    },
+    {
+      "yol": "data/hazir/imagenet32_50/hazirlama.json",
+      "sha256": "6847e4caec8a56b926dbf4ad3fc89ea83d75ea9f884f19f31cfcbc8c9dc6155c",
+      "bayt": 5732
+    },
+    {
+      "yol": "data/hazir/imagenet32_50/sizinti.json",
+      "sha256": "006c48b20b69708b9659f2781544ae0c1108d64dbc960440442d7411b1533583",
+      "bayt": 1287
+    },
+    {
+      "yol": "data/splits/imagenet32_50_val.json",
+      "sha256": "dcd98776afcdeb4a169ed5a8924f0e7c1736d9ca7655d4b6d71658a57189db9c",
+      "bayt": 182305
+    },
+    {
+      "yol": "kuyruk/ek-in32-50-kal.jsonl",
+      "sha256": "96677a07cdba1ac3069a6f79a836c3b607d198e136fd29df299c6bb4727018e4",
+      "bayt": 9400
+    },
+    {
+      "yol": "kuyruk/ek-in32-50-kal.beklenti.json",
+      "sha256": "c990b629c9fa849aa3d667bd6b2aba9e847e26645e4c8d15b0f783a5a07208b5",
+      "bayt": 3902
+    },
+    {
+      "yol": "data/hazir/imagenet32_100_n500/train.pt",
+      "sha256": "72c5fb2f5950a2639d6273bf379587c8fb4c4289e28792ac9e659aa63fc98563",
+      "bayt": 169403413
+    },
+    {
+      "yol": "data/hazir/imagenet32_100_n500/test.pt",
+      "sha256": "2a6b3dc34a0e16947309fbdb21d2d730e5f864b62095ff5706605c3e32cc0034",
+      "bayt": 15403405
+    },
+    {
+      "yol": "data/hazir/imagenet32_100_n500/siniflar.txt",
+      "sha256": "d970e0c44176df646f93519ab4167af26a92c1668a70ad429f234021c6b75aa9",
+      "bayt": 1100
+    },
+    {
+      "yol": "data/hazir/imagenet32_100_n500/hazirlama.json",
+      "sha256": "baf98da66b51b610d9c1223a5a21afe2174f9069af9bcc2e8bddb65b6fba9628",
+      "bayt": 5814
+    },
+    {
+      "yol": "data/hazir/imagenet32_100_n500/sizinti.json",
+      "sha256": "8b59cfa0037c9e02194eb8d4eb0f0df27bcd409e7b3eecf0ab5a231fc3f683d9",
+      "bayt": 1306
+    },
+    {
+      "yol": "data/splits/imagenet32_100_n500_val.json",
+      "sha256": "88cf3ef1a3f59800eb29a500df8e07432a63e0508709d05bd04bf3e045d2066d",
+      "bayt": 374824
+    },
+    {
+      "yol": "kuyruk/ek-in32-100n500-kal.jsonl",
+      "sha256": "146005c27cdbd70de4373ce984ce414c7434f3d8878dd4a1bfc94084eaa55827",
+      "bayt": 9628
+    },
+    {
+      "yol": "kuyruk/ek-in32-100n500-kal.beklenti.json",
+      "sha256": "597ea5310ac40c0f3ebe3db636b963af0e0e8e267194e3876c22445e1350eee0",
+      "bayt": 3908
+    },
+    {
+      "yol": "data/hazir/imagenet32_200/train.pt",
+      "sha256": "092baec6b66e7626b6cda87d4efb18803060a35876075824dedf5b8c773d298c",
+      "bayt": 338805013
+    },
+    {
+      "yol": "data/hazir/imagenet32_200/test.pt",
+      "sha256": "e62773c17222a8bd1fe0811a165b36a867c9b2978bda2fec36fe490486ccb91e",
+      "bayt": 30805005
+    },
+    {
+      "yol": "data/hazir/imagenet32_200/siniflar.txt",
+      "sha256": "e88cfc4d56949d7cdac3e97677582672f2b2ac02dcb04caebdcd5de539615abd",
+      "bayt": 2200
+    },
+    {
+      "yol": "data/hazir/imagenet32_200/hazirlama.json",
+      "sha256": "2eb4bc057a3cc27b0d01e324aa5c6ec02a7dca74b1e52ec82abce61c612d1f13",
+      "bayt": 6292
+    },
+    {
+      "yol": "data/hazir/imagenet32_200/sizinti.json",
+      "sha256": "7e8b87e5979bb4204bf61b90807204eee92807c00a2b99981b4658f18a29a731",
+      "bayt": 1306
+    },
+    {
+      "yol": "data/splits/imagenet32_200_val.json",
+      "sha256": "7e57d1152317591d4ba3fadfc6b58e507a7ae86f73069514087c581d7c5df4d4",
+      "bayt": 769812
+    },
+    {
+      "yol": "kuyruk/ek-in32-200-kal.jsonl",
+      "sha256": "995f3aaa1abbe65502b92404c4ec2bfce3e4dbc7e358863a73f9f926c9757872",
+      "bayt": 9444
+    },
+    {
+      "yol": "kuyruk/ek-in32-200-kal.beklenti.json",
+      "sha256": "eea8c6024eb2a01f61fdaeac19337abbc13584adc97759b8ea649621c4a7b9e0",
+      "bayt": 3903
+    }
+  ]
+}

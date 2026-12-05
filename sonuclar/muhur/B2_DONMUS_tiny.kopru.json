@@ -1,0 +1,18 @@
+{
+  "zaman": "2026-10-26T21:55:57",
+  "kume": "tiny",
+  "neden": "muhur.b2_dondur dosya-bayt sha ile b2_tpe içerik sha'sını karşılaştırıyor (aynı dosya, iki özet kuralı)",
+  "kalibrasyon_dosya_sha256_muhurlu": "8671756ecceed6895b87e6494a7d11ddc6a945f058c23647c1012d095384b56d",
+  "kalibrasyon_dosya_sha256_disk": "8671756ecceed6895b87e6494a7d11ddc6a945f058c23647c1012d095384b56d",
+  "kalibrasyon_icerik_sha256": "94bb30edb713ac517e468efeb07349b2ae4bd53278196036f978c6c28c657abc",
+  "dondurulmus_kayitlari": {
+    "tiny_T94": "94bb30edb713ac517e468efeb07349b2ae4bd53278196036f978c6c28c657abc"
+  },
+  "azaltilmis_tavan_kopru": {
+    "deneme_hedef_kayitli": 224,
+    "deneme_tamam": 62,
+    "arama_bitis_gerekcesi": "gpu_sa_tavan",
+    "gpu_sa_tavan": 8.0
+  },
+  "b2_donmus_sha256": "5131c602a8db8dc1604e0ade85c1b03ccfc55ce4eeed89b95937e605035c00f4"
+}

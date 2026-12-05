@@ -1,0 +1,7 @@
+test,p,p_holm_5,red_5,p_holm_6,red_6
+"H03 (mutlak, H0 Δ≤0.64)",0.0,0.0,True,0.0,True
+"H03b (göreli, H0 r≤0.1068)",0.995451,1.0,False,1.0,False
+"H07b (TUT yönü, H0 ē≥−0.3)",1.0,1.0,False,1.0,False
+"H09 (n=20, iki yönlü)",1e-06,3e-06,True,3e-06,True
+"H05 doğrulama (n=15, iki yönlü)",0.0,0.0,True,0.0,True
+"H09 ablasyon (n=15, iki yönlü)",0.002729,,,0.008186,True

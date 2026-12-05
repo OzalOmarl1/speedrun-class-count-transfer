@@ -1,0 +1,20 @@
+aile,id,aciklama,n,ortalama_fark,ga_alt,ga_ust,p_t,p_holm,p_wilcoxon,d_z,delta,olcek,karar
+birincil_holm9,H_P1,R − B2 @T_94 (CIFAR-100 test),40,0.001397,0.000467,0.002305,0.005773,0.01155,0.006683,0.462,0.00300,pp,ANLAMLI_MARJ_ALTI
+birincil_holm9,H_P2,R − B0 @T_94 (CIFAR-100 test),40,0.026312,0.025320,0.027287,7.374e-38,4.424e-37,3.562e-08,8.331,0.00300,pp,DOGRULANDI
+birincil_holm9,H_P3,R − B1 @T_94 (CIFAR-100 test),40,0.266205,0.259805,0.272723,9.947e-45,6.963e-44,1.819e-12,12.545,0.00300,pp,DOGRULANDI
+birincil_holm9,H_P4,"A(R,B2): G üzerinde log-T yamuk ortalaması (CIFAR-100 test)",40,0.003820,0.003162,0.004452,7.656e-14,3.828e-13,6.003e-11,1.783,0.00300,pp,DOGRULANDI
+birincil_holm9,H_P5,"Λ_rel(½T_94) − Λ_rel(2T_94), Λ_rel = (err_B0 − err_B2)/err_B0 (CIFAR-100 test)",69,0.073863,0.070634,0.077035,1.511e-52,1.36e-51,5.215e-13,5.457,0.00983,goreli,DOGRULANDI
+birincil_holm9,H_P6,"R − B0 (Tiny-ImageNet32 test, T_94^tiny)",40,0.063308,0.062045,0.064508,1.292e-48,1.034e-47,3.568e-08,15.798,0.00300,pp,DOGRULANDI
+birincil_holm9,H_P7,"R − B0 (ImageNet32-100 test, T_94^in32)",40,0.008380,0.006760,0.009965,1.796e-12,7.185e-12,1.099e-07,1.601,0.00300,pp,DOGRULANDI
+birincil_holm9,H_P8,R − B2-aktarım (Tiny-ImageNet32 test),40,0.004360,0.003398,0.005298,5.99e-11,1.797e-10,1.1e-07,1.409,0.00300,pp,DOGRULANDI
+birincil_holm9,H_P9,R − B2-aktarım (ImageNet32-100 test),40,-0.000955,-0.002235,0.000340,0.1578,0.1578,0.2553,-0.228,0.00300,pp,DESTEKLENMEDI
+ikincil_kesif,H_P5_pp,"Λ(½T) − Λ(2T), Λ = acc_B2 − acc_B0 (pp; ikincil)",69,0.035351,0.034228,0.036436,5.852e-62,,5.214e-13,7.563,,pp,KEŞİF (Holm dışı; karar yok)
+ikincil_kesif,R−B2@½T_94,R − B2 @½T_94 (CIFAR-100 test),40,0.013243,0.012173,0.014315,8.217e-25,,3.562e-08,3.758,,pp,KEŞİF (Holm dışı; karar yok)
+ikincil_kesif,R−B0@½T_94,R − B0 @½T_94 (CIFAR-100 test),40,0.064725,0.063410,0.066038,1.655e-47,,3.559e-08,14.794,,pp,KEŞİF (Holm dışı; karar yok)
+ikincil_kesif,R−B2@2T_94,R − B2 @2T_94 (CIFAR-100 test),40,-0.000758,-0.001627,0.000165,0.1113,,0.05457,-0.258,,pp,KEŞİF (Holm dışı; karar yok)
+ikincil_kesif,R−B0@2T_94,R − B0 @2T_94 (CIFAR-100 test),40,0.015795,0.014748,0.016870,4.342e-28,,3.562e-08,4.609,,pp,KEŞİF (Holm dışı; karar yok)
+ikincil_kesif,R−B2hedef@Tiny,"R − B2-hedef (Tiny test; B2-hedef azaltılmış ≤8 GPU-sa, ikincil)",40,0.001980,0.000795,0.003105,0.001745,,0.0008164,0.532,,pp,KEŞİF (Holm dışı; karar yok)
+ikincil_kesif,B2hedef−B2akt@Tiny,B2-hedef − B2-aktarım (Tiny test),40,0.002380,0.001443,0.003313,1.508e-05,,9.051e-05,0.781,,pp,KEŞİF (Holm dışı; karar yok)
+ikincil_kesif,ablasyon_eksi_batch,R − R_eksi_batch @T_94 (n=10; tek-bileşen ablasyonu),10,0.012670,0.011100,0.014300,1.524e-07,,0.001953,4.582,,pp,KEŞİF (Holm dışı; karar yok)
+ikincil_kesif,ablasyon_eksi_headlr,R − R_eksi_headlr @T_94 (n=10; tek-bileşen ablasyonu),10,0.013680,0.011870,0.015760,4.281e-07,,0.001953,4.064,,pp,KEŞİF (Holm dışı; karar yok)
+ikincil_kesif,ablasyon_eksi_lr,R − R_eksi_lr @T_94 (n=10; tek-bileşen ablasyonu),10,-0.000470,-0.001770,0.000800,0.5132,,0.4443,-0.215,,pp,KEŞİF (Holm dışı; karar yok)

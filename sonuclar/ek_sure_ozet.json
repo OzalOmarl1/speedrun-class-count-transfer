@@ -1,0 +1,59 @@
+{
+ "ozet": {
+  "ek-in32-50-b0": {
+   "kosum": 5,
+   "temiz": 5,
+   "sure_tekrar_bant_ici": 0,
+   "sure_tekrar_yine_disi": 0,
+   "teknik_ariza_yerine_gecen": 0,
+   "cozulmedi": 0,
+   "eksik": 0
+  },
+  "ek-in32-50": {
+   "kosum": 115,
+   "temiz": 110,
+   "sure_tekrar_bant_ici": 0,
+   "sure_tekrar_yine_disi": 5,
+   "teknik_ariza_yerine_gecen": 0,
+   "cozulmedi": 0,
+   "eksik": 0
+  },
+  "ek-in32-100n500-b0": {
+   "kosum": 5,
+   "temiz": 5,
+   "sure_tekrar_bant_ici": 0,
+   "sure_tekrar_yine_disi": 0,
+   "teknik_ariza_yerine_gecen": 0,
+   "cozulmedi": 0,
+   "eksik": 0
+  },
+  "ek-in32-100n500": {
+   "kosum": 115,
+   "temiz": 115,
+   "sure_tekrar_bant_ici": 0,
+   "sure_tekrar_yine_disi": 0,
+   "teknik_ariza_yerine_gecen": 0,
+   "cozulmedi": 0,
+   "eksik": 0
+  },
+  "ek-in32-200-b0": {
+   "kosum": 5,
+   "temiz": 5,
+   "sure_tekrar_bant_ici": 0,
+   "sure_tekrar_yine_disi": 0,
+   "teknik_ariza_yerine_gecen": 0,
+   "cozulmedi": 0,
+   "eksik": 0
+  },
+  "ek-in32-200": {
+   "kosum": 116,
+   "temiz": 44,
+   "sure_tekrar_bant_ici": 65,
+   "sure_tekrar_yine_disi": 6,
+   "teknik_ariza_yerine_gecen": 1,
+   "cozulmedi": 0,
+   "eksik": 0
+  }
+ },
+ "cozulmedi": []
+}

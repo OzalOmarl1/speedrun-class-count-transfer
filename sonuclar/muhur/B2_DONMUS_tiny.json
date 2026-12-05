@@ -1,0 +1,22 @@
+{
+  "sema": "b2_donmus/1",
+  "zaman": "2026-10-26T21:55:57",
+  "kume": "tiny",
+  "muhur_zaman": "2026-10-25T08:07:10",
+  "calismalar": [
+    {
+      "calisma": "tiny_T94",
+      "yol": "sonuclar/b2/tiny_T94/dondurulmus.json",
+      "sha256": "02d2d239dfcd99de68559055d38ecf198eba2717993569ee008b276043620df0",
+      "db_sha256": "77bee4336d46bf8e6cdabb9c33609c9b3ca73f57dc8dd9fa848b571c90bc00d7",
+      "konfig_ozet": "5d90b5153ea6",
+      "T": 107.0628,
+      "n_b2": 497,
+      "n_b2_gerceklesen": 174,
+      "gpu_sa_yaklasik": 7.960811827956991,
+      "azaltilmis": true,
+      "hatalar": []
+    }
+  ],
+  "toplam_gpu_sa_yaklasik": 7.960811827956991
+}

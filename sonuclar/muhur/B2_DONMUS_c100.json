@@ -1,0 +1,48 @@
+{
+  "sema": "b2_donmus/1",
+  "zaman": "2026-10-25T22:30:54",
+  "kume": "c100",
+  "muhur_zaman": "2026-10-25T08:07:10",
+  "calismalar": [
+    {
+      "calisma": "c100_T94",
+      "yol": "sonuclar/b2/c100_T94/dondurulmus.json",
+      "sha256": "25e80c14032a6828a5541e557c22cf95a29af6181e4d56be6c46b3bcc77ee3a2",
+      "db_sha256": "89a793d2c841b4c8cc0848bdae1a3cbd0ebfb90ef195c8355d193dfee6145024",
+      "konfig_ozet": "0e8e218e9343",
+      "T": 52.42,
+      "n_b2": 283,
+      "n_b2_gerceklesen": 284,
+      "gpu_sa_yaklasik": 7.066017094017093,
+      "azaltilmis": false,
+      "hatalar": []
+    },
+    {
+      "calisma": "c100_T94x05",
+      "yol": "sonuclar/b2/c100_T94x05/dondurulmus.json",
+      "sha256": "6b587f6ab579a36436789317f746c4d72952c47ed3523fb8d07af16eca0c41cf",
+      "db_sha256": "264f72829eb73289574270a771c57f176f4028edeb9832e37207cb6f6ab90563",
+      "konfig_ozet": "88ad1c464a62",
+      "T": 26.21,
+      "n_b2": 90,
+      "n_b2_gerceklesen": 90,
+      "gpu_sa_yaklasik": 1.6149375,
+      "azaltilmis": false,
+      "hatalar": []
+    },
+    {
+      "calisma": "c100_T94x2",
+      "yol": "sonuclar/b2/c100_T94x2/dondurulmus.json",
+      "sha256": "56fc25e4389b4038bf6f35c74ae6af9deed7482d9eb21abdacef2ca9a4645bbf",
+      "db_sha256": "f08024846e23651229b51c04450ad6812988231764c1f9c8fc39df0ae9860a00",
+      "konfig_ozet": "fd5c04638049",
+      "T": 104.84,
+      "n_b2": 124,
+      "n_b2_gerceklesen": 130,
+      "gpu_sa_yaklasik": 5.2356597222222225,
+      "azaltilmis": false,
+      "hatalar": []
+    }
+  ],
+  "toplam_gpu_sa_yaklasik": 13.916614316239315
+}

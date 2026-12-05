@@ -1,0 +1,972 @@
+{
+  "sema": "muhur_degerleri/1",
+  "zaman": "2026-10-25T08:02:03",
+  "kok": "E:\\yzmakaleuretimskill\\deney_workspace\\2-6-do-speedrun-recipes-transfer-adapting-cifar-10-f",
+  "aday": "B",
+  "baslangic": "2026-10-19T07:35:00",
+  "bitis": "2026-10-25T08:02:03",
+  "G": [
+    26.21,
+    52.42,
+    104.84
+  ],
+  "uyarilar": [],
+  "dosyalar": {
+    "n_dev": {
+      "yol": "sonuclar/muhur/n_dev.json",
+      "sha256": "b2f0f03cf718c547e5245e041470674d2e537fb63336926d0bf2dcb8d7c2cbb8"
+    },
+    "dev_sureler": {
+      "yol": "sonuclar/muhur/dev_sureler.json",
+      "sha256": "eda24bdfba34d75752131de1181408e9b34aab6a5710e8c53e00c1e5e9e166de"
+    }
+  },
+  "r_json": {
+    "cifar100": {
+      "yol": "sonuclar/r_hyp/R_cifar100_params.json",
+      "sha256": "75bfc770e87ede0b2597b26591167f37d53aa5151d46f5b837f074601e2a173d",
+      "veri": "cifar100"
+    },
+    "tiny": {
+      "yol": "sonuclar/r_hyp/R_tiny_params.json",
+      "sha256": "c161f35d73b64c92850bb8f3852d684bb5942d1465cceddd989642654b45317c",
+      "veri": "tinyimagenet32"
+    },
+    "in32": {
+      "yol": "sonuclar/r_hyp/R_in32_params.json",
+      "sha256": "41bd6faf1a40ed1d054396f0795f6ad83f8973be97a0f0346d4d6067e0c38cd6",
+      "veri": "imagenet32_100"
+    }
+  },
+  "r_ozet": {
+    "cifar100_G": [
+      {
+        "T": 26.21,
+        "epoch": 5.208147666289081,
+        "adim": 454,
+        "min_adim_muaf": false,
+        "hyp": {
+          "opt": {
+            "head_lr_mult": 10.0,
+            "lr": 23.0,
+            "batch_size": 512,
+            "train_epochs": 5.208147666289081
+          }
+        }
+      },
+      {
+        "T": 52.42,
+        "epoch": 10.612802401109024,
+        "adim": 924,
+        "min_adim_muaf": false,
+        "hyp": {
+          "opt": {
+            "head_lr_mult": 10.0,
+            "lr": 23.0,
+            "batch_size": 512,
+            "train_epochs": 10.612802401109024
+          }
+        }
+      },
+      {
+        "T": 104.84,
+        "epoch": 21.422111870748914,
+        "adim": 1864,
+        "min_adim_muaf": false,
+        "hyp": {
+          "opt": {
+            "head_lr_mult": 10.0,
+            "lr": 23.0,
+            "batch_size": 512,
+            "train_epochs": 21.422111870748914
+          }
+        }
+      }
+    ],
+    "cifar100": {
+      "psi": {
+        "m_literal": 10.0,
+        "m": 10.0,
+        "koruma_bagladi": false,
+        "lr": 23.0,
+        "batch_size": 512,
+        "genislik_izgara": 1.0
+      },
+      "etkin": {
+        "genislik_carpani": 1.0,
+        "batch_size": 512
+      },
+      "geri_cekilme": null,
+      "t_sabit_sn": 0.9529656414519361,
+      "t_epoch_sn": 4.849523473005568,
+      "adim_per_epoch": 87,
+      "atama_degistirme": {
+        "not": "n_c ataması öngörüsü (ON-KAYIT §3.2; KOŞULMAZ)",
+        "m": 10.0,
+        "m_literal": 10.0,
+        "lr": 22.999999999999996,
+        "batch_size": 512
+      }
+    },
+    "tiny": {
+      "psi": {
+        "m_literal": 20.0,
+        "m": 16.233454099638262,
+        "koruma_bagladi": true,
+        "lr": 28.336544839847143,
+        "batch_size": 512,
+        "genislik_izgara": 1.0
+      },
+      "etkin": {
+        "genislik_carpani": 1.0,
+        "batch_size": 512
+      },
+      "geri_cekilme": null,
+      "t_sabit_sn": 1.8617660451766842,
+      "t_epoch_sn": 9.754788595126143,
+      "adim_per_epoch": 175,
+      "atama_degistirme": {
+        "not": "n_c ataması öngörüsü (ON-KAYIT §3.2; KOŞULMAZ)",
+        "m": 10.0,
+        "m_literal": 10.0,
+        "lr": 22.999999999999996,
+        "batch_size": 512
+      }
+    },
+    "in32": {
+      "psi": {
+        "m_literal": 10.0,
+        "m": 10.0,
+        "koruma_bagladi": false,
+        "lr": 23.0,
+        "batch_size": 512,
+        "genislik_izgara": 1.0
+      },
+      "etkin": {
+        "genislik_carpani": 0.75,
+        "batch_size": 512
+      },
+      "geri_cekilme": "geri çekilme (1): (imagenet32_100, w=1, B=512) uygun değil → aynı B'de w=0.75",
+      "t_sabit_sn": 0.7267306703050157,
+      "t_epoch_sn": 9.899594754300086,
+      "adim_per_epoch": 237,
+      "atama_degistirme": {
+        "not": "n_c ataması öngörüsü (ON-KAYIT §3.2; KOŞULMAZ)",
+        "m": 3.862470745781995,
+        "m_literal": 3.862470745781995,
+        "lr": 17.27276521947248,
+        "batch_size": 512
+      }
+    },
+    "a_c": {
+      "m": 1.0,
+      "lr": 0.3010299956639812
+    },
+    "bilesenler": [
+      "H05",
+      "H09",
+      "H08"
+    ]
+  },
+  "n_dev": {
+    "n_dev": 497,
+    "gpu_sa": 13.568527777777778,
+    "duvar_sn_toplam": 48846.7,
+    "tekrar_sayisi": 0,
+    "sure_gecersiz_sayisi": 0,
+    "ek_dahil_n": 47,
+    "ek_dahil_gpu_sa": 0.9641666666666668,
+    "dislanan_sayi": {
+      "zaman_once": 173,
+      "onucus_seed": 60,
+      "rc_sifir_degil": 1,
+      "veri_degil": 41
+    },
+    "uyarilar": [],
+    "g_atama": {
+      "uygun": 497,
+      "dislanan": 0,
+      "egitim_sure_yok": 0,
+      "sure_gecersiz": 0,
+      "sure_gecerli_yok": 0,
+      "dislanan_oran": 0.0,
+      "uyari_esigi": 0.1,
+      "kural": "G atamasına yalnız sure_gecerli=1 ve egitim_sure_sn>0 koşumlar girer (N_dev/gpu_sa'ya hepsi sayılır)"
+    },
+    "g_dokum": {
+      "noktalar": [
+        {
+          "G": 26.21,
+          "n": 90,
+          "duvar_sn": 5472.499999999998,
+          "gpu_sa": 1.5201388888888885,
+          "gpu_sa_olcekli": 1.5201388888888887
+        },
+        {
+          "G": 52.42,
+          "n": 283,
+          "duvar_sn": 24542.29999999998,
+          "gpu_sa": 6.81730555555555,
+          "gpu_sa_olcekli": 6.817305555555551
+        },
+        {
+          "G": 104.84,
+          "n": 124,
+          "duvar_sn": 18831.9,
+          "gpu_sa": 5.231083333333333,
+          "gpu_sa_olcekli": 5.231083333333336
+        }
+      ],
+      "atanamayan": 0,
+      "kural": "log-en yakın G, eşitlikte küçük (b2_tpe.pareto_pay ile aynı); yalnız sure_gecerli=1 koşumlar"
+    }
+  },
+  "pareto_pay": {
+    "G": [
+      26.21,
+      52.42,
+      104.84
+    ],
+    "dev_sayim": [
+      90,
+      283,
+      124
+    ],
+    "dev_toplam": 497,
+    "oran": [
+      0.18108651911468812,
+      0.5694164989939637,
+      0.24949698189134809
+    ],
+    "pay": [
+      90,
+      283,
+      124
+    ],
+    "toplam": 497,
+    "deneme": [
+      20,
+      117,
+      37
+    ],
+    "yuvarlama": "tavan",
+    "yetersiz": [],
+    "taban": 70,
+    "taban_ek": 0,
+    "pay_tabansiz": [
+      90,
+      283,
+      124
+    ],
+    "aktarim": []
+  },
+  "b2_plan": {
+    "komutlar": [
+      {
+        "G": 52.42,
+        "calisma": "c100_T94",
+        "n_b2": 283,
+        "deneme": 117,
+        "gpu_sa_hedef": 6.818,
+        "komut": "\"$PY\" $WS/scripts/b2_tpe.py ara --kip gercek --calisma c100_T94 --n-b2 283 --T 52.42 --kalibrasyon $WS/sonuclar/kalibrasyon/butce_kalibrasyon.json --gpu-sa-hedef 6.818 --head-lr-m-yildiz 10 --head-lr-m-max-test 40",
+        "izle": "\"$PY\" $SK/kuyruk.py --kok $WS izle b2-c100_T94"
+      },
+      {
+        "G": 26.21,
+        "calisma": "c100_T94x05",
+        "n_b2": 90,
+        "deneme": 20,
+        "gpu_sa_hedef": 1.521,
+        "komut": "\"$PY\" $WS/scripts/b2_tpe.py ara --kip gercek --calisma c100_T94x05 --n-b2 90 --T 26.21 --kalibrasyon $WS/sonuclar/kalibrasyon/butce_kalibrasyon.json --gpu-sa-hedef 1.521 --head-lr-m-yildiz 10 --head-lr-m-max-test 40 --ek-baslangic $WS/sonuclar/b2/c100_T94/dondurulmus.json",
+        "izle": "\"$PY\" $SK/kuyruk.py --kok $WS izle b2-c100_T94x05"
+      },
+      {
+        "G": 104.84,
+        "calisma": "c100_T94x2",
+        "n_b2": 124,
+        "deneme": 37,
+        "gpu_sa_hedef": 5.232,
+        "komut": "\"$PY\" $WS/scripts/b2_tpe.py ara --kip gercek --calisma c100_T94x2 --n-b2 124 --T 104.84 --kalibrasyon $WS/sonuclar/kalibrasyon/butce_kalibrasyon.json --gpu-sa-hedef 5.232 --head-lr-m-yildiz 10 --head-lr-m-max-test 40 --ek-baslangic $WS/sonuclar/b2/c100_T94/dondurulmus.json",
+        "izle": "\"$PY\" $SK/kuyruk.py --kok $WS izle b2-c100_T94x2"
+      }
+    ],
+    "tahmin": [
+      {
+        "G": 52.42,
+        "calisma": "c100_T94",
+        "sayi_esitligi_gpu_sa": 6.8413949744797735,
+        "gpu_sa_hedef": 6.818,
+        "tahmin_gpu_sa": 6.8413949744797735,
+        "ort_duvar_sn_gelistirme": 86.72190812720841
+      },
+      {
+        "G": 26.21,
+        "calisma": "c100_T94x05",
+        "sayi_esitligi_gpu_sa": 1.5201388888888885,
+        "gpu_sa_hedef": 1.521,
+        "tahmin_gpu_sa": 1.521,
+        "ort_duvar_sn_gelistirme": 60.805555555555536
+      },
+      {
+        "G": 104.84,
+        "calisma": "c100_T94x2",
+        "sayi_esitligi_gpu_sa": 5.231083333333333,
+        "gpu_sa_hedef": 5.232,
+        "tahmin_gpu_sa": 5.232,
+        "ort_duvar_sn_gelistirme": 151.87016129032259
+      }
+    ],
+    "toplam_tahmin_gpu_sa": 13.594394974479773,
+    "not": "her G AYRI çalışma, SIRAYLA (aynı GPU'da ikinci eğitim yok); ½T/2T T_94 dondurulmus.json yazıldıktan SONRA"
+  },
+  "uzay": {
+    "m_yildiz": 10.0,
+    "c100": {
+      "uzay_ozeti": "8c23ee5be6b5afec",
+      "head_lr_ust": 40.0,
+      "kapsanmayan": [],
+      "yol": "sonuclar/muhur/b2_uzay_c100.json",
+      "sha256": "e277ab044bd74f6c03aeb9c76d96b3d1355e3446e32853142223b145f5cb7dfb"
+    },
+    "tiny": {
+      "uzay_ozeti": "8c23ee5be6b5afec",
+      "head_lr_ust": 40.0,
+      "kapsanmayan": [],
+      "yol": "sonuclar/muhur/b2_uzay_tiny.json",
+      "sha256": "d53c42946885b9a18ff8f30a6b3625eeda99e63f59a37cd81b06f17a6d499cdd"
+    },
+    "in32_kapsama_c100_uzayi": []
+  },
+  "kalibrasyon": {
+    "butce_kalibrasyon.json": {
+      "yol": "sonuclar/kalibrasyon/butce_kalibrasyon.json",
+      "sha256": "8671756ecceed6895b87e6494a7d11ddc6a945f058c23647c1012d095384b56d",
+      "beklenen": "8671756ecceed6895b87e6494a7d11ddc6a945f058c23647c1012d095384b56d",
+      "ayni": true
+    },
+    "hucre_uygunluk.json": {
+      "yol": "sonuclar/kalibrasyon/hucre_uygunluk.json",
+      "sha256": "0b82e28a7f1915b802b1bf2992a81151184caaa90ee652e7218ebfae46d52e0c",
+      "beklenen": "0b82e28a7f1915b802b1bf2992a81151184caaa90ee652e7218ebfae46d52e0c",
+      "ayni": true
+    }
+  },
+  "sigma": {
+    "hucreler": [
+      {
+        "hucre": "B0_ab94 @T_94 (100–104 ∪ 200–214)",
+        "n": 20,
+        "df": 19,
+        "ort": 0.6955499857664108,
+        "sd_pp": 0.28726439060940634,
+        "F": 0.7073874071376458,
+        "p_F": 0.7990692884275518,
+        "esik": 0.008333333333333333
+      },
+      {
+        "hucre": "H03_ep0p5x @½T_94 (200–214)",
+        "n": 15,
+        "df": 14,
+        "ort": 0.6146533211072286,
+        "sd_pp": 0.4250348557314268,
+        "F": 1.8806082472626282,
+        "p_F": 0.04218443781089999,
+        "esik": 0.008333333333333333
+      },
+      {
+        "hucre": "H03_ep2x @2T_94 (200–214)",
+        "n": 15,
+        "df": 14,
+        "ort": 0.7251999855041504,
+        "sd_pp": 0.3005701942025085,
+        "F": 0.8000564579340612,
+        "p_F": 0.6662122325864832,
+        "esik": 0.008333333333333333
+      },
+      {
+        "hucre": "H11_B_g05 @26.21 (300–314)",
+        "n": 15,
+        "df": 14,
+        "ort": 0.6753599882125855,
+        "sd_pp": 0.35554356895422856,
+        "F": 1.1904558994129353,
+        "p_F": 0.3004749991278954,
+        "esik": 0.008333333333333333
+      },
+      {
+        "hucre": "H11_B_g1 @52.42 (300–314)",
+        "n": 15,
+        "df": 14,
+        "ort": 0.7224266489346822,
+        "sd_pp": 0.35967173962567206,
+        "F": 1.2246169251027894,
+        "p_F": 0.27620504214318464,
+        "esik": 0.008333333333333333
+      },
+      {
+        "hucre": "H11_B_g2 @104.84 (300–314)",
+        "n": 15,
+        "df": 14,
+        "ort": 0.7419733166694641,
+        "sd_pp": 0.23771167972622695,
+        "F": 0.4739073227937137,
+        "p_F": 0.9401900025193813,
+        "esik": 0.008333333333333333
+      }
+    ],
+    "havuz_sd_pp": 0.33070915306187404,
+    "s_star_pp": 0.33070915306187404,
+    "s_star_kaynak": "havuz",
+    "buyuk": [],
+    "sigma_d_hat_pp": 0.4676933694610221,
+    "n_hat": 36,
+    "n": 40,
+    "kullaniciya_bildir": false,
+    "karar": "n̂ = 36 ≤ 40 → n = 40 (aşağı çekilmez)",
+    "kaynak_kosumlar": [
+      {
+        "hucre": "B0_ab94 @T_94 (100–104 ∪ 200–214)",
+        "varyant": "B0_ab94",
+        "seedler": [
+          100,
+          214
+        ],
+        "run_id": [
+          "20261019-130827_B0_ab94_s100",
+          "20261019-133017_B0_ab94_s101",
+          "20261019-134017_B0_ab94_s102",
+          "20261019-135007_B0_ab94_s103",
+          "20261019-135948_B0_ab94_s104",
+          "20261019-140627_B0_ab94_s200",
+          "20261019-143127_B0_ab94_s201",
+          "20261019-144248_B0_ab94_s202",
+          "20261019-145418_B0_ab94_s203",
+          "20261019-150538_B0_ab94_s204",
+          "20261019-151618_B0_ab94_s205",
+          "20261019-152648_B0_ab94_s206",
+          "20261019-153609_B0_ab94_s207",
+          "20261019-160140_B0_ab94_s208",
+          "20261019-161331_B0_ab94_s209",
+          "20261019-162540_B0_ab94_s210",
+          "20261019-163741_B0_ab94_s211",
+          "20261019-164851_B0_ab94_s212",
+          "20261019-165901_B0_ab94_s213",
+          "20261019-170821_B0_ab94_s214"
+        ],
+        "rc_disi_yok_sayilan": []
+      },
+      {
+        "hucre": "H03_ep0p5x @½T_94 (200–214)",
+        "varyant": "H03_ep0p5x",
+        "seedler": [
+          200,
+          214
+        ],
+        "run_id": [
+          "20261019-140928_H03_ep0p5x_s200",
+          "20261019-142118_H03_ep0p5x_s201",
+          "20261019-143257_H03_ep0p5x_s202",
+          "20261019-145718_H03_ep0p5x_s203",
+          "20261019-150838_H03_ep0p5x_s204",
+          "20261019-151919_H03_ep0p5x_s205",
+          "20261019-152948_H03_ep0p5x_s206",
+          "20261019-153920_H03_ep0p5x_s207",
+          "20261019-155119_H03_ep0p5x_s208",
+          "20261019-160310_H03_ep0p5x_s209",
+          "20261019-162840_H03_ep0p5x_s210",
+          "20261019-164041_H03_ep0p5x_s211",
+          "20261019-165150_H03_ep0p5x_s212",
+          "20261019-170201_H03_ep0p5x_s213",
+          "20261019-171121_H03_ep0p5x_s214"
+        ],
+        "rc_disi_yok_sayilan": []
+      },
+      {
+        "hucre": "H03_ep2x @2T_94 (200–214)",
+        "varyant": "H03_ep2x",
+        "seedler": [
+          200,
+          214
+        ],
+        "run_id": [
+          "20261019-141357_H03_ep2x_s200",
+          "20261019-142557_H03_ep2x_s201",
+          "20261019-143717_H03_ep2x_s202",
+          "20261019-144848_H03_ep2x_s203",
+          "20261019-150008_H03_ep2x_s204",
+          "20261019-151048_H03_ep2x_s205",
+          "20261019-153349_H03_ep2x_s206",
+          "20261019-154400_H03_ep2x_s207",
+          "20261019-155550_H03_ep2x_s208",
+          "20261019-160740_H03_ep2x_s209",
+          "20261019-161951_H03_ep2x_s210",
+          "20261019-163151_H03_ep2x_s211",
+          "20261019-164311_H03_ep2x_s212",
+          "20261019-170602_H03_ep2x_s213",
+          "20261019-171522_H03_ep2x_s214"
+        ],
+        "rc_disi_yok_sayilan": []
+      },
+      {
+        "hucre": "H11_B_g05",
+        "varyant": "H11_B_g05",
+        "seedler": [
+          300,
+          314
+        ],
+        "run_id": [
+          "20261025-034307_H11_B_g05_s300",
+          "20261025-035757_H11_B_g05_s301",
+          "20261025-041157_H11_B_g05_s302",
+          "20261025-042457_H11_B_g05_s303",
+          "20261025-045437_H11_B_g05_s304",
+          "20261025-050828_H11_B_g05_s305",
+          "20261025-052128_H11_B_g05_s306",
+          "20261025-053528_H11_B_g05_s307",
+          "20261025-054907_H11_B_g05_s308",
+          "20261025-060148_H11_B_g05_s309",
+          "20261025-061628_H11_B_g05_s310",
+          "20261025-063018_H11_B_g05_s311",
+          "20261025-064318_H11_B_g05_s312",
+          "20261025-071308_H11_B_g05_s313",
+          "20261025-072658_H11_B_g05_s314"
+        ],
+        "rc_disi_yok_sayilan": []
+      },
+      {
+        "hucre": "H11_B_g1",
+        "varyant": "H11_B_g1",
+        "seedler": [
+          300,
+          314
+        ],
+        "run_id": [
+          "20261025-034407_H11_B_g1_s300",
+          "20261025-035857_H11_B_g1_s301",
+          "20261025-041257_H11_B_g1_s302",
+          "20261025-042557_H11_B_g1_s303",
+          "20261025-044018_H11_B_g1_s304",
+          "20261025-050928_H11_B_g1_s305",
+          "20261025-052228_H11_B_g1_s306",
+          "20261025-053628_H11_B_g1_s307",
+          "20261025-055008_H11_B_g1_s308",
+          "20261025-060248_H11_B_g1_s309",
+          "20261025-061728_H11_B_g1_s310",
+          "20261025-063118_H11_B_g1_s311",
+          "20261025-064418_H11_B_g1_s312",
+          "20261025-065848_H11_B_g1_s313",
+          "20261025-072758_H11_B_g1_s314"
+        ],
+        "rc_disi_yok_sayilan": []
+      },
+      {
+        "hucre": "H11_B_g2",
+        "varyant": "H11_B_g2",
+        "seedler": [
+          300,
+          314
+        ],
+        "run_id": [
+          "20261025-034537_H11_B_g2_s300",
+          "20261025-040027_H11_B_g2_s301",
+          "20261025-041428_H11_B_g2_s302",
+          "20261025-042727_H11_B_g2_s303",
+          "20261025-044147_H11_B_g2_s304",
+          "20261025-045537_H11_B_g2_s305",
+          "20261025-052357_H11_B_g2_s306",
+          "20261025-053758_H11_B_g2_s307",
+          "20261025-055137_H11_B_g2_s308",
+          "20261025-060418_H11_B_g2_s309",
+          "20261025-061858_H11_B_g2_s310",
+          "20261025-063248_H11_B_g2_s311",
+          "20261025-064548_H11_B_g2_s312",
+          "20261025-070018_H11_B_g2_s313",
+          "20261025-071408_H11_B_g2_s314"
+        ],
+        "rc_disi_yok_sayilan": []
+      }
+    ]
+  },
+  "n_uc": {
+    "girdi": {
+      "err_yarimT": 0.3853466788927714,
+      "err_ikiT": 0.27480001449584956,
+      "sd_yarimT": 0.004250348557314268,
+      "sd_ikiT": 0.0030057019420250855,
+      "delta_rel": 0.00982961992136304,
+      "rng_seed": 20261019,
+      "kaynak": "H03_ep0p5x / H03_ep2x 200–214 (B0 vekili; ON-KAYIT §5)"
+    },
+    "sd_d_rel": 0.021931730400443446,
+    "sd_r_yarimT": 0.015566080277349525,
+    "sd_r_ikiT": 0.015461952631814335,
+    "formul_n": 69,
+    "n_uc": 69,
+    "kullaniciya_bildir": false,
+    "karar": "formül 69 ≤ 69 → n_uç = 69 (aşağı çekilmez)"
+  },
+  "tur4": {
+    "hucreler": {
+      "A_g05": {
+        "aday": "A",
+        "G": 26.21,
+        "rc0": 15,
+        "rc_disi": [],
+        "sure_gecersiz": [],
+        "bant_disi": [],
+        "iraksama": [],
+        "seedler": [
+          300,
+          301,
+          302,
+          303,
+          304,
+          305,
+          306,
+          307,
+          308,
+          309,
+          310,
+          311,
+          312,
+          313,
+          314
+        ],
+        "duvar_sn": 1169.1000000000001,
+        "eksik_seed": [],
+        "cift_seed": []
+      },
+      "A_g1": {
+        "aday": "A",
+        "G": 52.42,
+        "rc0": 17,
+        "rc_disi": [],
+        "sure_gecersiz": [],
+        "bant_disi": [],
+        "iraksama": [],
+        "seedler": [
+          300,
+          301,
+          302,
+          303,
+          304,
+          305,
+          306,
+          307,
+          308,
+          309,
+          310,
+          311,
+          312,
+          313,
+          314,
+          900,
+          901
+        ],
+        "duvar_sn": 1675.6,
+        "eksik_seed": [],
+        "cift_seed": []
+      },
+      "A_g2": {
+        "aday": "A",
+        "G": 104.84,
+        "rc0": 15,
+        "rc_disi": [],
+        "sure_gecersiz": [],
+        "bant_disi": [],
+        "iraksama": [],
+        "seedler": [
+          300,
+          301,
+          302,
+          303,
+          304,
+          305,
+          306,
+          307,
+          308,
+          309,
+          310,
+          311,
+          312,
+          313,
+          314
+        ],
+        "duvar_sn": 2351.5000000000005,
+        "eksik_seed": [],
+        "cift_seed": []
+      },
+      "B_g05": {
+        "aday": "B",
+        "G": 26.21,
+        "rc0": 15,
+        "rc_disi": [],
+        "sure_gecersiz": [],
+        "bant_disi": [],
+        "iraksama": [],
+        "seedler": [
+          300,
+          301,
+          302,
+          303,
+          304,
+          305,
+          306,
+          307,
+          308,
+          309,
+          310,
+          311,
+          312,
+          313,
+          314
+        ],
+        "duvar_sn": 851.8,
+        "eksik_seed": [],
+        "cift_seed": []
+      },
+      "B_g1": {
+        "aday": "B",
+        "G": 52.42,
+        "rc0": 17,
+        "rc_disi": [],
+        "sure_gecersiz": [],
+        "bant_disi": [],
+        "iraksama": [],
+        "seedler": [
+          300,
+          301,
+          302,
+          303,
+          304,
+          305,
+          306,
+          307,
+          308,
+          309,
+          310,
+          311,
+          312,
+          313,
+          314,
+          900,
+          901
+        ],
+        "duvar_sn": 1471.1999999999998,
+        "eksik_seed": [],
+        "cift_seed": []
+      },
+      "B_g2": {
+        "aday": "B",
+        "G": 104.84,
+        "rc0": 15,
+        "rc_disi": [],
+        "sure_gecersiz": [],
+        "bant_disi": [],
+        "iraksama": [],
+        "seedler": [
+          300,
+          301,
+          302,
+          303,
+          304,
+          305,
+          306,
+          307,
+          308,
+          309,
+          310,
+          311,
+          312,
+          313,
+          314
+        ],
+        "duvar_sn": 2054.3999999999996,
+        "eksik_seed": [],
+        "cift_seed": []
+      },
+      "C_g05": {
+        "aday": "C",
+        "G": 26.21,
+        "rc0": 15,
+        "rc_disi": [],
+        "sure_gecersiz": [],
+        "bant_disi": [],
+        "iraksama": [],
+        "seedler": [
+          300,
+          301,
+          302,
+          303,
+          304,
+          305,
+          306,
+          307,
+          308,
+          309,
+          310,
+          311,
+          312,
+          313,
+          314
+        ],
+        "duvar_sn": 851.3,
+        "eksik_seed": [],
+        "cift_seed": []
+      },
+      "C_g1": {
+        "aday": "C",
+        "G": 52.42,
+        "rc0": 15,
+        "rc_disi": [],
+        "sure_gecersiz": [],
+        "bant_disi": [],
+        "iraksama": [],
+        "seedler": [
+          300,
+          301,
+          302,
+          303,
+          304,
+          305,
+          306,
+          307,
+          308,
+          309,
+          310,
+          311,
+          312,
+          313,
+          314
+        ],
+        "duvar_sn": 1299.1999999999998,
+        "eksik_seed": [],
+        "cift_seed": []
+      },
+      "C_g2": {
+        "aday": "C",
+        "G": 104.84,
+        "rc0": 15,
+        "rc_disi": [],
+        "sure_gecersiz": [],
+        "bant_disi": [],
+        "iraksama": [],
+        "seedler": [
+          300,
+          301,
+          302,
+          303,
+          304,
+          305,
+          306,
+          307,
+          308,
+          309,
+          310,
+          311,
+          312,
+          313,
+          314
+        ],
+        "duvar_sn": 2052.7,
+        "eksik_seed": [],
+        "cift_seed": []
+      }
+    },
+    "dusen_aday_iraksama": [],
+    "gpu_sa": 3.8268888888888886,
+    "secilen_aday_iraksama": false
+  },
+  "tahlil": {
+    "yol": "sonuclar/tahlil-tur4.md",
+    "sha256": "ad60e7bacc56cc24441d01801ddf8aa3f8955e35191233d238d1d0b3a566d2ea"
+  },
+  "on_kayit": {
+    "yol": "hipotezler/ON-KAYIT-TASLAK.md",
+    "sha256_hazirla_ani": "e71c3b99bf142f74187736a22dbb47b7092c4a40cc61ff244a3b056a9fbf64b0",
+    "isaretler": [
+      {
+        "satir": 6,
+        "adet": 1,
+        "baglam": "ÖNCE yazılır (prompt §5.3 \"Ön kayıt\"). `[MÜHÜR-ÖNCESİ: …]` ile işaretli her alan"
+      },
+      {
+        "satir": 15,
+        "adet": 1,
+        "baglam": "σ̂_d / s\\* / n̂, sha256) **`[MÜHÜR-ÖNCESİ: H11 sonrası]`** olarak AÇIK. Bu revizyon hiçbir test kümesi ya da hedef-ver"
+      },
+      {
+        "satir": 93,
+        "adet": 1,
+        "baglam": "py durum` dökümü; mühürde sayı yazılır `[MÜHÜR-ÖNCESİ — K4 SONUCUNA BAĞLI: N_dev = …"
+      },
+      {
+        "satir": 94,
+        "adet": 1,
+        "baglam": "yalnız KAL2 ek-dahil, 0.964 GPU-sa)]`. `[MÜHÜR-ÖNCESİ: H11 sonrası — N_dev (n_dev_say.py --baslangic"
+      },
+      {
+        "satir": 118,
+        "adet": 1,
+        "baglam": "için kuru). Kesin dosya seçilen adayla `[MÜHÜR-ÖNCESİ: H11 sonrası]` | log-düzgün |"
+      },
+      {
+        "satir": 231,
+        "adet": 1,
+        "baglam": "(birincil öngörü: A reddedilir). Sonuç `[MÜHÜR-ÖNCESİ: H11 sonrası — A seçilmezse \"K-ataması yanlışlandı, genişlik Φ_T'de reçete ("
+      },
+      {
+        "satir": 260,
+        "adet": 1,
+        "baglam": " sınıfı). Mühür anındaki son doğrulama `[MÜHÜR-ÖNCESİ: H11 sonrası]`."
+      },
+      {
+        "satir": 261,
+        "adet": 1,
+        "baglam": "- `[MÜHÜR-ÖNCESİ — K4 SONUCUNA BAĞLI: R'nin son formülü, a_c değerleri, sürücü atamaları, her"
+      },
+      {
+        "satir": 278,
+        "adet": 1,
+        "baglam": "  `[MÜHÜR-ÖNCESİ: H11 sonrası — seçilen aday (R = A / B / C), a_c listesi (m: 1; lr: 0.30103 "
+      },
+      {
+        "satir": 354,
+        "adet": 1,
+        "baglam": "  `[MÜHÜR-ÖNCESİ — K4 SONUCUNA BAĞLI: σ̂_d, s*, hücre listesi, n̂ ve kesin n]`"
+      },
+      {
+        "satir": 358,
+        "adet": 1,
+        "baglam": "  `[MÜHÜR-ÖNCESİ: H11 sonrası — seçilen adayın @G hücreleri (300–314, df 14) eklenerek σ̂_d /"
+      },
+      {
+        "satir": 537,
+        "adet": 1,
+        "baglam": "   `[MÜHÜR-ÖNCESİ: H11 sonrası — tur 4 koşum sapmaları (ıraksama/aday düşmesi, süre bandı ±%5 "
+      },
+      {
+        "satir": 586,
+        "adet": 1,
+        "baglam": "`[MÜHÜR-ÖNCESİ — K4 SONUCUNA BAĞLI: dosyanın son hâlinin sha256'sı, tarih-saat, N_dev (n_de"
+      },
+      {
+        "satir": 590,
+        "adet": 1,
+        "baglam": " (2026-10-25) `[R-2026-10-25]` — hepsi `[MÜHÜR-ÖNCESİ: H11 sonrası]`:**"
+      }
+    ]
+  },
+  "metin_onerileri": {
+    "§2.3_N_dev": "**N_dev = 497** (`n_dev_say.py --baslangic 2026-10-19T07:35:00 --bitis 2026-10-25T08:02:03 --G 26.21 52.42 104.84`; KAL2 ek-dahil 47 koşum / 0.964 GPU-sa; tekrar 0; süre-geçersiz 0); geliştirme GPU-sa **13.57**; G dökümü ½T/T/2T 90 / 283 / 124 koşum (1.52 / 6.82 / 5.23 GPU-sa, ölçekli); `b2_tpe.py pareto-pay` (tavan, taban 70): pay **90 / 283 / 124** (toplam 497, taban_ek 0), deneme (N−50)/2 = 20 / 117 / 37; aktarım G: yok. `sonuclar/muhur/n_dev.json` sha256 b2f0f03c…",
+    "§2.3_uzay": "Mühür anı (`b2_tpe.py uzay --head-lr-m-yildiz 10 --head-lr-m-max-test 40`): u = 40, uzay_ozeti **8c23ee5be6b5afec** (kapsama R_cifar100: tam, rc=0); B2-hedef Tiny `--hedef-genislet R_tiny_params.json`: uzay_ozeti 8c23ee5be6b5afec (kapsama R_tiny: tam, rc=0). Dosyalar `sonuclar/muhur/b2_uzay_c100.json`, `b2_uzay_tiny.json` (sha256 MUHUR.txt).",
+    "§3.1_sha": "Mühür anı doğrulaması: `butce_kalibrasyon.json` 8671756e… (ön-kayıttakiyle AYNI); `hucre_uygunluk.json` 0b82e28a… (ön-kayıttakiyle AYNI); gömülü uygunluk tablosu `test_r_hyp_uret.py` F sınıfıyla denetlendi.",
+    "§3.2_H04": "H11'de A seçilmedi → **K-ataması yanlışlandı, genişlik Φ_T'de reçete (w = 1)**",
+    "§3.2_R": "**R = B** = {H05, H09, H08} (H11 §3 S0–S3, tahlil sonuclar/tahlil-tur4.md); a_c: m 1.00000, lr 0.30103; bütün sürücüler K, n_c terimi yok; Ş1 etkin koruma m·lr/11.5 ≤ 40. R JSON'ları (`r_hyp_uret.py hepsi --aday B --cikti-dir sonuclar/r_hyp`): `R_cifar100_params.json` 75bfc770…, `R_tiny_params.json` c161f35d…, `R_in32_params.json` 41bd6faf…. CIFAR-100 @G: E 5.2081 / 10.6128 / 21.4221, adım 454 / 924 / 1864.",
+    "§5_sigma": "Mühür (H11 R = B): hücre std'leri (pp): B0_ab94 @T_94 (100–104 ∪ 200–214) 0.287 (df 19, F 0.71, p 0.799); H03_ep0p5x @½T_94 (200–214) 0.425 (df 14, F 1.88, p 0.0422); H03_ep2x @2T_94 (200–214) 0.301 (df 14, F 0.80, p 0.666); H11_B_g05 @26.21 (300–314) 0.356 (df 14, F 1.19, p 0.3); H11_B_g1 @52.42 (300–314) 0.360 (df 14, F 1.22, p 0.276); H11_B_g2 @104.84 (300–314) 0.238 (df 14, F 0.47, p 0.94). F eşiği 0.05/6: anlamlı büyük hücre yok → s* = 0.331 pp (havuz) → σ̂_d = 0.468 pp → n̂ = 36 → **n̂ = 36 ≤ 40 → n = 40 (aşağı çekilmez)**.",
+    "§5_n_uc": "n_uç denetimi (H03 0.5×/2× 200–214): err 0.3853 / 0.2748, sd 0.425 / 0.301 pp → sd(d_rel) 0.02193 → formül 69 → **formül 69 ≤ 69 → n_uç = 69 (aşağı çekilmez)**.",
+    "§10_24_tur4": "Tur 4 (H11) koşum dökümü: bütün hücreler 15/15 rc=0, sure_gecerli=1, süre G ±%5 içinde, ıraksama yok; ıraksamayla düşen aday: yok; seçilen aday R = B; tur 4 GPU-sa 3.83. (Tahlilci kesin kararlarının şef hamından farkı ve A @ ½T doldurucu durumu elle eklenir.)",
+    "§13": "Mühür: `muhur.py muhurle` → `sonuclar/muhur/MUHUR.json` + `MUHUR.txt` (bu dosyanın son hâlinin sha256'sı dosyanın içine yazılamaz → MUHUR.txt'de), tarih-saat = MUHUR.json:zaman; N_dev, G payları, R JSON sha'ları, σ̂_d/s*/n̂/n, n_uç yukarıdaki satırlarda. Mühürden sonraki her değişiklik §10'a sapma satırı.",
+    "baslik": "Satır 1 'TASLAK … MÜHÜRLENMEDİ' → 'MÜHÜRLÜ ön kayıt (2026-10-xx; sha256 MUHUR.txt)'; satır 6 ve 13'teki işaret adı ('`[MÜHÜR-ÖNCESİ: …]`') köşeli parantezsiz yeniden ifade edilmeli (kontrol işaret sayar)."
+  }
+}
