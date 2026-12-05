@@ -1,0 +1,79 @@
+{
+  "_aciklama": "ÖN-KAYIT (K5 hedef imagenet32_200 aşama 1/2; koşumdan ÖNCE). T_94^hedef = bu 5 koşumun sure_gecerli=1 MEDYAN egitim_sure_sn'si (ON-KAYIT §4); doğrulukları final analizine B0 kolu olarak girer, HİÇBİR seçim için okunmaz. Satırlar --konsol-maske (§1 birlikte-açılma).",
+  "metrik": "egitim_sure_sn",
+  "yon": "min",
+  "_hucreler": {
+    "B0_FINAL_in32_200_T94h": {
+      "G": null,
+      "beklenen_sn": 118.826,
+      "bant": [
+        106.943,
+        130.708
+      ],
+      "n": 5,
+      "seed": [
+        2000,
+        2004
+      ],
+      "hyp": null
+    }
+  },
+  "asama": {
+    "2": {
+      "aciklama": "İLK B0 seed 2000 (FİNAL; atılmaz). YALNIZ süre/termal (hedef doğruluğu okunmaz)",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu (K5 kural nan_kes=false → ıraksama ÖLDÜRÜLMEZ; NaN metrik = köprü/metrik hatası)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 106.943,
+          "ust": 130.708,
+          "kaynak": "P: B0 9.9 ep imagenet32_200 kalibrasyon öngörüsü 118.83 s ±%10 (KAL2 uydurma bağıl RMS %0.57, maks %2.6 — ON-KAYIT §3.2; ±%10 ≈ 4× maks artık). T_94^hedef BU koşumlarla tanımlanır; bant dışı = WDDM taşması/termal → teşhis"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "sure_gecerli",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "ON-KAYIT §8 termal geçerlilik: sure_gecerli=0 (termal askı / GPU'da başka süreç) → süre analizine girmez; doğruluk geçerli, AYNI seed/ayarla süre için bir kez yeniden koşum (denetle → süre-tekrar). Kapıda İHLAL = dur + şef"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 1,
+          "kaynak": "mekanik: aşamadaki satır sayısı kadar başarılı koşum"
+        }
+      ]
+    },
+    "3": {
+      "aciklama": "B0 seed 2001–2004: süre/termal. Doğruluk denetimi YALNIZ k5-in32_200 bittikten SONRA (`denetle --kuyruk k5-...-b0 --dogruluk`, yalnız GEÇTİ/İHLAL)",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu (K5 kural nan_kes=false → ıraksama ÖLDÜRÜLMEZ; NaN metrik = köprü/metrik hatası)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 106.943,
+          "ust": 130.708,
+          "kaynak": "P: B0 9.9 ep imagenet32_200 kalibrasyon öngörüsü 118.83 s ±%10 (KAL2 uydurma bağıl RMS %0.57, maks %2.6 — ON-KAYIT §3.2; ±%10 ≈ 4× maks artık). T_94^hedef BU koşumlarla tanımlanır; bant dışı = WDDM taşması/termal → teşhis"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "sure_gecerli",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "ON-KAYIT §8 termal geçerlilik: sure_gecerli=0 (termal askı / GPU'da başka süreç) → süre analizine girmez; doğruluk geçerli, AYNI seed/ayarla süre için bir kez yeniden koşum (denetle → süre-tekrar). Kapıda İHLAL = dur + şef"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 5,
+          "kaynak": "T_94^hedef: ilk 5 B0 final seed'i"
+        }
+      ]
+    }
+  }
+}

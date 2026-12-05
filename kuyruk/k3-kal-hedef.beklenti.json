@@ -1,0 +1,67 @@
+{
+  "_aciklama": "ÖN-KAYIT (2026-10-14): B2-KURULUM §5-5 hedef veri kalibrasyonu: Tiny n_deger=10 000 için tta × w sabit kayıtları (batch 1024, 3 epoch, ×2). t_adim(w,B) CIFAR-100 KAL satırlarıyla ORTAK uydurulur (uydur --desen '^KAL_' tek çağrı). IN32-100 n_deger=5 000 = CIFAR-100 → ek kayıt yok. YALNIZ MEKANİK kurallar; derle kararından bağımsız.",
+  "metrik": "val_acc",
+  "yon": "max",
+  "asama": {
+    "1": {
+      "aciklama": "DUMAN: KAL_tiny_w1_b1024_t2_e3 (Tiny veri yolu GPU'da)",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu olmalı (NaN/Inf = ıraksama/hata)"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.02,
+          "ust": 1.0,
+          "kaynak": "mekanik alt sınır: Tiny-ImageNet-32 şans 1/200 = 0.005 + pay; KISALTILMIŞ (3 epoch) kalibrasyon koşumu — yalnız süre ölçümü, bilimsel bant UYGULANMAZ"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 1,
+          "kaynak": "mekanik: aşamadaki satır sayısı kadar başarılı koşum"
+        }
+      ]
+    },
+    "2": {
+      "aciklama": "TEKRAR 1 (kalan 11 nokta)",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu olmalı (NaN/Inf = ıraksama/hata)"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.02,
+          "ust": 1.0,
+          "kaynak": "mekanik alt sınır: Tiny-ImageNet-32 şans 1/200 = 0.005 + pay; KISALTILMIŞ (3 epoch) kalibrasyon koşumu — yalnız süre ölçümü, bilimsel bant UYGULANMAZ"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 11,
+          "kaynak": "mekanik: aşamadaki satır sayısı kadar başarılı koşum"
+        }
+      ]
+    },
+    "3": {
+      "aciklama": "TEKRAR 2 (12 nokta, ters sıra)",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu olmalı (NaN/Inf = ıraksama/hata)"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.02,
+          "ust": 1.0,
+          "kaynak": "mekanik alt sınır: Tiny-ImageNet-32 şans 1/200 = 0.005 + pay; KISALTILMIŞ (3 epoch) kalibrasyon koşumu — yalnız süre ölçümü, bilimsel bant UYGULANMAZ"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 12,
+          "kaynak": "mekanik: aşamadaki satır sayısı kadar başarılı koşum"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "_aciklama": "ÖN-KAYIT (2026-10-19, rakip/K3-KAL-TESHIS.md): K3 kalibrasyon teşhis kuyruğu. YALNIZ MEKANİK kurallar; teşhis tahminleri ve karar eşikleri K3-KAL-TESHIS.md §B'de koşumdan ÖNCE yazıldı. TES_* koşumları kalibrasyon tablosuna GİRMEZ (uydur --desen '^KAL_').",
+  "metrik": "val_acc",
+  "yon": "max",
+  "asama": {
+    "1": {
+      "aciklama": "DUMAN: T01 (--isinma-birak yolu GPU'da; normal hücre)",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu olmalı (NaN/Inf = ıraksama/hata)"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.05,
+          "ust": 1.0,
+          "kaynak": "mekanik alt sınır: CIFAR-100 şans 0.01 + pay; KISA teşhis koşumu (3–6 epoch) — yalnız süre/bellek ölçümü"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 1,
+          "kaynak": "mekanik"
+        }
+      ]
+    },
+    "2": {
+      "aciklama": "CIFAR w2 b1024 üçlüsü: kontrol / bırak / cudnn0",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu olmalı (NaN/Inf = ıraksama/hata)"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.05,
+          "ust": 1.0,
+          "kaynak": "mekanik alt sınır: CIFAR-100 şans 0.01 + pay; KISA teşhis koşumu (3–6 epoch) — yalnız süre/bellek ölçümü"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 3,
+          "kaynak": "mekanik"
+        }
+      ]
+    },
+    "3": {
+      "aciklama": "Tiny w1.5/w2/w1, ab95 6 ep, b2048 w1.5/w2 (hepsi --isinma-birak)",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu olmalı (NaN/Inf = ıraksama/hata)"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.02,
+          "ust": 1.0,
+          "kaynak": "mekanik alt sınır: Tiny şans 1/200 = 0.005 + pay (aşamada CIFAR-100 satırları da var; ortak en gevşek sınır)"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 6,
+          "kaynak": "mekanik"
+        }
+      ]
+    }
+  }
+}

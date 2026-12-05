@@ -1,0 +1,178 @@
+--- a/rakip/cifar10-airbench/airbench94_muon.py
++++ b/varyantlar/ortak/airbench94_muon.py
+@@ -1,2 +1,4 @@
++# [2.6 PORT] Kaynak: rakip/cifar10-airbench@4c1b6d1e:airbench94_muon.py (MIT, (c) 2024 Keller Jordan).
++# Degisiklikler 'PORT(Pn)' etiketli; gerekceler varyantlar/ortak/YAMALAR.md. Model/optimizasyon mantigi ayni.
+ """
+ airbench94_muon.py
+@@ -23,11 +25,43 @@
+ import torchvision.transforms as T
+ 
++import port_ortak as _po  # PORT(P0): paylasilan port calisma zamani (varyantlar/ortak/port_ortak.py)
++
+ torch.backends.cudnn.benchmark = True
+ 
++# PORT(P8): rakipte main()/CifarNet/BatchNorm icinde sabit yazili hiperparametreler tek sozluge tasindi (override icin).
++# Degerler rakiple birebir aynidir (scripts/testler/test_port.py::E rakibin kaynagindan AST ile dogrular).
++hyp = {
++    'opt': {
++        'train_epochs': 8,          # rakip: total_train_steps = ceil(8 * len(train_loader))
++        'batch_size': 2000,
++        'bias_lr': 0.053,
++        'head_lr': 0.67,
++        'weight_decay': 2e-6,       # rakip: wd = 2e-6 * batch_size (ornek basina)
++        'sgd_momentum': 0.85,       # SGD (Nesterov, fused): whitening bias + BN bias + head
++        'muon_lr': 0.24,
++        'muon_momentum': 0.6,
++        'label_smoothing': 0.2,
++        'whiten_bias_epochs': 3,    # rakip: whiten_bias_train_steps = ceil(3 * len(train_loader))
++    },
++    'aug': {
++        'flip': True,
++        'translate': 2,
++    },
++    'net': {
++        'widths': {
++            'block1': 64,
++            'block2': 256,
++            'block3': 256,
++        },
++        'batchnorm_momentum': 0.6,
++        'tta_level': 2,
++    },
++}
++
+ #############################################
+ #               Muon optimizer              #
+ #############################################
+ 
+-@torch.compile
++@_po.derle_gec  # PORT(P7): rakipte @torch.compile; derleme AYAR['derle']'ye bagli
+ def zeropower_via_newtonschulz5(G, steps=3, eps=1e-7):
+     """
+@@ -119,17 +153,12 @@
+ 
+     def __init__(self, path, train=True, batch_size=500, aug=None):
+-        data_path = os.path.join(path, "train.pt" if train else "test.pt")
+-        if not os.path.exists(data_path):
+-            dset = torchvision.datasets.CIFAR10(path, download=True, train=train)
+-            images = torch.tensor(dset.data)
+-            labels = torch.tensor(dset.targets)
+-            torch.save({"images": images, "labels": labels, "classes": dset.classes}, data_path)
+-
+-        data = torch.load(data_path, map_location=torch.device("cuda"))
++        # PORT(P1): veri WS sozlesmesinden (data/hazir/<veri>/{train,test}.pt + data/splits/<veri>_val.json);
++        # train=False -> degerlendirme kumesi (AYAR['bolum']: 'val' | 'test'). torchvision indirmesi yok.
++        data = _po.veri_al(train)
+         self.images, self.labels, self.classes = data["images"], data["labels"], data["classes"]
+         # It's faster to load+process uint8 data than to load preprocessed fp16 data
+         self.images = (self.images.half() / 255).permute(0, 3, 1, 2).to(memory_format=torch.channels_last)
+ 
+-        self.normalize = T.Normalize(CIFAR_MEAN, CIFAR_STD)
++        self.normalize = T.Normalize(*_po.norm_istat(CIFAR_MEAN, CIFAR_STD))  # PORT(P2)
+         self.proc_images = {} # Saved results of image processing to be done on the first epoch
+         self.epoch = 0
+@@ -201,7 +230,7 @@
+         self.conv1 = Conv(channels_in,  channels_out)
+         self.pool = nn.MaxPool2d(2)
+-        self.norm1 = BatchNorm(channels_out)
++        self.norm1 = BatchNorm(channels_out, hyp['net']['batchnorm_momentum'])  # PORT(P8)
+         self.conv2 = Conv(channels_out, channels_out)
+-        self.norm2 = BatchNorm(channels_out)
++        self.norm2 = BatchNorm(channels_out, hyp['net']['batchnorm_momentum'])  # PORT(P8)
+         self.activ = nn.GELU()
+ 
+@@ -219,5 +248,5 @@
+     def __init__(self):
+         super().__init__()
+-        widths = dict(block1=64, block2=256, block3=256)
++        widths = hyp['net']['widths']  # PORT(P8)
+         whiten_kernel_size = 2
+         whiten_width = 2 * 3 * whiten_kernel_size**2
+@@ -231,5 +260,5 @@
+             nn.MaxPool2d(3),
+         )
+-        self.head = nn.Linear(widths["block3"], 10, bias=False)
++        self.head = nn.Linear(widths["block3"], _po.num_classes(), bias=False)  # PORT(P3)
+         for mod in self.modules():
+             if isinstance(mod, BatchNorm):
+@@ -340,16 +369,17 @@
+ def main(run, model):
+ 
+-    batch_size = 2000
+-    bias_lr = 0.053
+-    head_lr = 0.67
+-    wd = 2e-6 * batch_size
++    # PORT(P8): sabitler hyp'ten (degerler ayni)
++    batch_size = hyp['opt']['batch_size']
++    bias_lr = hyp['opt']['bias_lr']
++    head_lr = hyp['opt']['head_lr']
++    wd = hyp['opt']['weight_decay'] * batch_size
+ 
+     test_loader = CifarLoader("cifar10", train=False, batch_size=2000)
+-    train_loader = CifarLoader("cifar10", train=True, batch_size=batch_size, aug=dict(flip=True, translate=2))
++    train_loader = CifarLoader("cifar10", train=True, batch_size=batch_size, aug=hyp['aug'])  # PORT(P8)
+     if run == "warmup":
+         # The only purpose of the first run is to warmup the compiled model, so we can use dummy data
+-        train_loader.labels = torch.randint(0, 10, size=(len(train_loader.labels),), device=train_loader.labels.device)
+-    total_train_steps = ceil(8 * len(train_loader))
+-    whiten_bias_train_steps = ceil(3 * len(train_loader))
++        train_loader.labels = torch.randint(0, _po.num_classes(), size=(len(train_loader.labels),), device=train_loader.labels.device)  # PORT(P3)
++    total_train_steps = ceil(hyp['opt']['train_epochs'] * len(train_loader))  # PORT(P8)
++    whiten_bias_train_steps = ceil(hyp['opt']['whiten_bias_epochs'] * len(train_loader))  # PORT(P8)
+ 
+     # Create optimizers and learning rate schedulers
+@@ -359,6 +389,6 @@
+                      dict(params=norm_biases,         lr=bias_lr, weight_decay=wd/bias_lr),
+                      dict(params=[model.head.weight], lr=head_lr, weight_decay=wd/head_lr)]
+-    optimizer1 = torch.optim.SGD(param_configs, momentum=0.85, nesterov=True, fused=True)
+-    optimizer2 = Muon(filter_params, lr=0.24, momentum=0.6, nesterov=True)
++    optimizer1 = torch.optim.SGD(param_configs, momentum=hyp['opt']['sgd_momentum'], nesterov=True, fused=True)  # PORT(P8)
++    optimizer2 = Muon(filter_params, lr=hyp['opt']['muon_lr'], momentum=hyp['opt']['muon_momentum'], nesterov=True)  # PORT(P8)
+     optimizers = [optimizer1, optimizer2]
+     for opt in optimizers:
+@@ -367,6 +397,6 @@
+ 
+     # For accurately timing GPU code
+-    starter = torch.cuda.Event(enable_timing=True)
+-    ender = torch.cuda.Event(enable_timing=True)
++    starter = _po.Olay(enable_timing=True)  # PORT(P5)
++    ender = _po.Olay(enable_timing=True)  # PORT(P5)
+     time_seconds = 0.0
+     def start_timer():
+@@ -374,5 +404,5 @@
+     def stop_timer():
+         ender.record()
+-        torch.cuda.synchronize()
++        _po.senkron()  # PORT(P5)
+         nonlocal time_seconds
+         time_seconds += 1e-3 * starter.elapsed_time(ender)
+@@ -397,5 +427,5 @@
+         for inputs, labels in train_loader:
+             outputs = model(inputs, whiten_bias_grad=(step < whiten_bias_train_steps))
+-            F.cross_entropy(outputs, labels, label_smoothing=0.2, reduction="sum").backward()
++            F.cross_entropy(outputs, labels, label_smoothing=hyp['opt']['label_smoothing'], reduction="sum").backward()  # PORT(P8)
+             for group in optimizer1.param_groups[:1]:
+                 group["lr"] = group["initial_lr"] * (1 - step / whiten_bias_train_steps)
+@@ -425,9 +455,10 @@
+ 
+     start_timer()
+-    tta_val_acc = evaluate(model, test_loader, tta_level=2)
++    tta_val_acc = evaluate(model, test_loader, tta_level=hyp['net']['tta_level'])  # PORT(P8)
+     stop_timer()
+     epoch = "eval"
+     print_training_details(locals(), is_final_entry=True)
+ 
++    _po.kaydet(locals())  # PORT(P6): yereller kopruye (donus degeri ayni)
+     return tta_val_acc
+ 
+@@ -435,6 +466,7 @@
+ 
+     # We re-use the compiled model between runs to save the non-data-dependent compilation time
+-    model = CifarNet().cuda().to(memory_format=torch.channels_last)
+-    model.compile(mode="max-autotune")
++    model = CifarNet().to(_po.cihaz()).to(memory_format=torch.channels_last)  # PORT(P4)
++    if _po.AYAR["derle"]:  # PORT(P7)
++        model.compile(mode="max-autotune")
+ 
+     print_columns(logging_columns_list, is_head=True)

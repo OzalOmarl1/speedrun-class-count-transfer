@@ -1,0 +1,91 @@
+--- a/rakip/cifar10-airbench/legacy/airbench96.py
++++ b/varyantlar/ortak/airbench96.py
+@@ -1,2 +1,4 @@
++# [2.6 PORT] Kaynak: rakip/cifar10-airbench@4c1b6d1e:legacy/airbench96.py (MIT, (c) 2024 Keller Jordan).
++# Degisiklikler 'PORT(Pn)' etiketli; gerekceler varyantlar/ortak/YAMALAR.md. Model/optimizasyon mantigi ayni.
+ # A variant of airbench optimized for time-to-96%.
+ # 34.7s runtime on an A100; 4.91 PFLOPs.
+@@ -29,4 +31,6 @@
+ import torchvision
+ import torchvision.transforms as T
++
++import port_ortak as _po  # PORT(P0): paylasilan port calisma zamani (varyantlar/ortak/port_ortak.py)
+ 
+ torch.backends.cudnn.benchmark = True
+@@ -128,17 +132,12 @@
+ 
+     def __init__(self, path, train=True, batch_size=500, aug=None, drop_last=None, shuffle=None, gpu=0):
+-        data_path = os.path.join(path, 'train.pt' if train else 'test.pt')
+-        if not os.path.exists(data_path):
+-            dset = torchvision.datasets.CIFAR10(path, download=True, train=train)
+-            images = torch.tensor(dset.data)
+-            labels = torch.tensor(dset.targets)
+-            torch.save({'images': images, 'labels': labels, 'classes': dset.classes}, data_path)
+-
+-        data = torch.load(data_path, map_location=torch.device(gpu))
++        # PORT(P1): veri WS sozlesmesinden (data/hazir/<veri>/{train,test}.pt + data/splits/<veri>_val.json);
++        # train=False -> degerlendirme kumesi (AYAR['bolum']: 'val' | 'test'). torchvision indirmesi yok.
++        data = _po.veri_al(train)
+         self.images, self.labels, self.classes = data['images'], data['labels'], data['classes']
+         # It's faster to load+process uint8 data than to load preprocessed fp16 data
+         self.images = (self.images.half() / 255).permute(0, 3, 1, 2).to(memory_format=torch.channels_last)
+ 
+-        self.normalize = T.Normalize(CIFAR_MEAN, CIFAR_STD)
++        self.normalize = T.Normalize(*_po.norm_istat(CIFAR_MEAN, CIFAR_STD))  # PORT(P2)
+         self.proc_images = {} # Saved results of image processing to be done on the first epoch
+         self.epoch = 0
+@@ -264,9 +263,9 @@
+         nn.MaxPool2d(3),
+         Flatten(),
+-        nn.Linear(widths['block3'], 10, bias=False),
++        nn.Linear(widths['block3'], _po.num_classes(), bias=False),  # PORT(P3)
+         Mul(hyp['net']['scaling_factor']),
+     )
+     net[0].weight.requires_grad = False
+-    net = net.half().cuda()
++    net = net.half().to(_po.cihaz())  # PORT(P4)
+     net = net.to(memory_format=torch.channels_last)
+     for mod in net.modules():
+@@ -406,5 +405,5 @@
+     if run == 'warmup':
+         # The only purpose of the first run is to warmup, so we can use dummy data
+-        train_loader.labels = torch.randint(0, 10, size=(len(train_loader.labels),), device=train_loader.labels.device)
++        train_loader.labels = torch.randint(0, _po.num_classes(), size=(len(train_loader.labels),), device=train_loader.labels.device)  # PORT(P3)
+     total_train_steps = ceil(len(train_loader) * epochs)
+ 
+@@ -433,6 +432,6 @@
+ 
+     # For accurately timing GPU code
+-    starter = torch.cuda.Event(enable_timing=True)
+-    ender = torch.cuda.Event(enable_timing=True)
++    starter = _po.Olay(enable_timing=True)  # PORT(P5)
++    ender = _po.Olay(enable_timing=True)  # PORT(P5)
+     total_time_seconds = 0.0
+ 
+@@ -442,5 +441,5 @@
+     init_whitening_conv(model[0], train_images)
+     ender.record()
+-    torch.cuda.synchronize()
++    _po.senkron()  # PORT(P5)
+     total_time_seconds += 1e-3 * starter.elapsed_time(ender)
+ 
+@@ -476,5 +475,5 @@
+ 
+         ender.record()
+-        torch.cuda.synchronize()
++        _po.senkron()  # PORT(P5)
+         total_time_seconds += 1e-3 * starter.elapsed_time(ender)
+ 
+@@ -497,5 +496,5 @@
+     tta_val_acc = evaluate(model, test_loader, tta_level=hyp['net']['tta_level'])
+     ender.record()
+-    torch.cuda.synchronize()
++    _po.senkron()  # PORT(P5)
+     total_time_seconds += 1e-3 * starter.elapsed_time(ender)
+ 
+@@ -503,4 +502,5 @@
+     print_training_details(locals(), is_final_entry=True)
+ 
++    _po.kaydet(locals())  # PORT(P6): yereller kopruye (donus degeri ayni)
+     return tta_val_acc
+ 

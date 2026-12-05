@@ -1,0 +1,31 @@
+{
+  "_aciklama": "ÖN-KAYIT (2026-10-13, rakip-kurucu B1, hafif mod): kuyruk k3-b1 başlatılmadan ÖNCE yazıldı; koşum sonrası DEĞİŞTİRİLMEZ. Kuyruk kademeli: aşama 1 duman → kapı → aşama 3 tam (aşama 2 ön-uçuş YOK: 200 epoch'un kısaltılmış hâli literatür bandını sınayamaz, tam koşumun kendisi 3 seed'lik ön-uçuştur; gerekçe rakip/KURULUM.md §B1). Aşama 3 kapısını kuyruk koşmaz (son aşama) → şef bitince `beklenti_kontrol.py --kuyruk k3-b1 --asama 3` koşar.",
+  "metrik": "val_acc",
+  "yon": "max",
+  "asama": {
+    "1": {
+      "aciklama": "DUMAN — kod yolu GPU'da çalışıyor mu (seed 900; B1_uzun_duman = uzun kip 3 epoch [kisaltilmis=1], B1_sabit_duman = sabit kip T=60 sn [t̂ ölçümü]); analize girmez",
+      "kurallar": [
+        {"tur": "sonlu"},
+        {"tur": "aralik", "alt": 0.05, "ust": 1.0, "kaynak": "mekanik alt sınır: şans 1/100 = 0.01 + pay (3 epoch / 60 sn kısaltılmış duman; literatür bandı UYGULANMAZ, gevşetme gerekçesi: kısaltma)"},
+        {"tur": "ikincil_aralik", "metrik": "gpu_bellek_tepe_mb", "alt": 1, "ust": 5500},
+        {"tur": "ikincil_aralik", "metrik": "butce_kullanim", "alt": 0.80, "ust": 1.05},
+        {"tur": "min_kosum", "n": 2}
+      ]
+    },
+    "3": {
+      "aciklama": "TAM — B1 uzun bütçe (200 epoch, batch 128, kaynak reçete; AMP+channels_last+GPU veri), CIFAR-100 val (45k/5k), seed 0–2; yalnız doğruluk (süre raporlanmaz)",
+      "kurallar": [
+        {"tur": "sonlu"},
+        {"tur": "farkli_seedler_farkli"},
+        {"tur": "min_kosum", "n": 3},
+        {"tur": "aralik", "varyant": "B1_uzun", "alt": 0.75, "ust": 0.785, "kaynak": "DeVries & Taylor 2017 (arXiv:1708.04552) Tablo 1 + Cutout README: ResNet-18 C100+ 77.54 ± 0.31 (test, 50k train, 5 koşum, cutout yok). Gevşetme (K3-PLAN §3, koşumdan önce): 45k train (%10 az veri, −0.5…−1.5 pt beklenir) + 5k val ≠ 10k test (sabit val kümesinin örnekleme SE'si ≈ 0.6 pt) → bant [0.750, 0.785]"},
+        {"tur": "aralik", "varyant": "B1_uzun", "alt": 0.0, "ust": 0.80, "kaynak": "TAVAN: ResNet-18 200 epoch'ta ≥ 0.80 literatürde görülmedi (DeVries T1 en yüksek ResNet-18 = 78.04 ± 0.24 cutout'lu; WRN-28-10 81.2) → İHLAL = sızıntı / val–train karışması / yanlış metrik soruşturması"},
+        {"tur": "ikincil_aralik", "metrik": "kisaltilmis", "alt": 0, "ust": 0},
+        {"tur": "ikincil_aralik", "metrik": "epoch_hyp", "alt": 200, "ust": 200},
+        {"tur": "ikincil_aralik", "metrik": "batch", "alt": 128, "ust": 128},
+        {"tur": "ikincil_aralik", "metrik": "adim", "alt": 70400, "ust": 70400}
+      ]
+    }
+  }
+}

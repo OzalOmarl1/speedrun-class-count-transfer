@@ -1,0 +1,107 @@
+{
+  "_aciklama": "ÖN-KAYIT (2026-10-14): K3-PLAN §2. CIFAR-100 val, airbench94 ölçeğinde literatür değeri YOK → yalnız mekanik alt sınır 0.05 + TAVAN (hata) 0.816 (kol ortalaması). İNCELE eşiği 0.793 beklenti_kontrol.py'de UYARI seviyeli aralık türü olmadığı için kapıya KONMADI (kapıyı durdururdu): `_incele` alanı + K3-RUNBOOK §5 komutu. airbench96 kolu için aralık kuralı konmaz (sürüm farkı; kaynaklı bant yok), yalnız tavan. Derle kararından bağımsız.",
+  "_incele": {
+    "metrik": "val_acc",
+    "esik": 0.793,
+    "seviye": "İNCELE (durdurmaz)",
+    "kaynak": "airbench96 AYARSIZ CIFAR-100 79.27% (Jordan 2024 Tablo 5, test, 50k train, 40 ep makale sürümü); bizim legacy 37 ep + 45k train + val → birkaç puan altı beklenir. Kol ort. ≥ 0.793 → sızıntı/split/metrik soruşturması (analiz durmaz)"
+  },
+  "metrik": "val_acc",
+  "yon": "max",
+  "asama": {
+    "1": {
+      "aciklama": "DUMAN: B0_ab94_duman seed 900 (tam reçete; analize girmez)",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu olmalı (NaN/Inf = ıraksama/hata)"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.05,
+          "ust": 1.0,
+          "kaynak": "mekanik alt sınır: CIFAR-100 şans 1/100 = 0.01 + pay (K3-PLAN §2); airbench94 ölçeğinde CIFAR-100 literatür değeri YOK (literatur-cipa §3.1-3) → bilimsel bant konmaz"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.0,
+          "ust": 0.816,
+          "kaynak": "TAVAN (neredeyse kesin hata, K3-PLAN §2): kısa bütçede val_acc ≥ 0.816 görülmemiş — WRN-28-10 200 ep CIFAR-100 81.2–81.6%; airbench96 AYARSIZ 79.27% (Jordan 2024 Tablo 5, test, 50k train) → İHLAL = sızıntı / val–train karışması / yanlış metrik soruşturması"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 1,
+          "kaynak": "mekanik: aşamadaki satır sayısı kadar başarılı koşum"
+        }
+      ]
+    },
+    "2": {
+      "aciklama": "ÖN-UÇUŞ: beş kol × seed 900, 901 (tam reçeteler; kısaltma YOK)",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu olmalı (NaN/Inf = ıraksama/hata)"
+        },
+        {
+          "tur": "farkli_seedler_farkli",
+          "kaynak": "R5: seed bağlı (rakip_kos tohumlar) → farklı seed farklı sonuç; aynıysa seed bağlanmamış"
+        },
+        {
+          "tur": "kollar_farkli",
+          "kaynak": "mekanik: beş kol farklı betik → aynı seed'de bit-bit aynı sonuç = plasebo kol / yanlış betik"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.05,
+          "ust": 1.0,
+          "kaynak": "mekanik alt sınır: CIFAR-100 şans 1/100 = 0.01 + pay (K3-PLAN §2); airbench94 ölçeğinde CIFAR-100 literatür değeri YOK (literatur-cipa §3.1-3) → bilimsel bant konmaz"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.0,
+          "ust": 0.816,
+          "kaynak": "TAVAN (neredeyse kesin hata, K3-PLAN §2): kısa bütçede val_acc ≥ 0.816 görülmemiş — WRN-28-10 200 ep CIFAR-100 81.2–81.6%; airbench96 AYARSIZ 79.27% (Jordan 2024 Tablo 5, test, 50k train) → İHLAL = sızıntı / val–train karışması / yanlış metrik soruşturması"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 10,
+          "kaynak": "mekanik: aşamadaki satır sayısı kadar başarılı koşum"
+        }
+      ]
+    },
+    "3": {
+      "aciklama": "TAM: beş kol × seed 0–4 (eşleştirilmiş); T_94 = B0_ab94 sure_gecerli=1 medyanı",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu olmalı (NaN/Inf = ıraksama/hata)"
+        },
+        {
+          "tur": "farkli_seedler_farkli",
+          "kaynak": "R5: seed bağlı (rakip_kos tohumlar) → farklı seed farklı sonuç; aynıysa seed bağlanmamış"
+        },
+        {
+          "tur": "kollar_farkli",
+          "kaynak": "mekanik: beş kol farklı betik → aynı seed'de bit-bit aynı sonuç = plasebo kol / yanlış betik"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.05,
+          "ust": 1.0,
+          "kaynak": "mekanik alt sınır: CIFAR-100 şans 1/100 = 0.01 + pay (K3-PLAN §2); airbench94 ölçeğinde CIFAR-100 literatür değeri YOK (literatur-cipa §3.1-3) → bilimsel bant konmaz"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.0,
+          "ust": 0.816,
+          "kaynak": "TAVAN (neredeyse kesin hata, K3-PLAN §2): kısa bütçede val_acc ≥ 0.816 görülmemiş — WRN-28-10 200 ep CIFAR-100 81.2–81.6%; airbench96 AYARSIZ 79.27% (Jordan 2024 Tablo 5, test, 50k train) → İHLAL = sızıntı / val–train karışması / yanlış metrik soruşturması"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 25,
+          "kaynak": "mekanik: aşamadaki satır sayısı kadar başarılı koşum"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "net": {
+    "widths": {
+      "block1": 128,
+      "block2": 512,
+      "block3": 512
+    }
+  },
+  "opt": {
+    "batch_size": 512,
+    "head_lr_mult": 10.0,
+    "lr": 23.0,
+    "train_epochs": 1.934274717682951
+  }
+}

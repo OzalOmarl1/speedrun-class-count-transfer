@@ -1,0 +1,405 @@
+{
+  "kuyruklar": {
+    "ek-in32-50-b0": {
+      "satir": 5,
+      "zamanlanan_sa": 0.041,
+      "duvar_gpu_sa": 0.088,
+      "asama": {
+        "2": {
+          "satir": 1,
+          "duvar_gpu_sa": 0.018
+        },
+        "3": {
+          "satir": 4,
+          "duvar_gpu_sa": 0.07
+        }
+      },
+      "varyant": {
+        "B0_FINAL_in32_50_T94h": {
+          "n": 5,
+          "seed": "2000–2004",
+          "asama": [
+            2,
+            3
+          ]
+        }
+      },
+      "durum": "yeni",
+      "beklenti_durum": "yeni",
+      "sha256": "cb2cf00fb7eceb260cd16c8040e68ad9a9f82f25b06f8dd7799aa18f7bf4e20e"
+    },
+    "ek-in32-100n500-b0": {
+      "satir": 5,
+      "zamanlanan_sa": 0.082,
+      "duvar_gpu_sa": 0.135,
+      "asama": {
+        "2": {
+          "satir": 1,
+          "duvar_gpu_sa": 0.027
+        },
+        "3": {
+          "satir": 4,
+          "duvar_gpu_sa": 0.108
+        }
+      },
+      "varyant": {
+        "B0_FINAL_in32_100n500_T94h": {
+          "n": 5,
+          "seed": "2000–2004",
+          "asama": [
+            2,
+            3
+          ]
+        }
+      },
+      "durum": "yeni",
+      "beklenti_durum": "yeni",
+      "sha256": "155a92712e51209d41de6f8e709820ecb9aa78c61dd032cb4c6655cfdc510a28"
+    },
+    "ek-in32-200-b0": {
+      "satir": 5,
+      "zamanlanan_sa": 0.165,
+      "duvar_gpu_sa": 0.236,
+      "asama": {
+        "2": {
+          "satir": 1,
+          "duvar_gpu_sa": 0.047
+        },
+        "3": {
+          "satir": 4,
+          "duvar_gpu_sa": 0.189
+        }
+      },
+      "varyant": {
+        "B0_FINAL_in32_200_T94h": {
+          "n": 5,
+          "seed": "2000–2004",
+          "asama": [
+            2,
+            3
+          ]
+        }
+      },
+      "durum": "yeni",
+      "beklenti_durum": "yeni",
+      "sha256": "90d58e59e3fc19c19dca2c8ad17af439f55e215659c6a81f2938fb910e2ce3d0"
+    },
+    "ek-in32-50": {
+      "satir": 115,
+      "zamanlanan_sa": 0.943,
+      "duvar_gpu_sa": 2.028,
+      "asama": {
+        "2": {
+          "satir": 3,
+          "duvar_gpu_sa": 0.053
+        },
+        "3": {
+          "satir": 112,
+          "duvar_gpu_sa": 1.975
+        }
+      },
+      "varyant": {
+        "R_FINAL_in32_50_T94h": {
+          "n": 40,
+          "seed": "2000–2039",
+          "asama": [
+            2,
+            3
+          ]
+        },
+        "B2_akt_FINAL_in32_50_T94h": {
+          "n": 40,
+          "seed": "2000–2039",
+          "asama": [
+            2,
+            3
+          ]
+        },
+        "B0_FINAL_in32_50_T94h": {
+          "n": 35,
+          "seed": "2005–2039",
+          "asama": [
+            2,
+            3
+          ]
+        }
+      },
+      "durum": "yeni",
+      "beklenti_durum": "yeni",
+      "sha256": "3e9f97ca929bbd68858ce582badfbe24950831cd8fb47899d15d585e9c2bef1a"
+    },
+    "ek-in32-100n500": {
+      "satir": 115,
+      "zamanlanan_sa": 1.882,
+      "duvar_gpu_sa": 3.109,
+      "asama": {
+        "2": {
+          "satir": 3,
+          "duvar_gpu_sa": 0.081
+        },
+        "3": {
+          "satir": 112,
+          "duvar_gpu_sa": 3.028
+        }
+      },
+      "varyant": {
+        "R_FINAL_in32_100n500_T94h": {
+          "n": 40,
+          "seed": "2000–2039",
+          "asama": [
+            2,
+            3
+          ]
+        },
+        "B2_akt_FINAL_in32_100n500_T94h": {
+          "n": 40,
+          "seed": "2000–2039",
+          "asama": [
+            2,
+            3
+          ]
+        },
+        "B0_FINAL_in32_100n500_T94h": {
+          "n": 35,
+          "seed": "2005–2039",
+          "asama": [
+            2,
+            3
+          ]
+        }
+      },
+      "durum": "yeni",
+      "beklenti_durum": "yeni",
+      "sha256": "88086a0fca1c07ed21452023112ecbcfa846b873643454765ee2d321b1017f1a"
+    },
+    "ek-in32-200": {
+      "satir": 115,
+      "zamanlanan_sa": 3.818,
+      "duvar_gpu_sa": 5.48,
+      "asama": {
+        "2": {
+          "satir": 3,
+          "duvar_gpu_sa": 0.143
+        },
+        "3": {
+          "satir": 112,
+          "duvar_gpu_sa": 5.337
+        }
+      },
+      "varyant": {
+        "R_FINAL_in32_200_T94h": {
+          "n": 40,
+          "seed": "2000–2039",
+          "asama": [
+            2,
+            3
+          ]
+        },
+        "B2_akt_FINAL_in32_200_T94h": {
+          "n": 40,
+          "seed": "2000–2039",
+          "asama": [
+            2,
+            3
+          ]
+        },
+        "B0_FINAL_in32_200_T94h": {
+          "n": 35,
+          "seed": "2005–2039",
+          "asama": [
+            2,
+            3
+          ]
+        }
+      },
+      "durum": "yeni",
+      "beklenti_durum": "yeni",
+      "sha256": "5324dfb230c9f1660f6971dd2e95e8b8d32bd198cae897fcef1e11ad87e9d14a"
+    }
+  },
+  "gecmis": [
+    {
+      "uretim": "2026-10-27T21:11:32",
+      "betik": "scripts/ek_k5_kuyruk_uret.py",
+      "veri": "imagenet32_50",
+      "ek_kalibrasyon": "E:\\yzmakaleuretimskill\\deney_workspace\\2-6-do-speedrun-recipes-transfer-adapting-cifar-10-f\\sonuclar\\kalibrasyon\\ek_in32_50_kalibrasyon.json",
+      "ek_kalibrasyon_sha256": "fe7ed1c4dc0f2ad839569657c5aa66792f6de49251199993e2a78210b9043b8d",
+      "ek_muhur": "c011d43fe39935af7c203de7b0eb125bdd05b33548cf9307730c7c2d3a81fb2d",
+      "KURU": false,
+      "b2_donmus": {
+        "g1": {
+          "yol": "E:\\yzmakaleuretimskill\\deney_workspace\\2-6-do-speedrun-recipes-transfer-adapting-cifar-10-f\\sonuclar\\b2\\c100_T94\\dondurulmus.json",
+          "sha256": "25e80c14032a6828a5541e557c22cf95a29af6181e4d56be6c46b3bcc77ee3a2"
+        }
+      }
+    },
+    {
+      "uretim": "2026-10-27T21:11:34",
+      "betik": "scripts/ek_k5_kuyruk_uret.py",
+      "veri": "imagenet32_100_n500",
+      "ek_kalibrasyon": "E:\\yzmakaleuretimskill\\deney_workspace\\2-6-do-speedrun-recipes-transfer-adapting-cifar-10-f\\sonuclar\\kalibrasyon\\ek_in32_100n500_kalibrasyon.json",
+      "ek_kalibrasyon_sha256": "8f8fd02f0bfb41fa8f1a2a39dfdeb9f4f4e6b7e622597de72a1579eea2e5c389",
+      "ek_muhur": "c011d43fe39935af7c203de7b0eb125bdd05b33548cf9307730c7c2d3a81fb2d",
+      "KURU": false,
+      "b2_donmus": {
+        "g1": {
+          "yol": "E:\\yzmakaleuretimskill\\deney_workspace\\2-6-do-speedrun-recipes-transfer-adapting-cifar-10-f\\sonuclar\\b2\\c100_T94\\dondurulmus.json",
+          "sha256": "25e80c14032a6828a5541e557c22cf95a29af6181e4d56be6c46b3bcc77ee3a2"
+        }
+      }
+    },
+    {
+      "uretim": "2026-10-27T21:11:36",
+      "betik": "scripts/ek_k5_kuyruk_uret.py",
+      "veri": "imagenet32_200",
+      "ek_kalibrasyon": "E:\\yzmakaleuretimskill\\deney_workspace\\2-6-do-speedrun-recipes-transfer-adapting-cifar-10-f\\sonuclar\\kalibrasyon\\ek_in32_200_kalibrasyon.json",
+      "ek_kalibrasyon_sha256": "5af1a30ded4751ad46d37e99167cf62b959bb70150a9ddcf54e0f83c461d0b2d",
+      "ek_muhur": "c011d43fe39935af7c203de7b0eb125bdd05b33548cf9307730c7c2d3a81fb2d",
+      "KURU": false,
+      "b2_donmus": {
+        "g1": {
+          "yol": "E:\\yzmakaleuretimskill\\deney_workspace\\2-6-do-speedrun-recipes-transfer-adapting-cifar-10-f\\sonuclar\\b2\\c100_T94\\dondurulmus.json",
+          "sha256": "25e80c14032a6828a5541e557c22cf95a29af6181e4d56be6c46b3bcc77ee3a2"
+        }
+      }
+    },
+    {
+      "uretim": "2026-10-27T21:39:25",
+      "betik": "scripts/ek_k5_kuyruk_uret.py",
+      "veri": "imagenet32_50",
+      "ek_kalibrasyon": "E:\\yzmakaleuretimskill\\deney_workspace\\2-6-do-speedrun-recipes-transfer-adapting-cifar-10-f\\sonuclar\\kalibrasyon\\ek_in32_50_kalibrasyon.json",
+      "ek_kalibrasyon_sha256": "fe7ed1c4dc0f2ad839569657c5aa66792f6de49251199993e2a78210b9043b8d",
+      "ek_muhur": "c011d43fe39935af7c203de7b0eb125bdd05b33548cf9307730c7c2d3a81fb2d",
+      "KURU": false,
+      "b2_donmus": {
+        "g1": {
+          "yol": "E:\\yzmakaleuretimskill\\deney_workspace\\2-6-do-speedrun-recipes-transfer-adapting-cifar-10-f\\sonuclar\\b2\\c100_T94\\dondurulmus.json",
+          "sha256": "25e80c14032a6828a5541e557c22cf95a29af6181e4d56be6c46b3bcc77ee3a2"
+        }
+      },
+      "T94_hedef": {
+        "T": 29.50936156749725,
+        "seed": {
+          "2000": {
+            "run": "20261027-211137_B0_FINAL_in32_50_T94h_s2000",
+            "sure": 29.552862958431245,
+            "sure_gecerli": 1
+          },
+          "2001": {
+            "run": "20261027-211240_B0_FINAL_in32_50_T94h_s2001",
+            "sure": 29.477846158981322,
+            "sure_gecerli": 1
+          },
+          "2002": {
+            "run": "20261027-211340_B0_FINAL_in32_50_T94h_s2002",
+            "sure": 29.49027142858505,
+            "sure_gecerli": 1
+          },
+          "2003": {
+            "run": "20261027-211439_B0_FINAL_in32_50_T94h_s2003",
+            "sure": 29.531017804145815,
+            "sure_gecerli": 1
+          },
+          "2004": {
+            "run": "20261027-211539_B0_FINAL_in32_50_T94h_s2004",
+            "sure": 29.50936156749725,
+            "sure_gecerli": 1
+          }
+        },
+        "tanim": "medyan egitim_sure_sn, B0 seed 2000–2004, sure_gecerli=1 (EK §4 = ON-KAYIT §4)"
+      }
+    },
+    {
+      "uretim": "2026-10-27T21:39:27",
+      "betik": "scripts/ek_k5_kuyruk_uret.py",
+      "veri": "imagenet32_100_n500",
+      "ek_kalibrasyon": "E:\\yzmakaleuretimskill\\deney_workspace\\2-6-do-speedrun-recipes-transfer-adapting-cifar-10-f\\sonuclar\\kalibrasyon\\ek_in32_100n500_kalibrasyon.json",
+      "ek_kalibrasyon_sha256": "8f8fd02f0bfb41fa8f1a2a39dfdeb9f4f4e6b7e622597de72a1579eea2e5c389",
+      "ek_muhur": "c011d43fe39935af7c203de7b0eb125bdd05b33548cf9307730c7c2d3a81fb2d",
+      "KURU": false,
+      "b2_donmus": {
+        "g1": {
+          "yol": "E:\\yzmakaleuretimskill\\deney_workspace\\2-6-do-speedrun-recipes-transfer-adapting-cifar-10-f\\sonuclar\\b2\\c100_T94\\dondurulmus.json",
+          "sha256": "25e80c14032a6828a5541e557c22cf95a29af6181e4d56be6c46b3bcc77ee3a2"
+        }
+      },
+      "T94_hedef": {
+        "T": 58.91094231700897,
+        "seed": {
+          "2000": {
+            "run": "20261027-211657_B0_FINAL_in32_100n500_T94h_s2000",
+            "sure": 59.04749964427948,
+            "sure_gecerli": 1
+          },
+          "2001": {
+            "run": "20261027-211840_B0_FINAL_in32_100n500_T94h_s2001",
+            "sure": 58.91094231700897,
+            "sure_gecerli": 1
+          },
+          "2002": {
+            "run": "20261027-212019_B0_FINAL_in32_100n500_T94h_s2002",
+            "sure": 58.897703582286844,
+            "sure_gecerli": 1
+          },
+          "2003": {
+            "run": "20261027-212159_B0_FINAL_in32_100n500_T94h_s2003",
+            "sure": 58.88668519258499,
+            "sure_gecerli": 1
+          },
+          "2004": {
+            "run": "20261027-212340_B0_FINAL_in32_100n500_T94h_s2004",
+            "sure": 58.99030312633515,
+            "sure_gecerli": 1
+          }
+        },
+        "tanim": "medyan egitim_sure_sn, B0 seed 2000–2004, sure_gecerli=1 (EK §4 = ON-KAYIT §4)"
+      }
+    },
+    {
+      "uretim": "2026-10-27T21:39:30",
+      "betik": "scripts/ek_k5_kuyruk_uret.py",
+      "veri": "imagenet32_200",
+      "ek_kalibrasyon": "E:\\yzmakaleuretimskill\\deney_workspace\\2-6-do-speedrun-recipes-transfer-adapting-cifar-10-f\\sonuclar\\kalibrasyon\\ek_in32_200_kalibrasyon.json",
+      "ek_kalibrasyon_sha256": "5af1a30ded4751ad46d37e99167cf62b959bb70150a9ddcf54e0f83c461d0b2d",
+      "ek_muhur": "c011d43fe39935af7c203de7b0eb125bdd05b33548cf9307730c7c2d3a81fb2d",
+      "KURU": false,
+      "b2_donmus": {
+        "g1": {
+          "yol": "E:\\yzmakaleuretimskill\\deney_workspace\\2-6-do-speedrun-recipes-transfer-adapting-cifar-10-f\\sonuclar\\b2\\c100_T94\\dondurulmus.json",
+          "sha256": "25e80c14032a6828a5541e557c22cf95a29af6181e4d56be6c46b3bcc77ee3a2"
+        }
+      },
+      "T94_hedef": {
+        "T": 119.7753616399765,
+        "seed": {
+          "2000": {
+            "run": "20261027-212538_B0_FINAL_in32_200_T94h_s2000",
+            "sure": 119.74835933589937,
+            "sure_gecerli": 1
+          },
+          "2001": {
+            "run": "20261027-212821_B0_FINAL_in32_200_T94h_s2001",
+            "sure": 119.86608785772327,
+            "sure_gecerli": 1
+          },
+          "2002": {
+            "run": "20261027-213059_B0_FINAL_in32_200_T94h_s2002",
+            "sure": 120.01314835214616,
+            "sure_gecerli": 1
+          },
+          "2003": {
+            "run": "20261027-213340_B0_FINAL_in32_200_T94h_s2003",
+            "sure": 119.72100987005234,
+            "sure_gecerli": 1
+          },
+          "2004": {
+            "run": "20261027-213619_B0_FINAL_in32_200_T94h_s2004",
+            "sure": 119.7753616399765,
+            "sure_gecerli": 1
+          }
+        },
+        "tanim": "medyan egitim_sure_sn, B0 seed 2000–2004, sure_gecerli=1 (EK §4 = ON-KAYIT §4)"
+      }
+    }
+  ]
+}

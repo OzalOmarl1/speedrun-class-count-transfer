@@ -1,0 +1,82 @@
+{
+  "_aciklama": "ÖN-KAYIT (2026-10-14): B2-KURULUM §5 kalibrasyon (KAL_*). YALNIZ MEKANİK kurallar (süre ölçümü; doğruluk analize girmez). sure_gecerli=0 koşumlar kapıyı DURDURMAZ (termal askı beklenebilir); butce_doldurucu.py uydur yalnız sure_gecerli=1'i okur — eksik kalan nokta için aynı satır <ad>-tekrar kuyruğuyla yeniden koşulur. Derle kararından bağımsız (airbench94_b2 legacy tabanlı, derleme yolu yok).",
+  "metrik": "val_acc",
+  "yon": "max",
+  "asama": {
+    "1": {
+      "aciklama": "DUMAN: KAL_w1_b1024_t2_e3 (varyant + hyp-json yolu GPU'da)",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu olmalı (NaN/Inf = ıraksama/hata)"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.05,
+          "ust": 1.0,
+          "kaynak": "mekanik alt sınır: CIFAR-100 şans 0.01 + pay; KISALTILMIŞ kalibrasyon koşumları (3/9.9 epoch, değişken w/B/tta) — yalnız süre ölçümü içindir, doğruluk analize girmez → bilimsel bant UYGULANMAZ"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 1,
+          "kaynak": "mekanik: aşamadaki satır sayısı kadar başarılı koşum"
+        }
+      ]
+    },
+    "2": {
+      "aciklama": "TEKRAR 1: ızgara (4 w × 6 nokta, bellek noktası hariç) + cutout 12 (w=1, 9.9 ep)",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu olmalı (NaN/Inf = ıraksama/hata)"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.05,
+          "ust": 1.0,
+          "kaynak": "mekanik alt sınır: CIFAR-100 şans 0.01 + pay; KISALTILMIŞ kalibrasyon koşumları (3/9.9 epoch, değişken w/B/tta) — yalnız süre ölçümü içindir, doğruluk analize girmez → bilimsel bant UYGULANMAZ"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 23,
+          "kaynak": "mekanik: aşamadaki satır sayısı kadar başarılı koşum"
+        }
+      ]
+    },
+    "3": {
+      "aciklama": "TEKRAR 2 (gürültü için ×2, ters sıra)",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu olmalı (NaN/Inf = ıraksama/hata)"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.05,
+          "ust": 1.0,
+          "kaynak": "mekanik alt sınır: CIFAR-100 şans 0.01 + pay; KISALTILMIŞ kalibrasyon koşumları (3/9.9 epoch, değişken w/B/tta) — yalnız süre ölçümü içindir, doğruluk analize girmez → bilimsel bant UYGULANMAZ"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 23,
+          "kaynak": "mekanik: aşamadaki satır sayısı kadar başarılı koşum"
+        }
+      ]
+    },
+    "4": {
+      "aciklama": "BELLEK denemesi (B2-KURULUM §5-4): batch 2048 × genişlik 2. OOM (rc≠0, stdout.log'da OutOfMemoryError) BEKLENEN BİR SONUÇTUR, kurulum hatası DEĞİL: satırlar `oom_beklenen=true` işaretli; B2 sürücüsü bu konfigde PRUNED işaretler; 2048'in uzaydan çıkarılması mı PRUNED mı kalacağı ön-kayıt KARARI. Son aşama → kuyruk kapı koşmaz; elle beklenti_kontrol'de 'rc≠0 İHLAL' satırı yalnız OOM ise bu sonuç kaydıdır.",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu olmalı (NaN/Inf = ıraksama/hata)"
+        },
+        {
+          "tur": "aralik",
+          "alt": 0.05,
+          "ust": 1.0,
+          "kaynak": "mekanik alt sınır: CIFAR-100 şans 0.01 + pay; KISALTILMIŞ kalibrasyon koşumları (3/9.9 epoch, değişken w/B/tta) — yalnız süre ölçümü içindir, doğruluk analize girmez → bilimsel bant UYGULANMAZ"
+        }
+      ]
+    }
+  }
+}

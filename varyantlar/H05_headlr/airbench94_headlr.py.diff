@@ -1,0 +1,29 @@
+--- a/varyantlar/ortak/airbench94.py
++++ b/varyantlar/H05_headlr/airbench94_headlr.py
+@@ -1,2 +1,4 @@
++# [2.6 VARYANT H05] Ebeveyn: varyantlar/ortak/airbench94.py (port; rakip@4c1b6d1e, MIT, (c) 2024 Keller Jordan).
++# Uretici: varyantlar/_varyant_uret.py; degisiklikler 'VARYANT(H05)' etiketli; belge varyantlar/H05_headlr/README.md.
+ # [2.6 PORT] Kaynak: rakip/cifar10-airbench@4c1b6d1e:legacy/airbench94.py (MIT, (c) 2024 Keller Jordan).
+ # Degisiklikler 'PORT(Pn)' etiketli; gerekceler varyantlar/ortak/YAMALAR.md. Model/optimizasyon mantigi ayni.
+@@ -50,4 +52,5 @@
+         'label_smoothing': 0.2,
+         'whiten_bias_epochs': 3,    # how many epochs to train the whitening layer bias before freezing
++        'head_lr_mult': 1.0,        # VARYANT(H05): head (son nn.Linear, net[7]) lr carpani m; 1.0 = ebeveyn
+     },
+     'aug': {
+@@ -373,7 +376,13 @@
+ 
+     norm_biases = [p for k, p in model.named_parameters() if 'norm' in k and p.requires_grad]
+-    other_params = [p for k, p in model.named_parameters() if 'norm' not in k and p.requires_grad]
++    # VARYANT(H05): head agirligi (model[7] = son nn.Linear) ayri param grubunda: lr_head = m*lr,
++    # weight_decay_head = wd/(m*lr) -> adim basina ayrik bozunum lr*wd ebeveynle ayni. m = hyp['opt']['head_lr_mult'].
++    assert isinstance(model[7], nn.Linear) and model[7].bias is None and hyp['opt']['head_lr_mult'] > 0
++    head_params = [model[7].weight]
++    other_params = [p for k, p in model.named_parameters() if 'norm' not in k and p.requires_grad and k != '7.weight']
++    lr_head = lr * hyp['opt']['head_lr_mult']
+     param_configs = [dict(params=norm_biases, lr=lr_biases, weight_decay=wd/lr_biases),
+-                     dict(params=other_params, lr=lr, weight_decay=wd/lr)]
++                     dict(params=other_params, lr=lr, weight_decay=wd/lr),
++                     dict(params=head_params, lr=lr_head, weight_decay=wd/lr_head)]
+     optimizer = torch.optim.SGD(param_configs, momentum=momentum, nesterov=True)
+ 

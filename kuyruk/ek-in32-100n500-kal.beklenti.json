@@ -1,0 +1,102 @@
+{
+  "_aciklama": "ÖN-KAYIT (EK §3; deney-yürütücü 2026-10-27; koşumdan ÖNCE, sonra DEĞİŞTİRİLMEZ): imagenet32_100_n500 bellek-uygunluk + t_sabit yoklaması, K3 KAL2 hedef yoklamalarıyla aynı satır biçimi. BÜTÜN satırlar --dogruluk-gizle (kapı metriği saglik_ok). Yavaş/uygun olmayan hücre kapıyı DURDURMAZ — o bir ölçüm sonucudur (uygunluk kuralı uydur'da).",
+  "metrik": "saglik_ok",
+  "yon": "max",
+  "asama": {
+    "1": {
+      "aciklama": "duman: 1×1024 tekrar 1 (B0 hücresi)",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu olmalı (NaN/Inf = ıraksama/hata)"
+        },
+        {
+          "tur": "aralik",
+          "alt": 1.0,
+          "ust": 1.0,
+          "kaynak": "mekanik sağlık (HEDEF-VAL GİZLİ, ON-KAYIT §1): saglik_ok = (TTA val doğruluğu > 0.02) köprüde hesaplanır, SAYI hiçbir yere yazılmaz; varyant ortalaması 1.0 olmalı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 1,
+          "ust": 600,
+          "kaynak": "mekanik: CUDA-event süresi pozitif ve bekçi sınırı içinde (3 epoch yoklaması ≤ ~60 s beklenir; 600 = asılma)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "sure_gecerli",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "ON-KAYIT §8: süre kalibrasyonu yalnız sure_gecerli=1 koşumlardan; 0 → aynı satır yeniden (termal/başka süreç)"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 1,
+          "kaynak": "mekanik: aşamadaki satır sayısı kadar başarılı koşum"
+        }
+      ]
+    },
+    "2": {
+      "aciklama": "kalan hücreler tekrar 1",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu olmalı (NaN/Inf = ıraksama/hata)"
+        },
+        {
+          "tur": "aralik",
+          "alt": 1.0,
+          "ust": 1.0,
+          "kaynak": "mekanik sağlık (HEDEF-VAL GİZLİ, ON-KAYIT §1): saglik_ok = (TTA val doğruluğu > 0.02) köprüde hesaplanır, SAYI hiçbir yere yazılmaz; varyant ortalaması 1.0 olmalı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 1,
+          "ust": 600,
+          "kaynak": "mekanik: CUDA-event süresi pozitif ve bekçi sınırı içinde (3 epoch yoklaması ≤ ~60 s beklenir; 600 = asılma)"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "sure_gecerli",
+          "alt": 1,
+          "ust": 1,
+          "kaynak": "ON-KAYIT §8: süre kalibrasyonu yalnız sure_gecerli=1 koşumlardan; 0 → aynı satır yeniden (termal/başka süreç)"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 3,
+          "kaynak": "mekanik: aşamadaki satır sayısı kadar başarılı koşum"
+        }
+      ]
+    },
+    "3": {
+      "aciklama": "tekrar 2 ters sırada (SON aşama → kuyruk kapı koşmaz; şef `ek_kalibrasyon.py uydur` kabulünü okur)",
+      "kurallar": [
+        {
+          "tur": "sonlu",
+          "kaynak": "mekanik: metrik sonlu olmalı (NaN/Inf = ıraksama/hata)"
+        },
+        {
+          "tur": "aralik",
+          "alt": 1.0,
+          "ust": 1.0,
+          "kaynak": "mekanik sağlık (HEDEF-VAL GİZLİ, ON-KAYIT §1): saglik_ok = (TTA val doğruluğu > 0.02) köprüde hesaplanır, SAYI hiçbir yere yazılmaz; varyant ortalaması 1.0 olmalı"
+        },
+        {
+          "tur": "ikincil_aralik",
+          "metrik": "egitim_sure_sn",
+          "alt": 1,
+          "ust": 600,
+          "kaynak": "mekanik: CUDA-event süresi pozitif ve bekçi sınırı içinde (3 epoch yoklaması ≤ ~60 s beklenir; 600 = asılma)"
+        },
+        {
+          "tur": "min_kosum",
+          "n": 4,
+          "kaynak": "mekanik: aşamadaki satır sayısı kadar başarılı koşum"
+        }
+      ]
+    }
+  }
+}
