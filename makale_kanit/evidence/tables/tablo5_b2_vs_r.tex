@@ -1,0 +1,34 @@
+% OTOMATİK ÜRETİLDİ — evidence/scripts/build_tables.py (elle düzenleme; veri evidence/evidence.json)
+% kanıt id'leri: KONF-lr-B0_c100, KONF-lr-R_c100, KONF-lr-B2_c100, KONF-lr-oran_B2_c100_over_R_c100, KONF-head_lr_mult-B0_c100, KONF-head_lr_mult-R_c100, KONF-head_lr_mult-B2_c100, KONF-head_lr_mult-oran_B2_c100_over_R_c100, KONF-batch_size-B0_c100, KONF-batch_size-R_c100, KONF-batch_size-B2_c100, KONF-batch_size-oran_B2_c100_over_R_c100, KONF-momentum-B0_c100, KONF-momentum-R_c100, KONF-momentum-B2_c100, KONF-momentum-oran_B2_c100_over_R_c100, KONF-weight_decay-B0_c100, KONF-weight_decay-R_c100, KONF-weight_decay-B2_c100, KONF-weight_decay-oran_B2_c100_over_R_c100, KONF-label_smoothing-B0_c100, KONF-label_smoothing-R_c100, KONF-label_smoothing-B2_c100, KONF-label_smoothing-oran_B2_c100_over_R_c100, KONF-bias_scaler-B0_c100, KONF-bias_scaler-R_c100, KONF-bias_scaler-B2_c100, KONF-bias_scaler-oran_B2_c100_over_R_c100, KONF-whiten_bias_epochs-B0_c100, KONF-whiten_bias_epochs-R_c100, KONF-whiten_bias_epochs-B2_c100, KONF-whiten_bias_epochs-oran_B2_c100_over_R_c100, KONF-translate-B0_c100, KONF-translate-R_c100, KONF-translate-B2_c100, KONF-translate-oran_B2_c100_over_R_c100, KONF-cutout-B0_c100, KONF-cutout-R_c100, KONF-cutout-B2_c100, KONF-genislik_carpani-B0_c100, KONF-genislik_carpani-R_c100, KONF-genislik_carpani-B2_c100, KONF-genislik_carpani-oran_B2_c100_over_R_c100, KONF-scaling_factor-B0_c100, KONF-scaling_factor-R_c100, KONF-scaling_factor-B2_c100, KONF-scaling_factor-oran_B2_c100_over_R_c100, KONF-batchnorm_momentum-B0_c100, KONF-batchnorm_momentum-R_c100, KONF-batchnorm_momentum-B2_c100, KONF-batchnorm_momentum-oran_B2_c100_over_R_c100, KONF-tta_level-B0_c100, KONF-tta_level-R_c100, KONF-tta_level-B2_c100, KONF-tta_level-oran_B2_c100_over_R_c100, KONF-norm-B0_c100, KONF-norm-R_c100, KONF-norm-B2_c100, KONF-lr_sgd_govde-B0_c100, KONF-lr_sgd_govde-R_c100, KONF-lr_sgd_govde-B2_c100, KONF-lr_sgd_govde-oran_B2_c100_over_R_c100, KONF-head_lr_mutlak-B0_c100, KONF-head_lr_mutlak-R_c100, KONF-head_lr_mutlak-B2_c100, KONF-head_lr_mutlak-oran_B2_c100_over_R_c100, KONF-adim@½T_94-B0_c100, KONF-adim@½T_94-R_c100, KONF-adim@½T_94-B2_c100, KONF-adim@½T_94-oran_B2_c100_over_R_c100, KONF-adim@T_94-B0_c100, KONF-adim@T_94-R_c100, KONF-adim@T_94-B2_c100, KONF-adim@T_94-oran_B2_c100_over_R_c100, KONF-adim@2T_94-B0_c100, KONF-adim@2T_94-R_c100, KONF-adim@2T_94-B2_c100, KONF-adim@2T_94-oran_B2_c100_over_R_c100, B2B-c100_T94-deneme_tamam, B2B-c100_T94x05-deneme_tamam, B2B-c100_T94x2-deneme_tamam
+\begin{table}[!htbp]
+\centering\small\setlength{\tabcolsep}{4pt}
+\caption{CIFAR-100 final koşumlarında (K5) kullanılan yapılandırmalar: naif port B0, kural R ve donmuş eşit-bütçe TPE (B2). Renk kodu uygulanmaz (yapılandırma).}\label{tab:b2-vs-r}%
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}XYYYY@{}}
+\toprule
+Parametre & B0 & R & B2 (TPE) & B2 / R \\
+\midrule
+Global lr (1024 örnek başına) & 11.5 & 23 & 3.227 & 0.140 \\
+Son-katman lr çarpanı $m$ & 1 & 10 & 10.28$^{\ast}$ & 1.028 \\
+Batch & 1024 & 512 & 512$^{\ast}$ & 1.000 \\
+Momentum & 0.85 & 0.85 & 0.814 & 0.958 \\
+Ağırlık bozunumu & 0.0153 & 0.0153 & 0.01559 & 1.019 \\
+Etiket yumuşatma $\varepsilon$ & 0.2 & 0.2 & 0.1645 & 0.823 \\
+Bias ölçekleyici & 64 & 64 & 29.12 & 0.455 \\
+Beyazlatma bias epoch & 3 & 3 & 4 & 1.333 \\
+Öteleme [px] & 2 & 2 & 1 & 0.500 \\
+Cutout [px] & 0 & 0 & 4 & -- \\
+Genişlik $w$ & 1 & 1 & 1 & 1.000 \\
+Logit ölçeği & 0.1111 & 0.1111 & 0.1698 & 1.528 \\
+Toplu normalizasyon momentumu & 0.6 & 0.6 & 0.4385 & 0.731 \\
+TTA düzeyi & 2 & 2 & 2 & 1.000 \\
+Normalizasyon & kaynak & kaynak & eğitim & -- \\
+\midrule
+SGD gövde lr (türetilmiş) & $1.46\times10^{-3}$ & $2.93\times10^{-3}$ & $4.94\times10^{-4}$ & 0.169 \\
+Son-katman lr $\eta m$ (1024 örnek başına) & 11.5 & 230 & 33.18 & 0.144 \\
+Adım @ $\tfrac12T_{94}$ & 201 & 437 & 437 & 1.000 \\
+Adım @ $T_{94}$ & 426 & 908 & 908 & 1.000 \\
+Adım @ $2T_{94}$ & 847 & 1848 & 1848 & 1.000 \\
+\botrule
+\end{tabularx}
+\footnotetext{$^{\ast}$B2'nin R'nin bir sürücüsüne ($\neq$ B0) \%5 içinde yakınsadığı değer. B2'nin üç bütçedeki donmuş parametreleri epoch dışında aynıdır ($\tfrac12T_{94}$ ve $2T_{94}$ aramaları, ikinci başlangıç olarak verilen $T_{94}$ yapılandırmasını geçemedi). Global lr ve $\eta m$ 1024 örnek başına hiperparametre ölçeğinde, SGD gövde lr momentumla normalize edilmiş türetilmiş ölçektedir. Değerler koşum \texttt{meta.json:hyp\_etkin}'den.}
+\end{table}

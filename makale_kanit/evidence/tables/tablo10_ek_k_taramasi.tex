@@ -1,0 +1,21 @@
+% OTOMATİK ÜRETİLDİ — evidence/scripts/build_tables.py (elle düzenleme; veri evidence/evidence.json)
+% kanıt id'leri: EK-AILE-H_E3, EK-AILE-H_E4, EK-AILE-H_E5, EK-AILE-H_E6, EK-AILE-H_E1, EK-AILE-H_E2, EK-PROT-delta, EK-PROT-n, EK-PROT-aile_buyuklugu, EK-AILE-dogrulanan_sayisi, EK-ESD-H_E6
+\begin{table}[!htbp]
+\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Ek ön-kayıt: ImageNet32 sınıf sayısı taraması, sınıf başına 500 eğitim görüntüsü (test; ayrı Holm ailesi). Renk: \iyi{mavi kalın} = karar kuralı sağlandı.}\label{tab:ek-k-taramasi}%
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llcccccl@{}}
+\toprule
+Id & Karşılaştırma & $K$ & Fark [pp] & \%95 GA [pp] & $p_{\mathrm{Holm}}$ & $d_z$ & Karar \\
+\midrule
+H\textsubscript{E3} & R $-$ B0 & 50 & \iyi{+2.26} & [2.07, 2.46] & $4.5\times10^{-23}$ & 3.50 & Doğrulandı \\
+H\textsubscript{E4} & R $-$ B2-akt. & 50 & \iyi{+0.66} & [0.43, 0.89] & $3.9\times10^{-6}$ & 0.88 & Doğrulandı \\
+\addlinespace
+H\textsubscript{E5} & R $-$ B0 & 100 & \iyi{+2.62} & [2.44, 2.79] & $4.6\times10^{-27}$ & 4.52 & Doğrulandı \\
+H\textsubscript{E6} & R $-$ B2-akt. & 100 & \textminus0.04 & [\textminus0.20, 0.11]$^{\ddagger}$ & 0.623 & \textminus0.08 & Desteklenmedi \\
+\addlinespace
+H\textsubscript{E1} & R $-$ B0 & 200 & \iyi{+6.00} & [5.89, 6.10] & $4.9\times10^{-49}$ & 16.96 & Doğrulandı \\
+H\textsubscript{E2} & R $-$ B2-akt. & 200 & \iyi{+0.52} & [0.39, 0.65] & $1.2\times10^{-8}$ & 1.19 & Doğrulandı \\
+\botrule
+\end{tabular*}
+\footnotetext{Karar kuralı Tablo~\ref{tab:birincil} ile aynı ($p_{\mathrm{Holm}} < 0.05$ $\wedge$ fark $\geq \delta = 0.3$~pp $\wedge$ GA alt $> 0$); Holm (6 test, ana aileden ayrı). $n = 40$ seed (2000–2039); GA: yüzdelik bootstrap ($N_{\mathrm{boot}} = 10\,000$). $K$: ImageNet32'den seçilen sınıf sayısı (sınıf başına 500 eğitim görüntüsü); $K = 100$ sınıfları ana ImageNet32-100 ile aynı. $^{\ddagger}$GA $\subset \pm\delta$ (betimsel eşdeğerlik okuması; karar değil).}
+\end{table}

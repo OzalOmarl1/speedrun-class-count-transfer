@@ -1,0 +1,179 @@
+{
+  "zaman": "2026-10-25T15:26:00",
+  "ayarlar": {
+    "calisma": "c100_T94",
+    "kip": "gercek",
+    "veri": "cifar100",
+    "n_b2": 283,
+    "T": 52.42,
+    "tohum": 20261013,
+    "n_startup": 20,
+    "arama_seedleri": [
+      3000,
+      3001
+    ],
+    "dogrulama_seedleri": [
+      3100,
+      3101,
+      3102,
+      3103,
+      3104
+    ],
+    "n_dogrulama_konfig": 10,
+    "uzay_ozeti": "8c23ee5be6b5afec",
+    "varyant_yolu": "varyantlar/B2_birlesik/airbench94_b2.py",
+    "n_egitim": 45000,
+    "n_deger": 5000,
+    "gpu_sa_hedef": 6.818,
+    "gpu_sa_tavan": null,
+    "kalibrasyon_sha256": "94bb30edb713ac517e468efeb07349b2ae4bd53278196036f978c6c28c657abc",
+    "kalibrasyon_yol": "E:\\yzmakaleuretimskill\\deney_workspace\\2-6-do-speedrun-recipes-transfer-adapting-cifar-10-f\\sonuclar\\kalibrasyon\\butce_kalibrasyon.json",
+    "kalibrasyon_durum": "OLCULMUS",
+    "optuna": "4.9.0",
+    "ek_baslangic": null,
+    "ek_baslangic_bilgi": null,
+    "uzay_parametreleri": {
+      "head_lr_m_yildiz": 10.0,
+      "head_lr_m_max_test": 40.0,
+      "hedef_genislet": null,
+      "head_lr_ust": 40.0
+    },
+    "uzay": [
+      [
+        "lr",
+        "log",
+        2.875,
+        46.0
+      ],
+      [
+        "momentum",
+        "duz",
+        0.6,
+        0.95
+      ],
+      [
+        "weight_decay",
+        "log",
+        0.003825,
+        0.0612
+      ],
+      [
+        "bias_scaler",
+        "log",
+        16.0,
+        256.0
+      ],
+      [
+        "label_smoothing",
+        "duz",
+        0.0,
+        0.75
+      ],
+      [
+        "whiten_bias_epochs",
+        "kat",
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        null
+      ],
+      [
+        "batch_size",
+        "kat",
+        [
+          512,
+          1024,
+          2048
+        ],
+        null
+      ],
+      [
+        "translate",
+        "kat",
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        null
+      ],
+      [
+        "cutout",
+        "kat",
+        [
+          0,
+          4,
+          8,
+          12
+        ],
+        null
+      ],
+      [
+        "genislik_carpani",
+        "kat",
+        [
+          0.75,
+          1.0,
+          1.5,
+          2.0
+        ],
+        null
+      ],
+      [
+        "scaling_factor",
+        "log",
+        0.027777777777777776,
+        0.4444444444444444
+      ],
+      [
+        "batchnorm_momentum",
+        "duz",
+        0.3,
+        0.9
+      ],
+      [
+        "tta_level",
+        "kat",
+        [
+          0,
+          1,
+          2
+        ],
+        null
+      ],
+      [
+        "head_lr_mult",
+        "log",
+        0.25,
+        40.0
+      ],
+      [
+        "norm",
+        "kat",
+        [
+          "kaynak",
+          "egitim"
+        ],
+        null
+      ]
+    ]
+  },
+  "butce": {
+    "n_b2_verilen": 283,
+    "deneme_hedef": 117,
+    "deneme_tamam": 117,
+    "degerlendirme_arama": 234,
+    "elenen_butce_yetersiz_veya_bellek": 0,
+    "basarisiz_tuketen": 0,
+    "kesinti_veya_butce_disi": 0,
+    "duvar_sn_arama_toplam": 20959.199999999997,
+    "duvar_sn_degerlendirme_ort": 89.56923076923076
+  }
+}

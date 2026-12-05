@@ -1,0 +1,22 @@
+% OTOMATİK ÜRETİLDİ — evidence/scripts/build_tables.py (elle düzenleme; veri evidence/evidence.json)
+% kanıt id'leri: AILE-H_P1, AILE-H_P2, AILE-H_P3, AILE-H_P4, AILE-H_P5, AILE-H_P6, AILE-H_P7, AILE-H_P8, AILE-H_P9, PROT-delta, PROT-delta_rel, PROT-n, PROT-n_uc
+\begin{table}[!htbp]
+\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Ön-kayıtlı birincil aile (CIFAR-100, Tiny-ImageNet32, ImageNet32-100 test; tek Holm ailesi). Renk: \iyi{mavi kalın} = karar kuralı sağlandı; düz = sağlanmadı.}\label{tab:birincil}%
+\begin{tabularx}{\textwidth}{@{}l>{\raggedright\arraybackslash}Xccccl@{}}
+\toprule
+Id & Karşılaştırma & Fark [pp] & \%95 GA [pp] & $p_{\mathrm{Holm}}$ & $d_z$ & Karar \\
+\midrule
+H\textsubscript{P1} & R $-$ B2, C100, $T_{94}$ & +0.14 & [0.05, 0.23] & 0.012 & 0.46 & Marj altı \\
+H\textsubscript{P2} & R $-$ B0, C100, $T_{94}$ & \iyi{+2.63} & [2.53, 2.73] & $4.4\times10^{-37}$ & 8.33 & Doğrulandı \\
+H\textsubscript{P3} & R $-$ B1, C100, $T_{94}$ & \iyi{+26.62} & [25.98, 27.27] & $7.0\times10^{-44}$ & 12.55 & Doğrulandı \\
+H\textsubscript{P4} & $A(\mathrm{R},\mathrm{B2})$, C100, $G$ & \iyi{+0.38} & [0.32, 0.45] & $3.8\times10^{-13}$ & 1.78 & Doğrulandı \\
+H\textsubscript{P5} & $\Lambda_{\mathrm{rel}}(\tfrac12T_{94}) - \Lambda_{\mathrm{rel}}(2T_{94})$ & \iyi{+7.39$^{\dagger}$} & [7.06, 7.70] & $1.4\times10^{-51}$ & 5.46 & Doğrulandı \\
+H\textsubscript{P6} & R $-$ B0, Tiny & \iyi{+6.33} & [6.20, 6.45] & $1.0\times10^{-47}$ & 15.80 & Doğrulandı \\
+H\textsubscript{P7} & R $-$ B0, IN32 & \iyi{+0.84} & [0.68, 1.00] & $7.2\times10^{-12}$ & 1.60 & Doğrulandı \\
+H\textsubscript{P8} & R $-$ B2-akt., Tiny & \iyi{+0.44} & [0.34, 0.53] & $1.8\times10^{-10}$ & 1.41 & Doğrulandı \\
+H\textsubscript{P9} & R $-$ B2-akt., IN32 & \textminus0.10 & [\textminus0.22, 0.03] & 0.158 & \textminus0.23 & Desteklenmedi \\
+\botrule
+\end{tabularx}
+\footnotetext{Karar kuralı: $p_{\mathrm{Holm}} < 0.05$ $\wedge$ fark $\geq \delta = 0.3$~pp $\wedge$ GA alt $> 0$. GA: yüzdelik bootstrap ($N_{\mathrm{boot}} = 10\,000$); $p_{\mathrm{Holm}}$: iki yönlü eşli $t$, Holm (9 test). $n = 40$ seed (H\textsubscript{P5}: $n = 69$). C100 = CIFAR-100, Tiny = Tiny-ImageNet32, IN32 = ImageNet32-100. $^{\dagger}$Göreli hata ölçeği [\% puan], $\delta_{\mathrm{rel}} = 0.98$ \% puan.}
+\end{table}

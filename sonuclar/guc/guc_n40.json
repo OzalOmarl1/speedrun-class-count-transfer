@@ -1,0 +1,106 @@
+{
+  "zaman": "2026-10-19T12:07:59",
+  "sim": 20000,
+  "rng_seed": 20261019,
+  "sabitler": {
+    "delta": 0.003,
+    "alfa": 0.05,
+    "m_holm": 9,
+    "alfa_holm_en_siki": 0.005555555555555556,
+    "sigma_run": 0.00355,
+    "sigma_d_plan": 0.005,
+    "err_T94": 0.3052,
+    "delta_rel": 0.00982961992136304,
+    "err_yarimT": 0.42,
+    "err_ikiT": 0.26
+  },
+  "formul_n": {
+    "0.27pp": 25,
+    "0.40pp": 27,
+    "0.45pp": 33,
+    "0.50pp": 40,
+    "0.52pp": 43,
+    "0.55pp": 48,
+    "0.60pp": 56,
+    "0.68pp": 71
+  },
+  "cift": {
+    "n25": {
+      "0.30pp": {
+        "guc_t": 0.4982,
+        "guc_birlesik": 0.4309,
+        "ga_baglayici": "0/300"
+      },
+      "0.35pp": {
+        "guc_t": 0.6705,
+        "guc_birlesik": 0.622,
+        "ga_baglayici": "0/300"
+      },
+      "0.40pp": {
+        "guc_t": 0.8156,
+        "guc_birlesik": 0.7845,
+        "ga_baglayici": "0/300"
+      },
+      "0.45pp": {
+        "guc_t": 0.9156,
+        "guc_birlesik": 0.8999,
+        "ga_baglayici": "0/300"
+      },
+      "0.50pp": {
+        "guc_t": 0.9678,
+        "guc_birlesik": 0.9623,
+        "ga_baglayici": "0/300"
+      },
+      "mde_birlesik_pp": 0.406
+    },
+    "n40": {
+      "0.30pp": {
+        "guc_t": 0.7962,
+        "guc_birlesik": 0.5042,
+        "ga_baglayici": "0/300"
+      },
+      "0.35pp": {
+        "guc_t": 0.9229,
+        "guc_birlesik": 0.7349,
+        "ga_baglayici": "0/300"
+      },
+      "0.40pp": {
+        "guc_t": 0.9798,
+        "guc_birlesik": 0.8951,
+        "ga_baglayici": "0/300"
+      },
+      "0.45pp": {
+        "guc_t": 0.9955,
+        "guc_birlesik": 0.9694,
+        "ga_baglayici": "0/300"
+      },
+      "0.50pp": {
+        "guc_t": 0.9993,
+        "guc_birlesik": 0.9944,
+        "ga_baglayici": "0/300"
+      },
+      "mde_birlesik_pp": 0.366
+    }
+  },
+  "H_P4": {
+    "sd_A_pp": 0.3062,
+    "n40_etki_0.30pp": {
+      "guc_t": 0.9991,
+      "guc_birlesik": 0.4985
+    },
+    "mde_birlesik_pp": 0.341
+  },
+  "H_P5": {
+    "sd_d_rel": 0.02277,
+    "sd_r_yarimT": 0.01199,
+    "sd_r_ikiT": 0.01932,
+    "delta_rel": 0.00983,
+    "n40_etki_delta_rel": {
+      "guc_t": 0.4218,
+      "guc_birlesik": 0.3996
+    },
+    "mde_birlesik_rel": 0.01383,
+    "formul_n_delta_rel": 74,
+    "mde_birlesik_pp_esdeger_T94": 0.422
+  }
+}

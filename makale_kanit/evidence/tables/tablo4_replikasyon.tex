@@ -1,0 +1,15 @@
+% OTOMATİK ÜRETİLDİ — evidence/scripts/build_tables.py (elle düzenleme; veri evidence/evidence.json)
+% kanıt id'leri: REP-rep94-ort, LIT-airbench94-C10, REP-rep94muon-ort, LIT-airbench94muon-C10
+\begin{table}[!htbp]
+\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Taban çizgisi replikasyonu: CIFAR-10 test doğruluğu, literatür ve bizim ölçümümüz (TTA dahil). Renk kodu uygulanmaz: tolerans içi = eşdeğer.}\label{tab:replikasyon}%
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccccc@{}}
+\toprule
+Reçete & Literatür [\%] & Bizim [\%] & $n$ & Tolerans [pp] & Karar \\
+\midrule
+airbench94 & 94.01 & 93.99\,$\pm$\,0.14 & 27 & $\pm$0.26 & Yeşil \\
+airbench94\_muon$^{\ast}$ & 94.01 & 94.01\,$\pm$\,0.12 & 12 & $\pm$0.26 & Yeşil \\
+\botrule
+\end{tabular*}
+\footnotetext{Literatür sütunu literatürden alınmıştır: airbench94 \cite{jordan_2024_airbench} (kaynağın 4. tablosu, $n = 10\,000$, std 0.128 pt); airbench94\_muon (resmî depodaki betik açıklaması, \url{https://github.com/KellerJordan/cifar10-airbench}, $n = 200$). Aynı donanımda üretilmemiştir; tolerans = 2 $\times$ literatür std. Bizim seed'lerimiz 0--24 (muon: 0--9) ve ön-uçuş 900, 901. $^{\ast}$\texttt{torch.compile} ile derlenmiş; airbench94 derlemesiz.}
+\end{table}

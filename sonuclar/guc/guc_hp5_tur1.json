@@ -1,0 +1,35 @@
+{
+  "zaman": "2026-10-19T22:10:50",
+  "sim": 20000,
+  "rng_seed": 20261019,
+  "girdi": {
+    "err_yarimT": 0.385,
+    "err_ikiT": 0.275,
+    "sd_yarimT": 0.00425,
+    "sd_ikiT": 0.00301,
+    "delta_rel": 0.00982961992136304,
+    "alfa_holm_en_siki": 0.005555555555555556,
+    "kaynak": "sonuclar/tahlil-tur1.md §5 (H03 0.5×/2×, n=15)"
+  },
+  "sd_d_rel": 0.02195,
+  "sd_r_yarimT": 0.01558,
+  "sd_r_ikiT": 0.01547,
+  "formul_n": 69,
+  "guc": {
+    "n40": {
+      "guc_t": 0.4674,
+      "guc_birlesik_deltada": 0.4334,
+      "mde_birlesik_rel": 0.01346
+    },
+    "n66": {
+      "guc_t": 0.7781,
+      "guc_birlesik_deltada": 0.4999,
+      "mde_birlesik_rel": 0.01209
+    },
+    "n69": {
+      "guc_t": 0.8002,
+      "guc_birlesik_deltada": 0.5089,
+      "mde_birlesik_rel": 0.01209
+    }
+  }
+}

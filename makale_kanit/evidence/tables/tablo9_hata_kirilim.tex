@@ -1,0 +1,31 @@
+% OTOMATİK ÜRETİLDİ — evidence/scripts/build_tables.py (elle düzenleme; veri evidence/evidence.json)
+% kanıt id'leri: KIR-CIFAR-100-G05-R-B0-acc, KIR-CIFAR-100-G05-R-B0-super_ici_hata, KIR-CIFAR-100-G05-R-B0-super_arasi_hata, KIR-CIFAR-100-G05-R-B0-test_nll, KIR-CIFAR-100-G05-R-B0-test_ece, KIR-CIFAR-100-G05-R-B2-acc, KIR-CIFAR-100-G05-R-B2-super_ici_hata, KIR-CIFAR-100-G05-R-B2-super_arasi_hata, KIR-CIFAR-100-G05-R-B2-test_nll, KIR-CIFAR-100-G05-R-B2-test_ece, KIR-CIFAR-100-G1-R-B0-acc, KIR-CIFAR-100-G1-R-B0-super_ici_hata, KIR-CIFAR-100-G1-R-B0-super_arasi_hata, KIR-CIFAR-100-G1-R-B0-test_nll, KIR-CIFAR-100-G1-R-B0-test_ece, KIR-CIFAR-100-G1-R-B2-acc, KIR-CIFAR-100-G1-R-B2-super_ici_hata, KIR-CIFAR-100-G1-R-B2-super_arasi_hata, KIR-CIFAR-100-G1-R-B2-test_nll, KIR-CIFAR-100-G1-R-B2-test_ece, KIR-CIFAR-100-G1-R-B1-acc, KIR-CIFAR-100-G1-R-B1-super_ici_hata, KIR-CIFAR-100-G1-R-B1-super_arasi_hata, KIR-CIFAR-100-G1-R-B1-test_nll, KIR-CIFAR-100-G1-R-B1-test_ece, KIR-CIFAR-100-G2-R-B0-acc, KIR-CIFAR-100-G2-R-B0-super_ici_hata, KIR-CIFAR-100-G2-R-B0-super_arasi_hata, KIR-CIFAR-100-G2-R-B0-test_nll, KIR-CIFAR-100-G2-R-B0-test_ece, KIR-CIFAR-100-G2-R-B2-acc, KIR-CIFAR-100-G2-R-B2-super_ici_hata, KIR-CIFAR-100-G2-R-B2-super_arasi_hata, KIR-CIFAR-100-G2-R-B2-test_nll, KIR-CIFAR-100-G2-R-B2-test_ece, KIR-Tiny-ImageNet32-Th-R-B0-acc, KIR-Tiny-ImageNet32-Th-R-B0-test_nll, KIR-Tiny-ImageNet32-Th-R-B0-test_ece, KIR-Tiny-ImageNet32-Th-R-B2_aktarim-acc, KIR-Tiny-ImageNet32-Th-R-B2_aktarim-test_nll, KIR-Tiny-ImageNet32-Th-R-B2_aktarim-test_ece, KIR-Tiny-ImageNet32-Th-R-B2_hedef-acc, KIR-Tiny-ImageNet32-Th-R-B2_hedef-test_nll, KIR-Tiny-ImageNet32-Th-R-B2_hedef-test_ece, KIR-ImageNet32-100-Th-R-B0-acc, KIR-ImageNet32-100-Th-R-B0-test_nll, KIR-ImageNet32-100-Th-R-B0-test_ece, KIR-ImageNet32-100-Th-R-B2_aktarim-acc, KIR-ImageNet32-100-Th-R-B2_aktarim-test_nll, KIR-ImageNet32-100-Th-R-B2_aktarim-test_ece
+\begin{table}[!htbp]
+\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Test hata kırılımı: eşli farklar [pp; NLL nat], nominal ve düzeltmesiz. \iyi{Mavi kalın} R lehine, \kotu{kırmızı eğik} R aleyhine; ölçüt dipnotta.}\label{tab:hata-kirilim}%
+\begin{tabularx}{\textwidth}{@{}llYYYYY@{}}
+\toprule
+ & & \multicolumn{5}{c}{$\Delta$ = R $-$ karşıt} \\
+\cmidrule(lr){3-7}
+Veri, bütçe & Karşıt & Doğr. & Süp.-içi & Süp.-arası & NLL [nat] & ECE \\
+\midrule
+C100, $\tfrac12T_{94}$ & B0 & \iyi{+6.47} & \iyi{\textminus1.83} & \iyi{\textminus4.64} & \iyi{\textminus0.422} & \iyi{\textminus7.38} \\
+ & B2 & \iyi{+1.32} & \iyi{\textminus0.23} & \iyi{\textminus1.09} & \iyi{\textminus0.045} & \iyi{\textminus0.28} \\
+\addlinespace
+C100, $T_{94}$ & B0 & \iyi{+2.63} & \iyi{\textminus0.96} & \iyi{\textminus1.67} & \iyi{\textminus0.214} & \iyi{\textminus5.23} \\
+ & B2 & +0.14 & \iyi{\textminus0.15} & +0.01 & \kotu{+0.014} & \kotu{+0.69} \\
+ & B1 & \iyi{+26.62} & \iyi{\textminus4.42} & \iyi{\textminus22.20} & \iyi{\textminus0.760} & \kotu{+19.93} \\
+\addlinespace
+C100, $2T_{94}$ & B0 & \iyi{+1.58} & \iyi{\textminus0.63} & \iyi{\textminus0.95} & \iyi{\textminus0.165} & \iyi{\textminus4.30} \\
+ & B2 & \textminus0.08 & \iyi{\textminus0.10} & \kotu{+0.18} & \kotu{+0.018} & \kotu{+0.90} \\
+\addlinespace
+Tiny & B0 & \iyi{+6.33} & -- & -- & \iyi{\textminus0.491} & \iyi{\textminus6.06} \\
+ & B2-akt. & \iyi{+0.44} & -- & -- & \iyi{\textminus0.043} & \iyi{\textminus1.30} \\
+ & B2-hedef & +0.20 & -- & -- & \iyi{\textminus0.366} & \iyi{\textminus11.58} \\
+\addlinespace
+IN32 & B0 & \iyi{+0.84} & -- & -- & \iyi{\textminus0.128} & \iyi{\textminus4.04} \\
+ & B2-akt. & \textminus0.10 & -- & -- & \kotu{+0.024} & \kotu{+1.07} \\
+\botrule
+\end{tabularx}
+\footnotetext{Renk ölçütü: Doğr. sütununda $|\Delta| \geq \delta = 0.3$~pp ve GA sıfırı dışlıyor (Tablo~\ref{tab:birincil}'in marjı); öteki sütunlarda eşli \%95 GA sıfırı dışlıyor. Süp.-içi/arası: yanlış tahminin aynı/başka süper-sınıfta olma oranı (doğr. + süp.-içi + süp.-arası = 1); kaba (süper-sınıf) doğruluk farkı süp.-arası farkının eksi işaretlisidir. C100 = CIFAR-100, Tiny = Tiny-ImageNet32, IN32 = ImageNet32-100. CIFAR-100'de seed 1000--1039 ($n = 40$); hedeflerde tahmin dosyası yok, yalnız doğruluk/NLL/ECE. K5 sonrası betimsel; düzeltmesiz.}
+\end{table}

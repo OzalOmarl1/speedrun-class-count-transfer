@@ -1,0 +1,34 @@
+% OTOMATİK ÜRETİLDİ — evidence/scripts/build_tables.py (elle düzenleme; veri evidence/evidence.json)
+% kanıt id'leri: KAYIT-K3_replikasyon/B0/B1/kalibrasyon-kosum_dizini, KAYIT-K3_replikasyon/B0/B1/kalibrasyon-rc_degil0, KAYIT-K3_replikasyon/B0/B1/kalibrasyon-gpu_sa, KAYIT-K4_tur_1-kosum_dizini, KAYIT-K4_tur_1-rc_degil0, KAYIT-K4_tur_1-gpu_sa, KAYIT-K4_tur_2-kosum_dizini, KAYIT-K4_tur_2-rc_degil0, KAYIT-K4_tur_2-gpu_sa, KAYIT-K4_tur_3-kosum_dizini, KAYIT-K4_tur_3-rc_degil0, KAYIT-K4_tur_3-gpu_sa, KAYIT-K4_tur_4-kosum_dizini, KAYIT-K4_tur_4-rc_degil0, KAYIT-K4_tur_4-gpu_sa, KAYIT-B2_TPE_araması-kosum_dizini, KAYIT-B2_TPE_araması-rc_degil0, KAYIT-B2_TPE_araması-gpu_sa, KAYIT-K5_final-kosum_dizini, KAYIT-K5_final-rc_degil0, KAYIT-K5_final-gpu_sa, KAYIT-TOPLAM-kosum_dizini, KAYIT-TOPLAM-rc_degil0, KAYIT-TOPLAM-gpu_sa, EK-KAYIT-disi-mek-head-kosum_dizini, EK-KAYIT-disi-mek-head-rc_degil0, EK-KAYIT-disi-mek-head-gpu_sa, EK-KAYIT-disi-kuyruksuz-kosum_dizini, EK-KAYIT-disi-kuyruksuz-rc_degil0, EK-KAYIT-disi-kuyruksuz-gpu_sa, EK-KAYIT-kal-kosum_dizini, EK-KAYIT-kal-rc_degil0, EK-KAYIT-kal-gpu_sa, EK-KAYIT-b0-kosum_dizini, EK-KAYIT-b0-rc_degil0, EK-KAYIT-b0-gpu_sa, EK-KAYIT-final-kosum_dizini, EK-KAYIT-final-rc_degil0, EK-KAYIT-final-gpu_sa, EK-KAYIT-suretekrar-kosum_dizini, EK-KAYIT-suretekrar-rc_degil0, EK-KAYIT-suretekrar-gpu_sa, EK-KAYIT-sonda-kosum_dizini, EK-KAYIT-sonda-rc_degil0, EK-KAYIT-sonda-gpu_sa, EK-KAYIT-TOPLAM-kosum_dizini, EK-KAYIT-TOPLAM-rc_degil0, EK-KAYIT-TOPLAM-gpu_sa, EK-KAYIT-PROJE-kosum_dizini, EK-KAYIT-PROJE-rc_degil0, EK-KAYIT-PROJE-gpu_sa, EK-KAYIT-final-done_yok, EK-KAYIT-PROJE-done_yok, EK-SURE-dogruluk_ihlal
+\begin{table}[!htbp]
+\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Deney kaydı: faz başına koşum sayısı, başarısız koşum ve GPU-saat. Renk kodu uygulanmaz (betimsel).}\label{tab:deney-kaydi}%
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}XcYYY@{}}
+\toprule
+Faz & Bölüm & Koşum & rc $\neq 0$ & GPU-sa \\
+\midrule
+K3: replikasyon, B0/B1, kalibrasyon & val & 262 & 1 & 12.44 \\
+K4 tur 1: kartlar & val & 194 & 0 & 5.51 \\
+K4 tur 2: kartlar & val & 109 & 2 & 2.60 \\
+K4 tur 3: kartlar & val & 62 & 0 & 2.21 \\
+K4 tur 4: H11 birleşim & val & 145 & 0 & 3.97 \\
+B2 TPE araması (CIFAR-100 + Tiny B2-hedef) & val & 688 & 0 & 21.54 \\
+K5 final (test, bir kez) & test & 836 & 0 & 28.38 \\
+\midrule
+Ara toplam (K3–K5) &  & 2296 & 3 & 76.66 \\
+\midrule
+Mekanizma ölçümü (head; post-hoc) & val & 21 & 0 & 0.62 \\
+Mekanizma duman (kuyruk dışı) & val & 1 & 0 & 0.04 \\
+\midrule
+EK: kalibrasyon (doğruluk gizli) & val & 24 & 0 & 0.36 \\
+EK: $T_{94}^{\mathrm{hedef}}$ için B0 (seed 2000--2004) & test & 15 & 0 & 0.43 \\
+EK: final (R, B2-akt., B0; $K$ = 50/100/200) & test & 347 & 1 & 10.50 \\
+EK: süre tekrarı$^{a}$ & test & 76 & 0 & 3.27 \\
+EK: hız sondası & val & 28 & 2 & 1.48 \\
+EK ara toplamı &  & 490 & 3 & 16.04 \\
+\midrule
+Proje toplamı &  & 2808 & 6 & 93.36 \\
+\botrule
+\end{tabularx}
+\footnotetext{GPU-sa = koşum başına duvar süresi toplamı (ısınma ve değerlendirme dahil). Kaynak: koşum dizinlerindeki \texttt{.done} kayıtları; K3 adı \texttt{K3\_replikasyon/B0/B1/kalibrasyon}. EK = ayrı mühürlü ek ön-kayıt (ImageNet32 sınıf sayısı taraması). $^{a}$Süre bandı dışındaki koşumların aynı seed ile süre tekrarı; doğruluk her zaman orijinal koşumdan alınır. EK final satırındaki 1 kesik koşumun \texttt{.done} kaydı yoktur (koşum sayısında var, GPU-sa'da yok); hız sondalarının ikisi eşzamanlı koştuğundan duvar toplamı o aralıkta örtüşür.}
+\end{table}

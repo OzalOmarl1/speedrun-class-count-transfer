@@ -1,0 +1,1199 @@
+{
+  "calisma": "c100_T94x05",
+  "kip": "gercek",
+  "zaman": "2026-10-25T17:05:30",
+  "veri": "cifar100",
+  "T": 26.21,
+  "konfig_ozet": "88ad1c464a62",
+  "params": {
+    "lr": 3.2266512731370858,
+    "momentum": 0.8139905044669974,
+    "weight_decay": 0.015588889220191223,
+    "bias_scaler": 29.119893209487188,
+    "label_smoothing": 0.16450381993571428,
+    "whiten_bias_epochs": 4,
+    "batch_size": 512,
+    "translate": 1,
+    "cutout": 4,
+    "genislik_carpani": 1.0,
+    "scaling_factor": 0.16975616010033595,
+    "batchnorm_momentum": 0.43851712885587657,
+    "tta_level": 2,
+    "head_lr_mult": 10.281938894470414,
+    "norm": "egitim"
+  },
+  "hyp_json": {
+    "opt": {
+      "train_epochs": 5.208147666289081,
+      "batch_size": 512,
+      "lr": 3.2266512731370858,
+      "momentum": 0.8139905044669974,
+      "weight_decay": 0.015588889220191223,
+      "bias_scaler": 29.119893209487188,
+      "label_smoothing": 0.16450381993571428,
+      "whiten_bias_epochs": 4,
+      "head_lr_mult": 10.281938894470414
+    },
+    "aug": {
+      "translate": 1,
+      "cutout": 4
+    },
+    "net": {
+      "widths": {
+        "block1": 64,
+        "block2": 256,
+        "block3": 256
+      },
+      "batchnorm_momentum": 0.43851712885587657,
+      "scaling_factor": 0.16975616010033595,
+      "tta_level": 2
+    }
+  },
+  "norm": "egitim",
+  "epoch": {
+    "epoch": 5.208147666289081,
+    "adim_toplam": 454,
+    "adim_per_epoch": 87,
+    "t_sabit_sn": 0.9529656414519361,
+    "t_adim_sn": 0.05574164911500653,
+    "t_epoch_sn": 4.849523473005568,
+    "beklenen_sure_sn": 26.2596743396649,
+    "T": 26.21,
+    "kalibrasyon_durum": "OLCULMUS"
+  },
+  "varyant_yolu": "varyantlar/B2_birlesik/airbench94_b2.py",
+  "yedi_ort": 0.6599142721721104,
+  "yedi_seed": [
+    0.6657999753952026,
+    0.6656000018119812,
+    0.6570000052452087,
+    0.6609999537467957,
+    0.6577999591827393,
+    0.6552000045776367,
+    0.6570000052452087
+  ],
+  "dogrulama": [
+    {
+      "arama_sirasi": 0,
+      "deneme": 1,
+      "k": 1,
+      "konfig_ozet": "88ad1c464a62",
+      "arama_ort": 0.6656999886035919,
+      "dogrulama_ort": 0.6575999855995178,
+      "yedi_ort": 0.6599142721721104,
+      "yedi_std": 0.004317180219028554,
+      "dogrulama_seed": [
+        0.6570000052452087,
+        0.6609999537467957,
+        0.6577999591827393,
+        0.6552000045776367,
+        0.6570000052452087
+      ],
+      "arama_seed": [
+        0.6657999753952026,
+        0.6656000018119812
+      ],
+      "params": {
+        "lr": 3.2266512731370858,
+        "momentum": 0.8139905044669974,
+        "weight_decay": 0.015588889220191223,
+        "bias_scaler": 29.119893209487188,
+        "label_smoothing": 0.16450381993571428,
+        "whiten_bias_epochs": 4,
+        "batch_size": 512,
+        "translate": 1,
+        "cutout": 4,
+        "genislik_carpani": 1.0,
+        "scaling_factor": 0.16975616010033595,
+        "batchnorm_momentum": 0.43851712885587657,
+        "tta_level": 2,
+        "head_lr_mult": 10.281938894470414,
+        "norm": "egitim"
+      },
+      "epoch": {
+        "epoch": 5.208147666289081,
+        "adim_toplam": 454,
+        "adim_per_epoch": 87,
+        "t_sabit_sn": 0.9529656414519361,
+        "t_adim_sn": 0.05574164911500653,
+        "t_epoch_sn": 4.849523473005568,
+        "beklenen_sure_sn": 26.2596743396649,
+        "T": 26.21,
+        "kalibrasyon_durum": "OLCULMUS"
+      },
+      "hyp": {
+        "opt": {
+          "train_epochs": 5.208147666289081,
+          "batch_size": 512,
+          "lr": 3.2266512731370858,
+          "momentum": 0.8139905044669974,
+          "weight_decay": 0.015588889220191223,
+          "bias_scaler": 29.119893209487188,
+          "label_smoothing": 0.16450381993571428,
+          "whiten_bias_epochs": 4,
+          "head_lr_mult": 10.281938894470414
+        },
+        "aug": {
+          "translate": 1,
+          "cutout": 4
+        },
+        "net": {
+          "widths": {
+            "block1": 64,
+            "block2": 256,
+            "block3": 256
+          },
+          "batchnorm_momentum": 0.43851712885587657,
+          "scaling_factor": 0.16975616010033595,
+          "tta_level": 2
+        }
+      },
+      "sure_denetim_dogrulama": {
+        "n": 5,
+        "medyan": 26.548098266601563,
+        "oran": 1.0128995904846074,
+        "alt": 24.8995,
+        "ust": 27.520500000000002,
+        "gecerli": true
+      },
+      "duvar_sn": [
+        57.1,
+        56.0,
+        57.0,
+        57.0,
+        56.2
+      ]
+    },
+    {
+      "arama_sirasi": 1,
+      "deneme": 14,
+      "k": 14,
+      "konfig_ozet": "a4ab30a02843",
+      "arama_ort": 0.6259999871253967,
+      "dogrulama_ort": 0.6273999810218811,
+      "yedi_ort": 0.6269999827657428,
+      "yedi_std": 0.005964334829674088,
+      "dogrulama_seed": [
+        0.6261999607086182,
+        0.6297999620437622,
+        0.621399998664856,
+        0.6277999877929688,
+        0.6317999958992004
+      ],
+      "arama_seed": [
+        0.6345999836921692,
+        0.6173999905586243
+      ],
+      "params": {
+        "lr": 13.188985632550262,
+        "momentum": 0.762483721768469,
+        "weight_decay": 0.018821807027120337,
+        "bias_scaler": 100.52551249332383,
+        "label_smoothing": 0.04539117630507952,
+        "whiten_bias_epochs": 4,
+        "batch_size": 512,
+        "translate": 4,
+        "cutout": 4,
+        "genislik_carpani": 1.0,
+        "scaling_factor": 0.10101669858336441,
+        "batchnorm_momentum": 0.8502509363089048,
+        "tta_level": 1,
+        "head_lr_mult": 2.5091671887544242,
+        "norm": "egitim"
+      },
+      "epoch": {
+        "epoch": 5.295231556169202,
+        "adim_toplam": 461,
+        "adim_per_epoch": 87,
+        "t_sabit_sn": 0.5306502733576586,
+        "t_adim_sn": 0.05574164911500653,
+        "t_epoch_sn": 4.849523473005568,
+        "beklenen_sure_sn": 26.22755051537567,
+        "T": 26.21,
+        "kalibrasyon_durum": "OLCULMUS"
+      },
+      "hyp": {
+        "opt": {
+          "train_epochs": 5.295231556169202,
+          "batch_size": 512,
+          "lr": 13.188985632550262,
+          "momentum": 0.762483721768469,
+          "weight_decay": 0.018821807027120337,
+          "bias_scaler": 100.52551249332383,
+          "label_smoothing": 0.04539117630507952,
+          "whiten_bias_epochs": 4,
+          "head_lr_mult": 2.5091671887544242
+        },
+        "aug": {
+          "translate": 4,
+          "cutout": 4
+        },
+        "net": {
+          "widths": {
+            "block1": 64,
+            "block2": 256,
+            "block3": 256
+          },
+          "batchnorm_momentum": 0.8502509363089048,
+          "scaling_factor": 0.10101669858336441,
+          "tta_level": 1
+        }
+      },
+      "sure_denetim_dogrulama": {
+        "n": 5,
+        "medyan": 26.643308344841003,
+        "oran": 1.0165321764533004,
+        "alt": 24.8995,
+        "ust": 27.520500000000002,
+        "gecerli": true
+      },
+      "duvar_sn": [
+        57.4,
+        56.5,
+        56.2,
+        57.1,
+        57.3
+      ]
+    },
+    {
+      "arama_sirasi": 2,
+      "deneme": 0,
+      "k": 0,
+      "konfig_ozet": "c1f685451a73",
+      "arama_ort": 0.6096000075340271,
+      "dogrulama_ort": 0.6095999717712403,
+      "yedi_ort": 0.6095999819891793,
+      "yedi_std": 0.004156929215387124,
+      "dogrulama_seed": [
+        0.6067999601364136,
+        0.6067999601364136,
+        0.6075999736785889,
+        0.611799955368042,
+        0.6150000095367432
+      ],
+      "arama_seed": [
+        0.6146000027656555,
+        0.6046000123023987
+      ],
+      "params": {
+        "lr": 11.5,
+        "momentum": 0.85,
+        "weight_decay": 0.0153,
+        "bias_scaler": 64.0,
+        "label_smoothing": 0.2,
+        "whiten_bias_epochs": 3,
+        "batch_size": 1024,
+        "translate": 2,
+        "cutout": 0,
+        "genislik_carpani": 1.0,
+        "scaling_factor": 0.1111111111111111,
+        "batchnorm_momentum": 0.6,
+        "tta_level": 2,
+        "head_lr_mult": 1.0,
+        "norm": "kaynak"
+      },
+      "epoch": {
+        "epoch": 4.825971301343333,
+        "adim_toplam": 208,
+        "adim_per_epoch": 43,
+        "t_sabit_sn": 0.9529656414519361,
+        "t_adim_sn": 0.12171081330213446,
+        "t_epoch_sn": 5.233564971991782,
+        "beklenen_sure_sn": 26.268814808295904,
+        "T": 26.21,
+        "kalibrasyon_durum": "OLCULMUS"
+      },
+      "hyp": {
+        "opt": {
+          "train_epochs": 4.825971301343333,
+          "batch_size": 1024,
+          "lr": 11.5,
+          "momentum": 0.85,
+          "weight_decay": 0.0153,
+          "bias_scaler": 64.0,
+          "label_smoothing": 0.2,
+          "whiten_bias_epochs": 3,
+          "head_lr_mult": 1.0
+        },
+        "aug": {
+          "translate": 2,
+          "cutout": 0
+        },
+        "net": {
+          "widths": {
+            "block1": 64,
+            "block2": 256,
+            "block3": 256
+          },
+          "batchnorm_momentum": 0.6,
+          "scaling_factor": 0.1111111111111111,
+          "tta_level": 2
+        }
+      },
+      "sure_denetim_dogrulama": {
+        "n": 5,
+        "medyan": 26.26221363687515,
+        "oran": 1.0019921265499865,
+        "alt": 24.8995,
+        "ust": 27.520500000000002,
+        "gecerli": true
+      },
+      "duvar_sn": [
+        55.9,
+        56.8,
+        57.0,
+        57.1,
+        56.8
+      ]
+    },
+    {
+      "arama_sirasi": 3,
+      "deneme": 2,
+      "k": 2,
+      "konfig_ozet": "4b87ae700c8f",
+      "arama_ort": 0.6044999659061432,
+      "dogrulama_ort": 0.603279983997345,
+      "yedi_ort": 0.6036285502570016,
+      "yedi_std": 0.004307247653826473,
+      "dogrulama_seed": [
+        0.5983999967575073,
+        0.6074000000953674,
+        0.6015999913215637,
+        0.6093999743461609,
+        0.5995999574661255
+      ],
+      "arama_seed": [
+        0.6071999669075012,
+        0.6017999649047852
+      ],
+      "params": {
+        "lr": 19.385086655310936,
+        "momentum": 0.8976343266436998,
+        "weight_decay": 0.0343794702614054,
+        "bias_scaler": 32.656257407423475,
+        "label_smoothing": 0.5646191331940627,
+        "whiten_bias_epochs": 5,
+        "batch_size": 512,
+        "translate": 1,
+        "cutout": 12,
+        "genislik_carpani": 1.0,
+        "scaling_factor": 0.10928572581229047,
+        "batchnorm_momentum": 0.6324253091835528,
+        "tta_level": 2,
+        "head_lr_mult": 3.139630498515498,
+        "norm": "kaynak"
+      },
+      "epoch": {
+        "epoch": 5.208147666289081,
+        "adim_toplam": 454,
+        "adim_per_epoch": 87,
+        "t_sabit_sn": 0.9529656414519361,
+        "t_adim_sn": 0.05574164911500653,
+        "t_epoch_sn": 4.849523473005568,
+        "beklenen_sure_sn": 26.2596743396649,
+        "T": 26.21,
+        "kalibrasyon_durum": "OLCULMUS"
+      },
+      "hyp": {
+        "opt": {
+          "train_epochs": 5.208147666289081,
+          "batch_size": 512,
+          "lr": 19.385086655310936,
+          "momentum": 0.8976343266436998,
+          "weight_decay": 0.0343794702614054,
+          "bias_scaler": 32.656257407423475,
+          "label_smoothing": 0.5646191331940627,
+          "whiten_bias_epochs": 5,
+          "head_lr_mult": 3.139630498515498
+        },
+        "aug": {
+          "translate": 1,
+          "cutout": 12
+        },
+        "net": {
+          "widths": {
+            "block1": 64,
+            "block2": 256,
+            "block3": 256
+          },
+          "batchnorm_momentum": 0.6324253091835528,
+          "scaling_factor": 0.10928572581229047,
+          "tta_level": 2
+        }
+      },
+      "sure_denetim_dogrulama": {
+        "n": 5,
+        "medyan": 26.643824285507208,
+        "oran": 1.0165518613318278,
+        "alt": 24.8995,
+        "ust": 27.520500000000002,
+        "gecerli": true
+      },
+      "duvar_sn": [
+        56.3,
+        57.2,
+        57.2,
+        56.4,
+        56.0
+      ]
+    },
+    {
+      "arama_sirasi": 4,
+      "deneme": 5,
+      "k": 5,
+      "konfig_ozet": "7f6ad4496091",
+      "arama_ort": 0.567499965429306,
+      "dogrulama_ort": 0.5504399836063385,
+      "yedi_ort": 0.5553142641271863,
+      "yedi_std": 0.033594215546149574,
+      "dogrulama_seed": [
+        0.5875999927520752,
+        0.5497999787330627,
+        0.5503999590873718,
+        0.5681999921798706,
+        0.49619999527931213
+      ],
+      "arama_seed": [
+        0.5967999696731567,
+        0.5381999611854553
+      ],
+      "params": {
+        "lr": 3.755545801626009,
+        "momentum": 0.7877335826736649,
+        "weight_decay": 0.056975331377253025,
+        "bias_scaler": 22.571196041356224,
+        "label_smoothing": 0.13144649151488458,
+        "whiten_bias_epochs": 0,
+        "batch_size": 512,
+        "translate": 0,
+        "cutout": 8,
+        "genislik_carpani": 1.0,
+        "scaling_factor": 0.3270915193196455,
+        "batchnorm_momentum": 0.8714796059551781,
+        "tta_level": 0,
+        "head_lr_mult": 20.77871488733253,
+        "norm": "kaynak"
+      },
+      "epoch": {
+        "epoch": 5.315164005941101,
+        "adim_toplam": 463,
+        "adim_per_epoch": 87,
+        "t_sabit_sn": 0.4339873903143282,
+        "t_adim_sn": 0.05574164911500653,
+        "t_epoch_sn": 4.849523473005568,
+        "beklenen_sure_sn": 26.242370930562352,
+        "T": 26.21,
+        "kalibrasyon_durum": "OLCULMUS"
+      },
+      "hyp": {
+        "opt": {
+          "train_epochs": 5.315164005941101,
+          "batch_size": 512,
+          "lr": 3.755545801626009,
+          "momentum": 0.7877335826736649,
+          "weight_decay": 0.056975331377253025,
+          "bias_scaler": 22.571196041356224,
+          "label_smoothing": 0.13144649151488458,
+          "whiten_bias_epochs": 0,
+          "head_lr_mult": 20.77871488733253
+        },
+        "aug": {
+          "translate": 0,
+          "cutout": 8
+        },
+        "net": {
+          "widths": {
+            "block1": 64,
+            "block2": 256,
+            "block3": 256
+          },
+          "batchnorm_momentum": 0.8714796059551781,
+          "scaling_factor": 0.3270915193196455,
+          "tta_level": 0
+        }
+      },
+      "sure_denetim_dogrulama": {
+        "n": 5,
+        "medyan": 25.975118371486666,
+        "oran": 0.991038472777057,
+        "alt": 24.8995,
+        "ust": 27.520500000000002,
+        "gecerli": true
+      },
+      "duvar_sn": [
+        57.4,
+        56.5,
+        56.6,
+        57.7,
+        56.4
+      ]
+    },
+    {
+      "arama_sirasi": 5,
+      "deneme": 6,
+      "k": 6,
+      "konfig_ozet": "c3cb8fdcbfee",
+      "arama_ort": 0.5583999752998352,
+      "dogrulama_ort": 0.5601599931716919,
+      "yedi_ort": 0.55965713092259,
+      "yedi_std": 0.003853506855098477,
+      "dogrulama_seed": [
+        0.5541999936103821,
+        0.5619999766349792,
+        0.5623999834060669,
+        0.5568000078201294,
+        0.5654000043869019
+      ],
+      "arama_seed": [
+        0.5593999624252319,
+        0.5573999881744385
+      ],
+      "params": {
+        "lr": 21.356979321267197,
+        "momentum": 0.9356612909984281,
+        "weight_decay": 0.014583071510561764,
+        "bias_scaler": 19.893553017108637,
+        "label_smoothing": 0.11934776604344619,
+        "whiten_bias_epochs": 5,
+        "batch_size": 1024,
+        "translate": 4,
+        "cutout": 4,
+        "genislik_carpani": 0.75,
+        "scaling_factor": 0.08799460579955395,
+        "batchnorm_momentum": 0.40431834338463263,
+        "tta_level": 0,
+        "head_lr_mult": 0.8370594733674754,
+        "norm": "egitim"
+      },
+      "epoch": {
+        "epoch": 6.593957696591946,
+        "adim_toplam": 284,
+        "adim_per_epoch": 43,
+        "t_sabit_sn": 0.5016836439831194,
+        "t_adim_sn": 0.09066904122572027,
+        "t_epoch_sn": 3.8987687727059717,
+        "beklenen_sure_sn": 26.251691352087676,
+        "T": 26.21,
+        "kalibrasyon_durum": "OLCULMUS"
+      },
+      "hyp": {
+        "opt": {
+          "train_epochs": 6.593957696591946,
+          "batch_size": 1024,
+          "lr": 21.356979321267197,
+          "momentum": 0.9356612909984281,
+          "weight_decay": 0.014583071510561764,
+          "bias_scaler": 19.893553017108637,
+          "label_smoothing": 0.11934776604344619,
+          "whiten_bias_epochs": 5,
+          "head_lr_mult": 0.8370594733674754
+        },
+        "aug": {
+          "translate": 4,
+          "cutout": 4
+        },
+        "net": {
+          "widths": {
+            "block1": 48,
+            "block2": 192,
+            "block3": 192
+          },
+          "batchnorm_momentum": 0.40431834338463263,
+          "scaling_factor": 0.08799460579955395,
+          "tta_level": 0
+        }
+      },
+      "sure_denetim_dogrulama": {
+        "n": 5,
+        "medyan": 26.376882026672366,
+        "oran": 1.0063671128070342,
+        "alt": 24.8995,
+        "ust": 27.520500000000002,
+        "gecerli": true
+      },
+      "duvar_sn": [
+        56.5,
+        56.5,
+        56.6,
+        57.0,
+        56.9
+      ]
+    },
+    {
+      "arama_sirasi": 6,
+      "deneme": 13,
+      "k": 13,
+      "konfig_ozet": "60c5b0bd7d05",
+      "arama_ort": 0.5285999774932861,
+      "dogrulama_ort": 0.5323999881744385,
+      "yedi_ort": 0.5313142708369664,
+      "yedi_std": 0.040482400661634436,
+      "dogrulama_seed": [
+        0.5825999975204468,
+        0.5582000017166138,
+        0.5507999658584595,
+        0.4779999852180481,
+        0.49239999055862427
+      ],
+      "arama_seed": [
+        0.4991999864578247,
+        0.5579999685287476
+      ],
+      "params": {
+        "lr": 29.243091032849172,
+        "momentum": 0.8468675470308892,
+        "weight_decay": 0.02356665157491089,
+        "bias_scaler": 63.63092612428177,
+        "label_smoothing": 0.4262904806834711,
+        "whiten_bias_epochs": 1,
+        "batch_size": 512,
+        "translate": 4,
+        "cutout": 0,
+        "genislik_carpani": 2.0,
+        "scaling_factor": 0.06462171219634956,
+        "batchnorm_momentum": 0.4762681453245261,
+        "tta_level": 1,
+        "head_lr_mult": 22.902557362141977,
+        "norm": "egitim"
+      },
+      "epoch": {
+        "epoch": 2.024272317037391,
+        "adim_toplam": 177,
+        "adim_per_epoch": 87,
+        "t_sabit_sn": 1.256568049662928,
+        "t_adim_sn": 0.14169094468485396,
+        "t_epoch_sn": 12.327112187582294,
+        "beklenen_sure_sn": 26.33586525888208,
+        "T": 26.21,
+        "kalibrasyon_durum": "OLCULMUS"
+      },
+      "hyp": {
+        "opt": {
+          "train_epochs": 2.024272317037391,
+          "batch_size": 512,
+          "lr": 29.243091032849172,
+          "momentum": 0.8468675470308892,
+          "weight_decay": 0.02356665157491089,
+          "bias_scaler": 63.63092612428177,
+          "label_smoothing": 0.4262904806834711,
+          "whiten_bias_epochs": 1,
+          "head_lr_mult": 22.902557362141977
+        },
+        "aug": {
+          "translate": 4,
+          "cutout": 0
+        },
+        "net": {
+          "widths": {
+            "block1": 128,
+            "block2": 512,
+            "block3": 512
+          },
+          "batchnorm_momentum": 0.4762681453245261,
+          "scaling_factor": 0.06462171219634956,
+          "tta_level": 1
+        }
+      },
+      "sure_denetim_dogrulama": {
+        "n": 5,
+        "medyan": 26.111749667167665,
+        "oran": 0.996251418052944,
+        "alt": 24.8995,
+        "ust": 27.520500000000002,
+        "gecerli": true
+      },
+      "duvar_sn": [
+        76.2,
+        77.2,
+        76.2,
+        76.8,
+        77.3
+      ]
+    },
+    {
+      "arama_sirasi": 7,
+      "deneme": 10,
+      "k": 10,
+      "konfig_ozet": "ca0363331e48",
+      "arama_ort": 0.5276999771595001,
+      "dogrulama_ort": 0.5335599780082703,
+      "yedi_ort": 0.5318856920514788,
+      "yedi_std": 0.005417079947907373,
+      "dogrulama_seed": [
+        0.5303999781608582,
+        0.5285999774932861,
+        0.5388000011444092,
+        0.5353999733924866,
+        0.5345999598503113
+      ],
+      "arama_seed": [
+        0.5331999659538269,
+        0.5221999883651733
+      ],
+      "params": {
+        "lr": 18.646348129491773,
+        "momentum": 0.807252088192764,
+        "weight_decay": 0.003940997942468298,
+        "bias_scaler": 46.558997249718715,
+        "label_smoothing": 0.4703713179678903,
+        "whiten_bias_epochs": 5,
+        "batch_size": 1024,
+        "translate": 2,
+        "cutout": 4,
+        "genislik_carpani": 1.0,
+        "scaling_factor": 0.0408138317895471,
+        "batchnorm_momentum": 0.5051363365101023,
+        "tta_level": 2,
+        "head_lr_mult": 2.935757073439192,
+        "norm": "kaynak"
+      },
+      "epoch": {
+        "epoch": 4.825971301343333,
+        "adim_toplam": 208,
+        "adim_per_epoch": 43,
+        "t_sabit_sn": 0.9529656414519361,
+        "t_adim_sn": 0.12171081330213446,
+        "t_epoch_sn": 5.233564971991782,
+        "beklenen_sure_sn": 26.268814808295904,
+        "T": 26.21,
+        "kalibrasyon_durum": "OLCULMUS"
+      },
+      "hyp": {
+        "opt": {
+          "train_epochs": 4.825971301343333,
+          "batch_size": 1024,
+          "lr": 18.646348129491773,
+          "momentum": 0.807252088192764,
+          "weight_decay": 0.003940997942468298,
+          "bias_scaler": 46.558997249718715,
+          "label_smoothing": 0.4703713179678903,
+          "whiten_bias_epochs": 5,
+          "head_lr_mult": 2.935757073439192
+        },
+        "aug": {
+          "translate": 2,
+          "cutout": 4
+        },
+        "net": {
+          "widths": {
+            "block1": 64,
+            "block2": 256,
+            "block3": 256
+          },
+          "batchnorm_momentum": 0.5051363365101023,
+          "scaling_factor": 0.0408138317895471,
+          "tta_level": 2
+        }
+      },
+      "sure_denetim_dogrulama": {
+        "n": 5,
+        "medyan": 26.579210532188416,
+        "oran": 1.0140866284696075,
+        "alt": 24.8995,
+        "ust": 27.520500000000002,
+        "gecerli": true
+      },
+      "duvar_sn": [
+        56.3,
+        57.5,
+        56.3,
+        56.3,
+        56.7
+      ]
+    },
+    {
+      "arama_sirasi": 8,
+      "deneme": 9,
+      "k": 9,
+      "konfig_ozet": "772936c3c0ca",
+      "arama_ort": 0.44189998507499695,
+      "dogrulama_ort": 0.4420399904251099,
+      "yedi_ort": 0.44199998889650616,
+      "yedi_std": 0.006168736205246987,
+      "dogrulama_seed": [
+        0.43539997935295105,
+        0.43320000171661377,
+        0.4509999752044678,
+        0.4453999996185303,
+        0.44519999623298645
+      ],
+      "arama_seed": [
+        0.44339999556541443,
+        0.44039997458457947
+      ],
+      "params": {
+        "lr": 15.699247184942033,
+        "momentum": 0.8338155394355967,
+        "weight_decay": 0.03234408294608255,
+        "bias_scaler": 82.18378567264268,
+        "label_smoothing": 0.508234192677375,
+        "whiten_bias_epochs": 5,
+        "batch_size": 1024,
+        "translate": 3,
+        "cutout": 8,
+        "genislik_carpani": 1.5,
+        "scaling_factor": 0.13588972425735873,
+        "batchnorm_momentum": 0.3759136314460577,
+        "tta_level": 1,
+        "head_lr_mult": 0.548966794270039,
+        "norm": "egitim"
+      },
+      "epoch": {
+        "epoch": 2.5124810222350717,
+        "adim_toplam": 109,
+        "adim_per_epoch": 43,
+        "t_sabit_sn": 0.8109766719193047,
+        "t_adim_sn": 0.23509628764984605,
+        "t_epoch_sn": 10.10914036894338,
+        "beklenen_sure_sn": 26.436472025752526,
+        "T": 26.21,
+        "kalibrasyon_durum": "OLCULMUS"
+      },
+      "hyp": {
+        "opt": {
+          "train_epochs": 2.5124810222350717,
+          "batch_size": 1024,
+          "lr": 15.699247184942033,
+          "momentum": 0.8338155394355967,
+          "weight_decay": 0.03234408294608255,
+          "bias_scaler": 82.18378567264268,
+          "label_smoothing": 0.508234192677375,
+          "whiten_bias_epochs": 5,
+          "head_lr_mult": 0.548966794270039
+        },
+        "aug": {
+          "translate": 3,
+          "cutout": 8
+        },
+        "net": {
+          "widths": {
+            "block1": 96,
+            "block2": 384,
+            "block3": 384
+          },
+          "batchnorm_momentum": 0.3759136314460577,
+          "scaling_factor": 0.13588972425735873,
+          "tta_level": 1
+        }
+      },
+      "sure_denetim_dogrulama": {
+        "n": 5,
+        "medyan": 26.494953330516815,
+        "oran": 1.0108719317251742,
+        "alt": 24.8995,
+        "ust": 27.520500000000002,
+        "gecerli": true
+      },
+      "duvar_sn": [
+        67.6,
+        66.4,
+        66.7,
+        66.7,
+        66.6
+      ]
+    },
+    {
+      "arama_sirasi": 9,
+      "deneme": 16,
+      "k": 16,
+      "konfig_ozet": "7b2eb806be31",
+      "arama_ort": 0.2842999994754791,
+      "dogrulama_ort": 0.2752799987792969,
+      "yedi_ort": 0.27785714183534893,
+      "yedi_std": 0.006252162293627249,
+      "dogrulama_seed": [
+        0.27399998903274536,
+        0.27459999918937683,
+        0.26980000734329224,
+        0.28200000524520874,
+        0.2759999930858612
+      ],
+      "arama_seed": [
+        0.2797999978065491,
+        0.2888000011444092
+      ],
+      "params": {
+        "lr": 6.373193941431578,
+        "momentum": 0.7548110529536021,
+        "weight_decay": 0.016396547688059468,
+        "bias_scaler": 150.64740178098796,
+        "label_smoothing": 0.42528783956361477,
+        "whiten_bias_epochs": 0,
+        "batch_size": 2048,
+        "translate": 2,
+        "cutout": 12,
+        "genislik_carpani": 1.5,
+        "scaling_factor": 0.04398040648647258,
+        "batchnorm_momentum": 0.35764203271662487,
+        "tta_level": 2,
+        "head_lr_mult": 19.55808199932687,
+        "norm": "kaynak"
+      },
+      "epoch": {
+        "epoch": 2.2043609478043282,
+        "adim_toplam": 47,
+        "adim_per_epoch": 21,
+        "t_sabit_sn": 1.4463351923902454,
+        "t_adim_sn": 0.5349496573463962,
+        "t_epoch_sn": 11.23394280427432,
+        "beklenen_sure_sn": 26.58896908767087,
+        "T": 26.21,
+        "kalibrasyon_durum": "OLCULMUS"
+      },
+      "hyp": {
+        "opt": {
+          "train_epochs": 2.2043609478043282,
+          "batch_size": 2048,
+          "lr": 6.373193941431578,
+          "momentum": 0.7548110529536021,
+          "weight_decay": 0.016396547688059468,
+          "bias_scaler": 150.64740178098796,
+          "label_smoothing": 0.42528783956361477,
+          "whiten_bias_epochs": 0,
+          "head_lr_mult": 19.55808199932687
+        },
+        "aug": {
+          "translate": 2,
+          "cutout": 12
+        },
+        "net": {
+          "widths": {
+            "block1": 96,
+            "block2": 384,
+            "block3": 384
+          },
+          "batchnorm_momentum": 0.35764203271662487,
+          "scaling_factor": 0.04398040648647258,
+          "tta_level": 2
+        }
+      },
+      "sure_denetim_dogrulama": {
+        "n": 5,
+        "medyan": 26.302529520511627,
+        "oran": 1.0035303136402758,
+        "alt": 24.8995,
+        "ust": 27.520500000000002,
+        "gecerli": true
+      },
+      "duvar_sn": [
+        66.6,
+        66.9,
+        67.0,
+        66.7,
+        65.7
+      ]
+    }
+  ],
+  "butce": {
+    "n_b2_verilen": 90,
+    "deneme_hedef": 20,
+    "deneme_tamam": 20,
+    "degerlendirme_arama": 40,
+    "elenen_butce_yetersiz_veya_bellek": 0,
+    "basarisiz_tuketen": 0,
+    "kesinti_veya_butce_disi": 0,
+    "duvar_sn_arama_toplam": 2583.9,
+    "duvar_sn_degerlendirme_ort": 64.5975,
+    "degerlendirme_dogrulama": 50,
+    "n_b2_gerceklesen": 90,
+    "arama_bitis_gerekcesi": "tamam",
+    "azaltilmis": false
+  },
+  "ayarlar": {
+    "calisma": "c100_T94x05",
+    "kip": "gercek",
+    "veri": "cifar100",
+    "n_b2": 90,
+    "T": 26.21,
+    "tohum": 20261013,
+    "n_startup": 20,
+    "arama_seedleri": [
+      3000,
+      3001
+    ],
+    "dogrulama_seedleri": [
+      3100,
+      3101,
+      3102,
+      3103,
+      3104
+    ],
+    "n_dogrulama_konfig": 10,
+    "uzay_ozeti": "8c23ee5be6b5afec",
+    "varyant_yolu": "varyantlar/B2_birlesik/airbench94_b2.py",
+    "n_egitim": 45000,
+    "n_deger": 5000,
+    "gpu_sa_hedef": 1.521,
+    "gpu_sa_tavan": null,
+    "kalibrasyon_sha256": "94bb30edb713ac517e468efeb07349b2ae4bd53278196036f978c6c28c657abc",
+    "kalibrasyon_yol": "E:\\yzmakaleuretimskill\\deney_workspace\\2-6-do-speedrun-recipes-transfer-adapting-cifar-10-f\\sonuclar\\kalibrasyon\\butce_kalibrasyon.json",
+    "kalibrasyon_durum": "OLCULMUS",
+    "optuna": "4.9.0",
+    "ek_baslangic": {
+      "lr": 3.2266512731370858,
+      "momentum": 0.8139905044669974,
+      "weight_decay": 0.015588889220191223,
+      "bias_scaler": 29.119893209487188,
+      "label_smoothing": 0.16450381993571428,
+      "whiten_bias_epochs": 4,
+      "batch_size": 512,
+      "translate": 1,
+      "cutout": 4,
+      "genislik_carpani": 1.0,
+      "scaling_factor": 0.16975616010033595,
+      "batchnorm_momentum": 0.43851712885587657,
+      "tta_level": 2,
+      "head_lr_mult": 10.281938894470414,
+      "norm": "egitim"
+    },
+    "ek_baslangic_bilgi": {
+      "yol": "E:\\yzmakaleuretimskill\\deney_workspace\\2-6-do-speedrun-recipes-transfer-adapting-cifar-10-f\\sonuclar\\b2\\c100_T94\\dondurulmus.json",
+      "kaynak_calisma": "c100_T94",
+      "kaynak_T": 52.42,
+      "kaynak_veri": "cifar100",
+      "kaynak_kip": "gercek",
+      "kaynak_konfig_ozet": "0e8e218e9343",
+      "b0_ile_ozdes": false
+    },
+    "uzay_parametreleri": {
+      "head_lr_m_yildiz": 10.0,
+      "head_lr_m_max_test": 40.0,
+      "hedef_genislet": null,
+      "head_lr_ust": 40.0
+    },
+    "uzay": [
+      [
+        "lr",
+        "log",
+        2.875,
+        46.0
+      ],
+      [
+        "momentum",
+        "duz",
+        0.6,
+        0.95
+      ],
+      [
+        "weight_decay",
+        "log",
+        0.003825,
+        0.0612
+      ],
+      [
+        "bias_scaler",
+        "log",
+        16.0,
+        256.0
+      ],
+      [
+        "label_smoothing",
+        "duz",
+        0.0,
+        0.75
+      ],
+      [
+        "whiten_bias_epochs",
+        "kat",
+        [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        null
+      ],
+      [
+        "batch_size",
+        "kat",
+        [
+          512,
+          1024,
+          2048
+        ],
+        null
+      ],
+      [
+        "translate",
+        "kat",
+        [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        null
+      ],
+      [
+        "cutout",
+        "kat",
+        [
+          0,
+          4,
+          8,
+          12
+        ],
+        null
+      ],
+      [
+        "genislik_carpani",
+        "kat",
+        [
+          0.75,
+          1.0,
+          1.5,
+          2.0
+        ],
+        null
+      ],
+      [
+        "scaling_factor",
+        "log",
+        0.027777777777777776,
+        0.4444444444444444
+      ],
+      [
+        "batchnorm_momentum",
+        "duz",
+        0.3,
+        0.9
+      ],
+      [
+        "tta_level",
+        "kat",
+        [
+          0,
+          1,
+          2
+        ],
+        null
+      ],
+      [
+        "head_lr_mult",
+        "log",
+        0.25,
+        40.0
+      ],
+      [
+        "norm",
+        "kat",
+        [
+          "kaynak",
+          "egitim"
+        ],
+        null
+      ]
+    ]
+  },
+  "ayar_gecmisi": [
+    {
+      "zaman": "2026-10-25T15:26:33",
+      "olay": "olusturuldu"
+    }
+  ],
+  "rakip_kos_ornek": "rakip_kos.py --betik airbench94 --varyant varyantlar/B2_birlesik/airbench94_b2.py --veri cifar100 --bolum val --seed <s> --cihaz cuda --isinma --isinma-epoch 1 --isinma-birak --norm egitim --hyp-json <dondurulmus.json:hyp_json> --cikti {RUN_DIR}",
+  "not": "val seçimi; test K5'te kilit açılınca"
+}

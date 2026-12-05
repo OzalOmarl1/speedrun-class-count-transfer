@@ -1,0 +1,28 @@
+% OTOMATİK ÜRETİLDİ — evidence/scripts/build_tables.py (elle düzenleme; veri evidence/evidence.json)
+% kanıt id'leri: KART-H05-doğrulama-m=10-mutlak_pp, KART-H05b-tarama-m=20.0-vs_m10_pp, KART-H05b-tarama-m=40.0-vs_m10_pp, KART-H09-karar-b512_T94-mutlak_pp, KART-H09-ablasyon-b512_ep9p9-mutlak_pp, KART-H08-doğrulama-lr×2(23.0)-mutlak_pp, KART-H04-karar-w=0.75-sinir_fazlasi_e_pp, KART-H04-karar-w=1.5-sinir_fazlasi_e_pp, KART-H04-karar-w=2.0-sinir_fazlasi_e_pp, KART-H03-eğri-2x-mutlak_pp, KART-H03b-analiz-2×-goreli_r, KART-H07b-analiz-tta2vs0-tta_e_pp, KART-H02-doğrulama-ε=0.10-mutlak_pp, KART-H06-tarama-s=4-mutlak_pp, KART-H06-tarama-s=8-mutlak_pp
+\begin{table}[!htbp]
+\centering\small\setlength{\tabcolsep}{4pt}
+\caption{K4 bileşen kartlarının ön-kayıtlı karar satırları (CIFAR-100 val; karşıt B0, aksi belirtilmedikçe). Renk: GA sıfırı dışlıyor, \iyi{mavi kalın} artış, \kotu{kırmızı eğik} düşüş.}\label{tab:kartlar}%
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}Xlccccl@{}}
+\toprule
+Kart: bileşen & Seviye & $n$ & $\Delta$ [pp] & \%95 GA [pp] & $\Delta/\overline{\mathrm{err}}_{\mathrm{B0}}$ & Karar \\
+\midrule
+H05: son-katman lr $m$ & $m = 10$ & 15 & \iyi{+2.41} & [2.21, 2.62] & +0.079 & Kabul \\
+H05b: $m > 10$ (vs $m = 10$) & $m = 20$ & 5 & \kotu{\textminus0.41} & [\textminus0.77, \textminus0.05] & \textminus0.013 & Ret \\
+ & $m = 40$ & 5 & \kotu{\textminus3.36} & [\textminus4.82, \textminus1.89] & \textminus0.110 & Ret \\
+H09: batch $1024 \to 512$ & 512 & 20 & \iyi{+0.67} & [0.48, 0.87] & +0.022 & Kabul \\
+ & 512, 9.9 ep & 15 & \iyi{+0.40} & [0.16, 0.63] & +0.013 & Kabul \\
+H08: global lr & $\times 2$ (23.0) & 15 & \iyi{+0.54} & [0.40, 0.69] & +0.018 & Kabul \\
+H04: genişlik $w$ ($e$) & $w = 0.75$ & 15 & \kotu{\textminus0.72} & [\textminus0.97, \textminus0.47] & \textminus0.024 & Kabul \\
+ & $w = 1.5$ & 15 & \iyi{+0.48} & [0.25, 0.71] & +0.016 & Kabul \\
+ & $w = 2$ & 15 & \iyi{+1.74} & [1.56, 1.92] & +0.057 & Kabul \\
+H03: epoch (mutlak) & $2\times$ & 15 & \iyi{+3.00} & [2.81, 3.19] & +0.098 & Kabul (mutlak) \\
+H03b: epoch (göreli $\bar r$) & $2\times$ & 15 & -- & -- & 0.098$^{\ddagger}$ & Ret \\
+H07b: TTA kazancı $\bar e_{\mathrm{TTA}}$ & TTA 2 vs 0 & 15 & +2.09 & [1.84, 2.33] & +0.068 & Ret \\
+H02: etiket yumuşatma & $\varepsilon = 0.10$ & 15 & \textminus0.22 & [\textminus0.48, 0.04] & \textminus0.007 & Ret \\
+H06: cutout boyu $s$ & $s = 4$ & 5 & \textminus0.72 & [\textminus1.67, 0.22] & \textminus0.024 & Ret \\
+ & $s = 8$ & 5 & \kotu{\textminus2.12} & [\textminus2.77, \textminus1.46] & \textminus0.069 & Ret \\
+\botrule
+\end{tabularx}
+\footnotetext{Karar kart düzeyindedir ve kartın ön-kayıtlı hipotezine göredir: Kabul = bileşenin CIFAR-100'e uyarlanması gerekir; Ret = hipotez desteklenmedi, bileşen olduğu gibi aktarılır (H05b'de $m > 10$ kazanç getirmez). GA: $t$-tabanlı \%95. $\overline{\mathrm{err}}_{\mathrm{B0}} = 0.305$ (B0, seed 200--214). H04 farkı H03 süre--doğruluk eğrisine göre sınır fazlasıdır. $^{\ddagger}$H03b: hatanın giderilen göreli payı $\bar r$; H03b/H07b analiz kartlarıdır, eşikleri sıfır değildir ve renklenmez. Tur içi ve K4 ailesi (11 test) Holm $p$ değerleri kanıt defterindedir (KART-*).}
+\end{table}

@@ -1,0 +1,18 @@
+% OTOMATİK ÜRETİLDİ — evidence/scripts/build_tables.py (elle düzenleme; veri evidence/evidence.json)
+% kanıt id'leri: AILE-H_P1, YK-birlesik_onkayit-H_P1, YK-cifair-H_P1, YK-dhash4-H_P1, YK-cifair_test_ici_dahil-H_P1, AILE-H_P2, YK-birlesik_onkayit-H_P2, YK-cifair-H_P2, YK-dhash4-H_P2, YK-cifair_test_ici_dahil-H_P2, AILE-H_P3, YK-birlesik_onkayit-H_P3, YK-cifair-H_P3, YK-dhash4-H_P3, YK-cifair_test_ici_dahil-H_P3, AILE-H_P4, YK-birlesik_onkayit-H_P4, YK-cifair-H_P4, YK-dhash4-H_P4, YK-cifair_test_ici_dahil-H_P4
+\begin{table}[!htbp]
+\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Yakın-kopya test görüntüleri çıkarıldığında birincil CIFAR-100 farkları [pp]. Renk: \iyi{mavi kalın} = GA alt $> 0$ ve fark $\geq \delta$.}\label{tab:yakin-kopya}%
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lccccc@{}}
+\toprule
+Id & Tam küme & Birleşik$^{\S}$ & ciFAIR & dHash $\leq 4$ & ciFAIR + iç \\
+$n_{\textrm{çıkarılan}}$ & 0 & 1223 & 891 & 528 & 959 \\
+\midrule
+H\textsubscript{P1} & +0.14 & +0.18 & +0.18 & +0.14 & +0.19 \\
+H\textsubscript{P2} & \iyi{+2.63} & \iyi{+2.61} & \iyi{+2.63} & \iyi{+2.63} & \iyi{+2.63} \\
+H\textsubscript{P3} & \iyi{+26.62} & \iyi{+26.81} & \iyi{+26.56} & \iyi{+26.84} & \iyi{+26.55} \\
+H\textsubscript{P4} & \iyi{+0.38} & \iyi{+0.42} & \iyi{+0.42} & \iyi{+0.39} & \iyi{+0.43} \\
+\botrule
+\end{tabular*}
+\footnotetext{$^{\S}$Ön-kayıtlı birincil tanım: ciFAIR eğitim-yakın-kopya listesi \cite{barz_2020_cifair} $\cup$ bizim dHash-64 (Hamming $\leq 4$) listemiz. GA'lar ve seed-pozitif sayıları kanıt defterinde (YK-*).}
+\end{table}

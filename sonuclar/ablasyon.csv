@@ -1,0 +1,4 @@
+bolum,karsilastirma,geri_alinan_bilesen,n,ortalama_fark_R_eksi_ablasyon,ga_alt,ga_ust,p_t,kaynak
+test,R − R_eksi_batch @T_94 (n=10; tek-bileşen ablasyonu),batch,10,0.012670,0.011100,0.014300,1.524e-07,sonuclar/k5/ikincil.json
+test,R − R_eksi_headlr @T_94 (n=10; tek-bileşen ablasyonu),headlr,10,0.013680,0.011870,0.015760,4.281e-07,sonuclar/k5/ikincil.json
+test,R − R_eksi_lr @T_94 (n=10; tek-bileşen ablasyonu),lr,10,-0.000470,-0.001770,0.000800,0.5132,sonuclar/k5/ikincil.json
