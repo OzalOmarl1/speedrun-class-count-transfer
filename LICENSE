@@ -19,7 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-Note: files under varyantlar/ortak/ are ported from airbench
-(https://github.com/KellerJordan/cifar10-airbench), Copyright (c) 2024 Keller Jordan,
-MIT License; that notice is retained in those files.
